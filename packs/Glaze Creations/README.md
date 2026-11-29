@@ -30,16 +30,15 @@ changes there and copy them across again.
 | `tools/studio/setup_foliage_templates.lua` | The command-bar script that sets up the trees and bushes. |
 | `previews/<Batch>.png` | A line-up of each batch next to a red 5.5-stud player-sized pillar. |
 | `models.json` | The model list the catalogue reads. |
+| `../../studio/Glaze Creations/<Folder>.rbxm` | The finished templates saved out of Studio, one file per folder: `Enemies`, `Npcs`, `Weapons`, `Props`, `Foliage`, `Buildings`, `Decor`. |
 
 ## Using them in another game
 
-**Games owned by Glaze Creations Limited (quickest).** The finished templates are already in the Glaze Creations
-place, with their meshes uploaded to the group, so they work in any game the group owns:
-
-1. Open both places in Studio.
-2. In Glaze Creations, copy a folder: `ReplicatedStorage.Assets.Enemies`, `Npcs`, `Weapons`, `Props` or `Foliage`,
-   or `ServerStorage.Assets.Buildings` or `Decor`.
-3. Paste it into the other place.
+**Games owned by Glaze Creations Limited (quickest).** Drag `studio/Glaze Creations/<Folder>.rbxm` from the repo root
+into Studio. The meshes are already uploaded to the group, so the models work as they are. Put `Enemies`, `Npcs`,
+`Weapons`, `Props` and `Foliage` in `ReplicatedStorage.Assets`, and `Buildings` and `Decor` in `ServerStorage.Assets`
+(or wherever your game looks for them). You can also copy those folders straight out of the Glaze Creations place in
+Studio and paste them into the other place.
 
 **Any owner, or after changing a model.** Import the FBX, then let AssetSetup build the templates:
 

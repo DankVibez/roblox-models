@@ -134,8 +134,12 @@ def write_markdown(items: list[dict]) -> None:
         by_kind.setdefault(it["kind"], []).append(it)
     files = by_kind.get("file", [])
     in_files = sum(it.get("count", 1) for it in files)
-    total = len(items) - len(files) + in_files
+    # A game with a pack can also have its finished templates saved from Studio: the same models, so count them once.
+    packed = {it["from"] for it in by_kind.get("pack", [])}
+    again = sum(it.get("count", 1) for it in files if it["from"] in packed)
+    total = len(items) - len(files) + in_files - again
     from_studio = f"{in_files} in {len(files)} files saved from Studio" if in_files != len(files) else f"{len(files)} saved from Studio"
+    also = f" ({again} of the Studio files' models are the game packs' models, ready to drag in)" if again else ""
     out = [
         "# Catalog",
         "",
@@ -144,7 +148,7 @@ def write_markdown(items: list[dict]) -> None:
         "",
         f"**{total} models:** {len(by_kind.get('blender', []))} made in Blender, {len(by_kind.get('store', []))} Creator Store picks, "
         f"{len(by_kind.get('linked', []))} linked from your games, {from_studio}, "
-        f"{len(by_kind.get('pack', []))} in game packs.",
+        f"{len(by_kind.get('pack', []))} in game packs{also}.",
         "",
     ]
 

@@ -1,0 +1,19 @@
+{
+ "category": "Props",
+ "tags": [
+  "props",
+  "loot",
+  "portal"
+ ],
+ "notes": "5 prop templates: waystone, Floor gate, loot bag, coin and potion. Goes in ReplicatedStorage.Assets. See packs/Glaze Creations/README.md.",
+ "owner": "Glaze Creations Limited",
+ "credit": "DankVibez",
+ "count": 5,
+ "models": [
+  "FloorGate",
+  "LootBag",
+  "LootCoin",
+  "LootPotion",
+  "Waystone"
+ ]
+}

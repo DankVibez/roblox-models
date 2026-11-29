@@ -1,0 +1,16 @@
+{
+ "category": "NPCs",
+ "tags": [
+  "npcs",
+  "rigged"
+ ],
+ "notes": "3 rigged NPC templates (Captain Brann, Mira and Scout Pell). Goes in ReplicatedStorage.Assets. See packs/Glaze Creations/README.md.",
+ "owner": "Glaze Creations Limited",
+ "credit": "DankVibez",
+ "count": 3,
+ "models": [
+  "CaptainBrann",
+  "Mira",
+  "ScoutPell"
+ ]
+}

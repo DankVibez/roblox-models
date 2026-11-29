@@ -1,0 +1,18 @@
+{
+ "category": "Nature",
+ "tags": [
+  "trees",
+  "bushes",
+  "low-poly"
+ ],
+ "notes": "4 low-poly trees and bushes (oak, birch, pine, bush), pivot at the trunk base. Goes in ReplicatedStorage.Assets. See packs/Glaze Creations/README.md.",
+ "owner": "Glaze Creations Limited",
+ "credit": "DankVibez",
+ "count": 4,
+ "models": [
+  "BirchTree",
+  "Bush",
+  "OakTree",
+  "PineTree"
+ ]
+}
