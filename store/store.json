@@ -1,0 +1,79 @@
+{
+ "CandleLampPost": {
+  "assetId": "11324928349",
+  "creator": "EvStApps",
+  "title": "Lamp Post - Candle Light",
+  "category": "Village",
+  "front": [0, 0, -1],
+  "scale": 0.75,
+  "fixes": [],
+  "usedIn": ["Bot in an RPG to Prove Your Wife Wrong"],
+  "notes": "Hub lamp posts."
+ },
+ "CozyBedroom": {
+  "assetId": "15650851989",
+  "creator": "n0temilyyy",
+  "title": "cozy minimalist bedroom",
+  "category": "Interiors",
+  "front": [0, 0, -1],
+  "scale": 1.0,
+  "fixes": [],
+  "usedIn": ["Bot in an RPG to Prove Your Wife Wrong"],
+  "notes": "A furnished bedroom with its fourth wall open (the front). Used for the intro's bedroom, with a window wall added in code."
+ },
+ "LeatherGamingChair": {
+  "assetId": "14071148397",
+  "creator": "reirobbeet",
+  "title": "Leather Gaming Chair",
+  "category": "Interiors",
+  "front": [-1, 0, 0],
+  "scale": 1.0,
+  "fixes": [],
+  "usedIn": ["Bot in an RPG to Prove Your Wife Wrong"],
+  "notes": "Seat disabled (cutscene prop)."
+ },
+ "LowPolyBlacksmith": {
+  "assetId": "2119703366",
+  "creator": "hoshiisan, with PixeIates",
+  "title": "Low Poly Blacksmith",
+  "category": "Village",
+  "front": [0, 0, 1],
+  "scale": 0.42,
+  "fixes": ["blacksmithNoScenery", "dimLights", "groundOnFloor"],
+  "usedIn": ["Bot in an RPG to Prove Your Wife Wrong"],
+  "notes": "A smithy with an anvil and furnace. Its own trees and fences are removed and its furnace lights dimmed; it stands on its floor slab."
+ },
+ "MarketStall": {
+  "assetId": "112639145977312",
+  "creator": "ub_bey07",
+  "title": "Low Poly Market Stall",
+  "category": "Village",
+  "front": [0, 0, 1],
+  "scale": 1.25,
+  "fixes": [],
+  "usedIn": ["Bot in an RPG to Prove Your Wife Wrong"],
+  "notes": "A stall with potion barrels. The hub's shop."
+ },
+ "MerchantTentPurple": {
+  "assetId": "4708577946",
+  "creator": "Glectic",
+  "title": "merchant tent 2",
+  "category": "Village",
+  "front": [0, 0, 1],
+  "scale": 0.75,
+  "fixes": ["purpleGold"],
+  "usedIn": ["Bot in an RPG to Prove Your Wife Wrong"],
+  "notes": "Recoloured to a purple canopy with gold finials. The hub's appraiser."
+ },
+ "StonePortal": {
+  "assetId": "12931228293",
+  "creator": "Roblox",
+  "title": "Stone Portal Template",
+  "category": "Village",
+  "front": [0, 0, -1],
+  "scale": 0.65,
+  "fixes": [],
+  "usedIn": ["Bot in an RPG to Prove Your Wife Wrong"],
+  "notes": "A stone archway with a glowing portal. Its blank ad screen is removed; DoorOffset marks the middle of the portal."
+ }
+}

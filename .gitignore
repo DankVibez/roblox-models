@@ -1,0 +1,5 @@
+# Blender exports are rebuilt by tools/art.py build (manifest.json is kept)
+export/*.fbx
+export/readback.json
+__pycache__/
+*.blend1

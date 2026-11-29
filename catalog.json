@@ -1,0 +1,794 @@
+[
+ {
+  "category": "Village",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Foil",
+   "Neon",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "Appraiser",
+  "pieces": 6,
+  "size": [
+   11.4,
+   11.9,
+   11.4
+  ],
+  "tris": 732,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Bedroom",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Glass",
+   "Metal",
+   "Wood"
+  ],
+  "name": "BedroomWindow",
+  "pieces": 4,
+  "size": [
+   10.6,
+   8.0,
+   1.0
+  ],
+  "tris": 882,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Nature",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "SmoothPlastic"
+  ],
+  "name": "Bush1",
+  "pieces": 4,
+  "size": [
+   3.7,
+   3.0,
+   4.3
+  ],
+  "tris": 1328,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Nature",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "SmoothPlastic"
+  ],
+  "name": "Bush2",
+  "pieces": 3,
+  "size": [
+   4.4,
+   3.0,
+   4.5
+  ],
+  "tris": 1288,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Village",
+  "kind": "blender",
+  "materials": [
+   "Metal",
+   "Wood"
+  ],
+  "name": "Fence",
+  "pieces": 2,
+  "size": [
+   10.6,
+   4.0,
+   1.0
+  ],
+  "tris": 272,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Nature",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "SmoothPlastic"
+  ],
+  "name": "Flowers",
+  "pieces": 5,
+  "size": [
+   1.3,
+   1.4,
+   1.5
+  ],
+  "tris": 980,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Village",
+  "kind": "blender",
+  "materials": [
+   "ClayRoofTiles",
+   "Metal",
+   "Neon",
+   "Slate",
+   "Wood"
+  ],
+  "name": "Forge",
+  "pieces": 5,
+  "size": [
+   11.8,
+   14.6,
+   15.5
+  ],
+  "tris": 210,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Bedroom",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Glass",
+   "Leather",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "GamingDesk",
+  "pieces": 12,
+  "size": [
+   8.4,
+   6.7,
+   3.8
+  ],
+  "tris": 2588,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Nature",
+  "kind": "blender",
+  "materials": [
+   "Grass"
+  ],
+  "name": "GrassTuft",
+  "pieces": 2,
+  "size": [
+   1.6,
+   1.6,
+   2.0
+  ],
+  "tris": 256,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Leather",
+   "Metal"
+  ],
+  "name": "IronSword",
+  "pieces": 3,
+  "size": [
+   0.3,
+   2.0,
+   5.6
+  ],
+  "tris": 1220,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Village",
+  "kind": "blender",
+  "materials": [
+   "Metal",
+   "Neon"
+  ],
+  "name": "LampPost",
+  "pieces": 2,
+  "size": [
+   2.0,
+   11.1,
+   2.0
+  ],
+  "tris": 164,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Metal",
+   "Wood"
+  ],
+  "name": "MeadowCleaver",
+  "pieces": 5,
+  "size": [
+   0.4,
+   1.4,
+   4.9
+  ],
+  "tris": 916,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Nature",
+  "kind": "blender",
+  "materials": [
+   "Slate"
+  ],
+  "name": "Pebbles",
+  "pieces": 1,
+  "size": [
+   2.3,
+   0.5,
+   1.1
+  ],
+  "tris": 120,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Bedroom",
+  "kind": "blender",
+  "materials": [
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "Phone",
+  "pieces": 2,
+  "size": [
+   0.4,
+   0.1,
+   0.7
+  ],
+  "tris": 88,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Village",
+  "kind": "blender",
+  "materials": [
+   "Neon",
+   "Slate"
+  ],
+  "name": "PortalArch",
+  "pieces": 3,
+  "size": [
+   23.1,
+   21.0,
+   10.6
+  ],
+  "tris": 276,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Nature",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate"
+  ],
+  "name": "Rock1",
+  "pieces": 2,
+  "size": [
+   6.2,
+   3.7,
+   5.6
+  ],
+  "tris": 136,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Nature",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate"
+  ],
+  "name": "Rock2",
+  "pieces": 2,
+  "size": [
+   5.6,
+   2.8,
+   5.0
+  ],
+  "tris": 158,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Nature",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate"
+  ],
+  "name": "Rock3",
+  "pieces": 2,
+  "size": [
+   6.6,
+   4.0,
+   5.3
+  ],
+  "tris": 158,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Village",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "ShopStall",
+  "pieces": 7,
+  "size": [
+   19.2,
+   11.1,
+   6.3
+  ],
+  "tris": 548,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Village",
+  "kind": "blender",
+  "materials": [
+   "Metal",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "Signpost",
+  "pieces": 3,
+  "size": [
+   5.0,
+   5.0,
+   1.0
+  ],
+  "tris": 132,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Nature",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Wood"
+  ],
+  "name": "TreePine1",
+  "pieces": 3,
+  "size": [
+   8.4,
+   11.1,
+   9.2
+  ],
+  "tris": 264,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Nature",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Wood"
+  ],
+  "name": "TreePine2",
+  "pieces": 3,
+  "size": [
+   9.6,
+   12.2,
+   9.3
+  ],
+  "tris": 264,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Nature",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Wood"
+  ],
+  "name": "TreeRound1",
+  "pieces": 4,
+  "size": [
+   10.2,
+   14.1,
+   11.0
+  ],
+  "tris": 2372,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Nature",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Wood"
+  ],
+  "name": "TreeRound2",
+  "pieces": 4,
+  "size": [
+   11.4,
+   14.5,
+   12.6
+  ],
+  "tris": 2660,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Nature",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Wood"
+  ],
+  "name": "TreeRound3",
+  "pieces": 4,
+  "size": [
+   12.2,
+   13.8,
+   12.1
+  ],
+  "tris": 2516,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "WoodenSword",
+  "pieces": 3,
+  "size": [
+   0.4,
+   1.6,
+   5.1
+  ],
+  "tris": 688,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "IronBoots",
+  "parts": [
+   "LeftFoot",
+   "LeftLowerLeg",
+   "RightFoot",
+   "RightLowerLeg"
+  ],
+  "tris": 2332,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "IronChestplate",
+  "parts": [
+   "LeftLowerArm",
+   "LeftUpperArm",
+   "RightLowerArm",
+   "RightUpperArm",
+   "UpperTorso"
+  ],
+  "tris": 7080,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "IronGreaves",
+  "parts": [
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightUpperLeg"
+  ],
+  "tris": 2460,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "IronHelm",
+  "parts": [
+   "Head"
+  ],
+  "tris": 1684,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "KingSlime",
+  "parts": [
+   "Body"
+  ],
+  "tris": 3948,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "LeatherBoots",
+  "parts": [
+   "LeftFoot",
+   "LeftLowerLeg",
+   "RightFoot",
+   "RightLowerLeg"
+  ],
+  "tris": 1916,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "LeatherCap",
+  "parts": [
+   "Head"
+  ],
+  "tris": 1066,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "LeatherPants",
+  "parts": [
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightUpperLeg"
+  ],
+  "tris": 940,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "LeatherTunic",
+  "parts": [
+   "LeftLowerArm",
+   "LeftUpperArm",
+   "RightLowerArm",
+   "RightUpperArm",
+   "UpperTorso"
+  ],
+  "tris": 3292,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "Slime",
+  "parts": [
+   "Body"
+  ],
+  "tris": 1886,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "assetId": "11324928349",
+  "category": "Village",
+  "creator": "EvStApps",
+  "fixes": [],
+  "front": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "store",
+  "name": "CandleLampPost",
+  "notes": "Hub lamp posts.",
+  "scale": 0.75,
+  "title": "Lamp Post - Candle Light",
+  "url": "https://create.roblox.com/store/asset/11324928349",
+  "usedIn": [
+   "Bot in an RPG to Prove Your Wife Wrong"
+  ]
+ },
+ {
+  "assetId": "15650851989",
+  "category": "Interiors",
+  "creator": "n0temilyyy",
+  "fixes": [],
+  "front": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "store",
+  "name": "CozyBedroom",
+  "notes": "A furnished bedroom with its fourth wall open (the front). Used for the intro's bedroom, with a window wall added in code.",
+  "scale": 1.0,
+  "title": "cozy minimalist bedroom",
+  "url": "https://create.roblox.com/store/asset/15650851989",
+  "usedIn": [
+   "Bot in an RPG to Prove Your Wife Wrong"
+  ]
+ },
+ {
+  "assetId": "14071148397",
+  "category": "Interiors",
+  "creator": "reirobbeet",
+  "fixes": [],
+  "front": [
+   -1,
+   0,
+   0
+  ],
+  "kind": "store",
+  "name": "LeatherGamingChair",
+  "notes": "Seat disabled (cutscene prop).",
+  "scale": 1.0,
+  "title": "Leather Gaming Chair",
+  "url": "https://create.roblox.com/store/asset/14071148397",
+  "usedIn": [
+   "Bot in an RPG to Prove Your Wife Wrong"
+  ]
+ },
+ {
+  "assetId": "2119703366",
+  "category": "Village",
+  "creator": "hoshiisan, with PixeIates",
+  "fixes": [
+   "blacksmithNoScenery",
+   "dimLights",
+   "groundOnFloor"
+  ],
+  "front": [
+   0,
+   0,
+   1
+  ],
+  "kind": "store",
+  "name": "LowPolyBlacksmith",
+  "notes": "A smithy with an anvil and furnace. Its own trees and fences are removed and its furnace lights dimmed; it stands on its floor slab.",
+  "scale": 0.42,
+  "title": "Low Poly Blacksmith",
+  "url": "https://create.roblox.com/store/asset/2119703366",
+  "usedIn": [
+   "Bot in an RPG to Prove Your Wife Wrong"
+  ]
+ },
+ {
+  "assetId": "112639145977312",
+  "category": "Village",
+  "creator": "ub_bey07",
+  "fixes": [],
+  "front": [
+   0,
+   0,
+   1
+  ],
+  "kind": "store",
+  "name": "MarketStall",
+  "notes": "A stall with potion barrels. The hub's shop.",
+  "scale": 1.25,
+  "title": "Low Poly Market Stall",
+  "url": "https://create.roblox.com/store/asset/112639145977312",
+  "usedIn": [
+   "Bot in an RPG to Prove Your Wife Wrong"
+  ]
+ },
+ {
+  "assetId": "4708577946",
+  "category": "Village",
+  "creator": "Glectic",
+  "fixes": [
+   "purpleGold"
+  ],
+  "front": [
+   0,
+   0,
+   1
+  ],
+  "kind": "store",
+  "name": "MerchantTentPurple",
+  "notes": "Recoloured to a purple canopy with gold finials. The hub's appraiser.",
+  "scale": 0.75,
+  "title": "merchant tent 2",
+  "url": "https://create.roblox.com/store/asset/4708577946",
+  "usedIn": [
+   "Bot in an RPG to Prove Your Wife Wrong"
+  ]
+ },
+ {
+  "assetId": "12931228293",
+  "category": "Village",
+  "creator": "Roblox",
+  "fixes": [],
+  "front": [
+   0,
+   0,
+   -1
+  ],
+  "kind": "store",
+  "name": "StonePortal",
+  "notes": "A stone archway with a glowing portal. Its blank ad screen is removed; DoorOffset marks the middle of the portal.",
+  "scale": 0.65,
+  "title": "Stone Portal Template",
+  "url": "https://create.roblox.com/store/asset/12931228293",
+  "usedIn": [
+   "Bot in an RPG to Prove Your Wife Wrong"
+  ]
+ }
+]
