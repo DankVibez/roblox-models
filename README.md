@@ -6,7 +6,7 @@ Every Roblox model we've made or picked, in one place, so any of our games can u
 
 | Folder | What's in it |
 |---|---|
-| `blender/` | Our own models, written as code (trees, rocks, village buildings, swords, armor that fits any avatar, enemies, bedroom props). Blender builds them. |
+| `blender/` | Our own models, written as code (trees, rocks, village buildings, swords, armor that fits any avatar, enemies, bedroom props, a dungeon kit). Blender builds them. |
 | `store/store.json` | Creator Store models we use, by asset id, with how to clean each one up. |
 | `links/links.json` | Models of ours that are already on Roblox, by asset id (from any of our games). |
 | `studio/<Game>/` | Models saved straight out of Studio as `.rbxm` / `.rbxmx` files. The first is [Build a Mob Farm](studio/Build%20a%20Mob%20Farm/README.md), with 458 models in 15 sets (pets, eggs, mobs, weapons, blocks, machines, village buildings, nature, props, effects). |

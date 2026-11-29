@@ -81,6 +81,26 @@
   ]
  },
  {
+  "category": "Dungeon",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Neon",
+   "Slate"
+  ],
+  "name": "ExitPortal",
+  "pieces": 6,
+  "size": [
+   15.9,
+   16.9,
+   6.1
+  ],
+  "tris": 1676,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Village",
   "kind": "blender",
   "materials": [
@@ -95,6 +115,24 @@
    1.0
   ],
   "tris": 272,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Dungeon",
+  "kind": "blender",
+  "materials": [
+   "Slate"
+  ],
+  "name": "FlagstonePath",
+  "pieces": 2,
+  "size": [
+   12.2,
+   0.4,
+   12.1
+  ],
+  "tris": 168,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -160,6 +198,44 @@
    3.8
   ],
   "tris": 2588,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Dungeon",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate"
+  ],
+  "name": "GateArch",
+  "pieces": 3,
+  "size": [
+   25.9,
+   4.6,
+   4.6
+  ],
+  "tris": 180,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Dungeon",
+  "kind": "blender",
+  "materials": [
+   "Metal",
+   "WoodPlanks"
+  ],
+  "name": "GateDoor",
+  "pieces": 3,
+  "size": [
+   8.9,
+   15.4,
+   1.6
+  ],
+  "tris": 884,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -353,6 +429,82 @@
   ]
  },
  {
+  "category": "Dungeon",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate"
+  ],
+  "name": "RuinPillar",
+  "pieces": 3,
+  "size": [
+   7.0,
+   19.5,
+   7.0
+  ],
+  "tris": 180,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Dungeon",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate"
+  ],
+  "name": "RuinPillarBroken",
+  "pieces": 4,
+  "size": [
+   8.6,
+   11.7,
+   7.6
+  ],
+  "tris": 216,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Dungeon",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate"
+  ],
+  "name": "RuinWall1",
+  "pieces": 4,
+  "size": [
+   13.2,
+   18.4,
+   5.2
+  ],
+  "tris": 684,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Dungeon",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate"
+  ],
+  "name": "RuinWall2",
+  "pieces": 4,
+  "size": [
+   13.2,
+   18.4,
+   5.2
+  ],
+  "tris": 696,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Village",
   "kind": "blender",
   "materials": [
@@ -388,6 +540,65 @@
    1.0
   ],
   "tris": 132,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Dungeon",
+  "kind": "blender",
+  "materials": [
+   "Neon",
+   "Slate"
+  ],
+  "name": "SpawnCircle",
+  "pieces": 3,
+  "size": [
+   11.6,
+   0.6,
+   11.7
+  ],
+  "tris": 412,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Dungeon",
+  "kind": "blender",
+  "materials": [
+   "Foil",
+   "Metal",
+   "WoodPlanks"
+  ],
+  "name": "TreasureChest",
+  "pieces": 4,
+  "size": [
+   5.1,
+   3.0,
+   3.6
+  ],
+  "tris": 480,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Dungeon",
+  "kind": "blender",
+  "materials": [
+   "Foil",
+   "Metal",
+   "WoodPlanks"
+  ],
+  "name": "TreasureChestLid",
+  "pieces": 3,
+  "size": [
+   5.1,
+   1.9,
+   3.6
+  ],
+  "tris": 196,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -483,6 +694,27 @@
    12.1
   ],
   "tris": 2516,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Dungeon",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "Neon",
+   "Wood"
+  ],
+  "name": "WallTorch",
+  "pieces": 5,
+  "size": [
+   1.0,
+   3.8,
+   2.1
+  ],
+  "tris": 176,
   "uploadedFor": [
    "glaze-creations-limited"
   ]

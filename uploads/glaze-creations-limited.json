@@ -40,12 +40,32 @@
    "LeavesLight": "rbxassetid://110336886308022"
   }
  },
+ "ExitPortal": {
+  "assetId": "studio-import",
+  "hash": "306a0b0a05e4cfee",
+  "meshes": {
+   "Disc": "rbxassetid://116000291586493",
+   "Moss": "rbxassetid://136936921731552",
+   "Runes": "rbxassetid://134288658914232",
+   "Stone": "rbxassetid://90278181136264",
+   "StoneDark": "rbxassetid://96093367472190",
+   "Swirl": "rbxassetid://132930195161221"
+  }
+ },
  "Fence": {
   "assetId": "studio-import",
   "hash": "88d3e6204b827ca5",
   "meshes": {
    "Nails": "rbxassetid://136119304430469",
    "Wood": "rbxassetid://73560149972928"
+  }
+ },
+ "FlagstonePath": {
+  "assetId": "studio-import",
+  "hash": "95f485382b08fbff",
+  "meshes": {
+   "Stone": "rbxassetid://116836075635742",
+   "StoneDark": "rbxassetid://117911344532953"
   }
  },
  "Flowers": {
@@ -86,6 +106,24 @@
    "Pad": "rbxassetid://89584168469900",
    "Plastic": "rbxassetid://137171452173920",
    "Top": "rbxassetid://102660297628274"
+  }
+ },
+ "GateArch": {
+  "assetId": "studio-import",
+  "hash": "ff89066b82e55230",
+  "meshes": {
+   "Moss": "rbxassetid://108090695235166",
+   "Stone": "rbxassetid://135171123328007",
+   "StoneDark": "rbxassetid://118125986501348"
+  }
+ },
+ "GateDoor": {
+  "assetId": "studio-import",
+  "hash": "ecbb35cf5d31fa88",
+  "meshes": {
+   "Iron": "rbxassetid://99404488518625",
+   "Planks": "rbxassetid://134020074841549",
+   "PlanksDark": "rbxassetid://115555602004829"
   }
  },
  "GrassTuft": {
@@ -444,6 +482,45 @@
    "Rock": "rbxassetid://114454461893938"
   }
  },
+ "RuinPillar": {
+  "assetId": "studio-import",
+  "hash": "f18ba844418b4adf",
+  "meshes": {
+   "Moss": "rbxassetid://129158077091058",
+   "Stone": "rbxassetid://109022564882799",
+   "StoneDark": "rbxassetid://135107744306641"
+  }
+ },
+ "RuinPillarBroken": {
+  "assetId": "studio-import",
+  "hash": "a5d8e71ec0974a35",
+  "meshes": {
+   "Moss": "rbxassetid://77267500800265",
+   "Rubble": "rbxassetid://76438930760673",
+   "Stone": "rbxassetid://139177043257400",
+   "StoneDark": "rbxassetid://126421360825440"
+  }
+ },
+ "RuinWall1": {
+  "assetId": "studio-import",
+  "hash": "8ed6c90aeaa0bfbf",
+  "meshes": {
+   "Mortar": "rbxassetid://118400050183373",
+   "Moss": "rbxassetid://139793766105539",
+   "Stone": "rbxassetid://89656984997715",
+   "StoneDark": "rbxassetid://74857098795126"
+  }
+ },
+ "RuinWall2": {
+  "assetId": "studio-import",
+  "hash": "b025eab57d2cdb6a",
+  "meshes": {
+   "Mortar": "rbxassetid://105334594043001",
+   "Moss": "rbxassetid://104944843652271",
+   "Stone": "rbxassetid://71164654645802",
+   "StoneDark": "rbxassetid://90069717789271"
+  }
+ },
  "ShopStall": {
   "assetId": "studio-import",
   "hash": "702647a6889995d3",
@@ -476,6 +553,34 @@
    "Face": "rbxassetid://106649998646970",
    "Gel": "rbxassetid://111733031308375",
    "Shine": "rbxassetid://111388987339049"
+  }
+ },
+ "SpawnCircle": {
+  "assetId": "studio-import",
+  "hash": "f13f61e2ddabe2e4",
+  "meshes": {
+   "Runes": "rbxassetid://115903239558078",
+   "Stone": "rbxassetid://78905781149308",
+   "StoneDark": "rbxassetid://108432951213932"
+  }
+ },
+ "TreasureChest": {
+  "assetId": "studio-import",
+  "hash": "73584998c9d1d549",
+  "meshes": {
+   "Gold": "rbxassetid://106617448172639",
+   "Iron": "rbxassetid://110748252264318",
+   "Trim": "rbxassetid://92361678088418",
+   "Wood": "rbxassetid://126103436891760"
+  }
+ },
+ "TreasureChestLid": {
+  "assetId": "studio-import",
+  "hash": "f168b12e7020a3c8",
+  "meshes": {
+   "Iron": "rbxassetid://120140552531110",
+   "Trim": "rbxassetid://82168841949862",
+   "Wood": "rbxassetid://84285491715569"
   }
  },
  "TreePine1": {
@@ -524,6 +629,17 @@
    "LeavesLight": "rbxassetid://86658110797428",
    "LeavesMid": "rbxassetid://140493383188400",
    "Trunk": "rbxassetid://79597619469134"
+  }
+ },
+ "WallTorch": {
+  "assetId": "studio-import",
+  "hash": "ce32dd488f1ceba3",
+  "meshes": {
+   "Flame": "rbxassetid://123844876211288",
+   "FlameCore": "rbxassetid://77026959197394",
+   "Handle": "rbxassetid://74778601312662",
+   "Iron": "rbxassetid://106340679768235",
+   "Wrap": "rbxassetid://130947512029531"
   }
  },
  "WoodenSword": {
