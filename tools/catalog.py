@@ -12,6 +12,8 @@ Kinds of model:
   linked    a model of yours already on Roblox, by asset id (links/links.json)
   file      a .rbxm / .rbxmx saved out of Studio into studio/<Game>/ (optional <Name>.json next to
             it with {"category", "tags", "notes", "credit"})
+  pack      a model from a game's own Blender pipeline, copied whole into packs/<Game>/ (listed in
+            its models.json)
 """
 
 from __future__ import annotations
@@ -28,6 +30,7 @@ UPLOADS = LIB / "uploads"
 STORE = LIB / "store" / "store.json"
 LINKS = LIB / "links" / "links.json"
 STUDIO = LIB / "studio"
+PACKS = LIB / "packs"
 PREVIEWS = LIB / "previews"
 
 
@@ -101,6 +104,11 @@ def collect() -> list[dict]:
         meta = load(f.with_suffix(".json"), {})
         rel = f.relative_to(LIB).as_posix()
         items.append({"name": f.stem, "kind": "file", "file": rel, "from": f.parent.name, "category": meta.get("category", "Other"), **{k: v for k, v in meta.items() if k != "category"}})
+    for f in sorted(PACKS.glob("*/models.json")):
+        pack = load(f, {})
+        rel = f.parent.relative_to(LIB).as_posix()
+        for model in pack.get("models", []):
+            items.append({"kind": "pack", "from": pack.get("game", f.parent.name), "pack": rel, **model})
     return items
 
 
@@ -119,7 +127,8 @@ def write_markdown(items: list[dict]) -> None:
         "came from. `catalog.json` has the same list for tools.",
         "",
         f"**{len(items)} models:** {len(by_kind.get('blender', []))} made in Blender, {len(by_kind.get('store', []))} Creator Store picks, "
-        f"{len(by_kind.get('linked', []))} linked from your games, {len(by_kind.get('file', []))} saved from Studio.",
+        f"{len(by_kind.get('linked', []))} linked from your games, {len(by_kind.get('file', []))} saved from Studio, "
+        f"{len(by_kind.get('pack', []))} in game packs.",
         "",
     ]
 
@@ -173,7 +182,46 @@ def write_markdown(items: list[dict]) -> None:
     else:
         out += ["Nothing yet. Save a model out of Studio into `studio/<Game>/` (see the README)."]
     out.append("")
+    out += pack_markdown(by_kind.get("pack", []))
     (LIB / "CATALOG.md").write_text("\n".join(out), encoding="utf-8", newline="\n")
+
+
+def pack_markdown(models: list[dict]) -> list[str]:
+    out = ["## Game packs", ""]
+    if not models:
+        return out + ["Nothing yet. A game with its own Blender pipeline can copy its models into `packs/<Game>/` (see the README).", ""]
+    packs: dict[str, list[dict]] = {}
+    for it in models:
+        packs.setdefault(it["pack"], []).append(it)
+    for rel, group in packs.items():
+        info = load(LIB / rel / "models.json", {})
+        link = rel.replace(" ", "%20")
+        out += [f"### {group[0]['from']}", "", f"{len(group)} models from [{group[0]['from']}]({info.get('repo', link)}), uploaded for {info.get('owner', '-')}. "
+                f"How to use them: [{rel}/README.md]({link}/README.md).", ""]
+        cats: dict[str, list[dict]] = {}
+        for it in group:
+            cats.setdefault(it["category"], []).append(it)
+        for cat, items in cats.items():
+            out += [f"#### {cat}", ""]
+            for batch in dict.fromkeys(it["batch"] for it in items):
+                img = info.get("previews", {}).get(batch)
+                if img:
+                    out += [f"![{batch}]({link}/{img.replace(' ', '%20')})", ""]
+            out += ["| Name | Size (studs, W x H x D) | Meshes | Batch | Notes |", "|---|---|---|---|---|"]
+            for it in items:
+                size = " x ".join(str(v) for v in it["size"]) if it.get("size") else "-"
+                notes = []
+                if it.get("recolorOf"):
+                    notes.append(f"recolour of {it['recolorOf']}")
+                if it.get("rig"):
+                    notes.append(f"rig: {it['rig']}")
+                if it.get("tier"):
+                    notes.append(f"tier: {it['tier']}")
+                if it.get("interior"):
+                    notes.append("enterable, with an interior")
+                out.append(f"| {it['name']} | {size} | {it.get('meshes', '-')} | {it['batch']} | {cell(', '.join(notes))} |")
+            out.append("")
+    return out
 
 
 def rebuild() -> None:

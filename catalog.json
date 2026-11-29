@@ -790,5 +790,4219 @@
   "usedIn": [
    "Bot in an RPG to Prove Your Wife Wrong"
   ]
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 12,
+  "name": "BlueSlime",
+  "pack": "packs/Glaze Creations",
+  "rig": "Slime",
+  "size": [
+   3.0,
+   2.9,
+   2.9
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.BlueSlime"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 26,
+  "name": "Boar",
+  "pack": "packs/Glaze Creations",
+  "rig": "Quadruped",
+  "size": [
+   2.0,
+   3.4,
+   5.7
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Boar"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 26,
+  "name": "EarthGolem",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   7.9,
+   7.8,
+   4.5
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.EarthGolem"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "EmberSpirit",
+  "pack": "packs/Glaze Creations",
+  "recolorOf": "ShadowSpirit",
+  "rig": "Floater",
+  "size": [
+   3.0,
+   4.7,
+   2.4
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.EmberSpirit"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 26,
+  "name": "FireGolem",
+  "pack": "packs/Glaze Creations",
+  "recolorOf": "EarthGolem",
+  "rig": "Biped",
+  "size": [
+   7.9,
+   7.8,
+   4.5
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.FireGolem"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 24,
+  "name": "ForestSpider",
+  "pack": "packs/Glaze Creations",
+  "rig": "Spider",
+  "size": [
+   5.5,
+   2.1,
+   5.6
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.ForestSpider"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 26,
+  "name": "FrostGolem",
+  "pack": "packs/Glaze Creations",
+  "recolorOf": "EarthGolem",
+  "rig": "Biped",
+  "size": [
+   7.9,
+   7.8,
+   4.5
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.FrostGolem"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 9,
+  "name": "GreenSlime",
+  "pack": "packs/Glaze Creations",
+  "rig": "Slime",
+  "size": [
+   2.8,
+   2.8,
+   2.8
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.GreenSlime"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 36,
+  "name": "KingCrab",
+  "pack": "packs/Glaze Creations",
+  "rig": "Crab",
+  "size": [
+   10.4,
+   5.2,
+   9.8
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.KingCrab"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 17,
+  "name": "LightSpirit",
+  "pack": "packs/Glaze Creations",
+  "rig": "Floater",
+  "size": [
+   2.5,
+   3.9,
+   1.9
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.LightSpirit"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 11,
+  "name": "PinkSlime",
+  "pack": "packs/Glaze Creations",
+  "rig": "Slime",
+  "size": [
+   3.2,
+   3.0,
+   3.2
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.PinkSlime"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "ShadowSpirit",
+  "pack": "packs/Glaze Creations",
+  "rig": "Floater",
+  "size": [
+   3.0,
+   4.7,
+   2.4
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.ShadowSpirit"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 29,
+  "name": "ShoreCrab",
+  "pack": "packs/Glaze Creations",
+  "rig": "Crab",
+  "size": [
+   4.7,
+   2.2,
+   4.0
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.ShoreCrab"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 26,
+  "name": "StormGolem",
+  "pack": "packs/Glaze Creations",
+  "recolorOf": "EarthGolem",
+  "rig": "Biped",
+  "size": [
+   7.9,
+   7.8,
+   4.5
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.StormGolem"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 15,
+  "name": "TrainingDummy",
+  "pack": "packs/Glaze Creations",
+  "rig": "Post",
+  "size": [
+   4.0,
+   5.4,
+   2.5
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.TrainingDummy"
+ },
+ {
+  "batch": "Floor1MobsA",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 17,
+  "name": "WindSpirit",
+  "pack": "packs/Glaze Creations",
+  "recolorOf": "LightSpirit",
+  "rig": "Floater",
+  "size": [
+   2.5,
+   3.9,
+   1.9
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.WindSpirit"
+ },
+ {
+  "batch": "Floor1MobsB",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 36,
+  "name": "Bear",
+  "pack": "packs/Glaze Creations",
+  "rig": "Quadruped",
+  "size": [
+   3.0,
+   5.8,
+   8.0
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Bear"
+ },
+ {
+  "batch": "Floor1MobsB",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 42,
+  "name": "DireWolf",
+  "pack": "packs/Glaze Creations",
+  "rig": "Quadruped",
+  "size": [
+   7.5,
+   9.7,
+   14.7
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.DireWolf"
+ },
+ {
+  "batch": "Floor1MobsB",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 34,
+  "name": "ForestWolf",
+  "pack": "packs/Glaze Creations",
+  "rig": "Quadruped",
+  "size": [
+   1.7,
+   3.6,
+   5.5
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.ForestWolf"
+ },
+ {
+  "batch": "Floor1MobsB",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 41,
+  "name": "GiantWolf",
+  "pack": "packs/Glaze Creations",
+  "rig": "Quadruped",
+  "size": [
+   4.3,
+   6.6,
+   10.3
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.GiantWolf"
+ },
+ {
+  "batch": "Floor1MobsB",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 39,
+  "name": "Gryphon",
+  "pack": "packs/Glaze Creations",
+  "rig": "Quadruped",
+  "size": [
+   5.0,
+   8.4,
+   13.1
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Gryphon"
+ },
+ {
+  "batch": "Floor1MobsB",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 35,
+  "name": "Sphinx",
+  "pack": "packs/Glaze Creations",
+  "rig": "Quadruped",
+  "size": [
+   3.1,
+   7.0,
+   11.4
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Sphinx"
+ },
+ {
+  "batch": "Floor1MobsC",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 41,
+  "name": "Gnoll",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   3.2,
+   6.5,
+   4.8
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Gnoll"
+ },
+ {
+  "batch": "Floor1MobsC",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 38,
+  "name": "Goblin",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   2.8,
+   3.9,
+   2.6
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Goblin"
+ },
+ {
+  "batch": "Floor1MobsC",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 37,
+  "name": "GoblinArcher",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   2.4,
+   3.7,
+   2.2
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.GoblinArcher"
+ },
+ {
+  "batch": "Floor1MobsC",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 44,
+  "name": "GoblinKing",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   6.3,
+   10.0,
+   7.9
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.GoblinKing"
+ },
+ {
+  "batch": "Floor1MobsC",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 44,
+  "name": "Hobgoblin",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   3.2,
+   6.8,
+   5.7
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Hobgoblin"
+ },
+ {
+  "batch": "Floor1MobsC",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 34,
+  "name": "Imp",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   3.0,
+   2.9,
+   2.1
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Imp"
+ },
+ {
+  "batch": "Floor1MobsC",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 35,
+  "name": "Kobold",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   1.1,
+   3.5,
+   3.7
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Kobold"
+ },
+ {
+  "batch": "Floor1MobsC",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 33,
+  "name": "RisenDead",
+  "pack": "packs/Glaze Creations",
+  "recolorOf": "Zombie",
+  "rig": "Biped",
+  "size": [
+   2.1,
+   5.4,
+   2.9
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.RisenDead"
+ },
+ {
+  "batch": "Floor1MobsC",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 33,
+  "name": "Zombie",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   2.1,
+   5.4,
+   2.9
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Zombie"
+ },
+ {
+  "batch": "Floor1MobsD",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsD.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 40,
+  "name": "Bandit",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   2.3,
+   5.5,
+   4.1
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Bandit"
+ },
+ {
+  "batch": "Floor1MobsD",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsD.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 42,
+  "name": "BanditArcher",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   3.3,
+   5.5,
+   3.0
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.BanditArcher"
+ },
+ {
+  "batch": "Floor1MobsD",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsD.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 41,
+  "name": "Demon",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   7.8,
+   10.0,
+   8.1
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Demon"
+ },
+ {
+  "batch": "Floor1MobsD",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsD.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 44,
+  "name": "Minotaur",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   7.0,
+   13.8,
+   12.8
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Minotaur"
+ },
+ {
+  "batch": "Floor1MobsD",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsD.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 34,
+  "name": "Necromancer",
+  "pack": "packs/Glaze Creations",
+  "rig": "Floater",
+  "size": [
+   7.5,
+   9.1,
+   8.0
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Necromancer"
+ },
+ {
+  "batch": "Floor1MobsD",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsD.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 38,
+  "name": "Troll",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   6.7,
+   10.3,
+   10.8
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Troll"
+ },
+ {
+  "batch": "Floor1MobsD",
+  "category": "Enemies",
+  "fbx": "art/Enemies/Floor1MobsD.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 41,
+  "name": "Witch",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   3.9,
+   6.9,
+   4.1
+  ],
+  "template": "ReplicatedStorage.Assets.Enemies.Witch"
+ },
+ {
+  "batch": "Props",
+  "category": "NPCs",
+  "fbx": "art/Props/Props.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 35,
+  "name": "CaptainBrann",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   2.9,
+   5.8,
+   1.5
+  ],
+  "template": "ReplicatedStorage.Assets.Npcs.CaptainBrann"
+ },
+ {
+  "batch": "Props",
+  "category": "NPCs",
+  "fbx": "art/Props/Props.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 32,
+  "name": "Mira",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   2.3,
+   5.3,
+   1.5
+  ],
+  "template": "ReplicatedStorage.Assets.Npcs.Mira"
+ },
+ {
+  "batch": "Props",
+  "category": "NPCs",
+  "fbx": "art/Props/Props.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 31,
+  "name": "ScoutPell",
+  "pack": "packs/Glaze Creations",
+  "rig": "Biped",
+  "size": [
+   2.4,
+   5.5,
+   1.8
+  ],
+  "template": "ReplicatedStorage.Assets.Npcs.ScoutPell"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "Dawnbringer",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   2.0,
+   4.9,
+   0.4
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Dawnbringer"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 8,
+  "name": "Demonbane",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   2.1,
+   6.8,
+   0.3
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Demonbane"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 7,
+  "name": "Emberbrand",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.5,
+   4.7,
+   0.3
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Emberbrand"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "GolemheartGreatsword",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.4,
+   6.7,
+   0.6
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.GolemheartGreatsword"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "IronGreatsword",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.8,
+   6.6,
+   0.3
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.IronGreatsword"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "IronSword",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.2,
+   4.4,
+   0.2
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.IronSword"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "KnightBlade",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.6,
+   4.8,
+   0.3
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.KnightBlade"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "MoonsteelSword",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.0,
+   4.6,
+   0.3
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.MoonsteelSword"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "OakGreatsword",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.4,
+   6.5,
+   0.4
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.OakGreatsword"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "Runeblade",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.5,
+   4.5,
+   0.3
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Runeblade"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "SteelClaymore",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.6,
+   6.7,
+   0.2
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.SteelClaymore"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "SteelSword",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.5,
+   4.6,
+   0.2
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.SteelSword"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "StormcallerGreatsword",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.6,
+   6.6,
+   0.5
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.StormcallerGreatsword"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "TrainingSword",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.2,
+   4.4,
+   0.2
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.TrainingSword"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "TrollCleaver",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.2,
+   6.4,
+   0.4
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.TrollCleaver"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "TuskCleaver",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.9,
+   6.7,
+   0.3
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.TuskCleaver"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 7,
+  "name": "WolfFangSword",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.5,
+   4.7,
+   0.3
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.WolfFangSword"
+ },
+ {
+  "batch": "WeaponsA",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsA.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "Worldsplitter",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   2.4,
+   7.6,
+   0.6
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Worldsplitter"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 8,
+  "name": "BambooKatana",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.5,
+   4.6,
+   0.4
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.BambooKatana"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 7,
+  "name": "BanditShiv",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.4,
+   2.0,
+   0.2
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.BanditShiv"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 12,
+  "name": "CrimsonLotus",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.9,
+   4.8,
+   0.9
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.CrimsonLotus"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "DuelistRapier",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.9,
+   5.0,
+   0.6
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.DuelistRapier"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 8,
+  "name": "FangKnife",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.7,
+   2.1,
+   0.2
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.FangKnife"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 13,
+  "name": "Heavenfall",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.1,
+   4.9,
+   0.6
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Heavenfall"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "IronDagger",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.6,
+   1.9,
+   0.2
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.IronDagger"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "IronKatana",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.5,
+   4.7,
+   0.5
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.IronKatana"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "IronRapier",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.8,
+   4.7,
+   0.4
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.IronRapier"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 10,
+  "name": "MoonlitKatana",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.6,
+   4.8,
+   0.6
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.MoonlitKatana"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 9,
+  "name": "Nightwhisper",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.8,
+   2.2,
+   0.3
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Nightwhisper"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 8,
+  "name": "PracticeFoil",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.5,
+   4.5,
+   0.5
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.PracticeFoil"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 11,
+  "name": "RedwrapKatana",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.6,
+   5.3,
+   0.5
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.RedwrapKatana"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 10,
+  "name": "RoninBlade",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.6,
+   4.7,
+   0.5
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.RoninBlade"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 11,
+  "name": "Rosethorn",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.8,
+   4.7,
+   0.6
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Rosethorn"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "RustyKnife",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.2,
+   1.8,
+   0.1
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.RustyKnife"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 7,
+  "name": "SerpentKris",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.4,
+   2.2,
+   0.2
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.SerpentKris"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 8,
+  "name": "Shadowfang",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.5,
+   2.1,
+   0.1
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Shadowfang"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 9,
+  "name": "SilverThorn",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.9,
+   4.7,
+   0.6
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.SilverThorn"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 8,
+  "name": "Spiritpiercer",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.3,
+   4.9,
+   0.5
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Spiritpiercer"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 10,
+  "name": "Starneedle",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.0,
+   4.8,
+   0.2
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Starneedle"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 7,
+  "name": "SteelDirk",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.2,
+   2.0,
+   0.2
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.SteelDirk"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 7,
+  "name": "SteelKatana",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.6,
+   4.7,
+   0.5
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.SteelKatana"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "SteelRapier",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.9,
+   4.7,
+   0.5
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.SteelRapier"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 11,
+  "name": "Swiftsting",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.0,
+   4.8,
+   0.2
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Swiftsting"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 9,
+  "name": "Thunderclap",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.7,
+   4.8,
+   0.6
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Thunderclap"
+ },
+ {
+  "batch": "WeaponsB",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsB.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 8,
+  "name": "VenomEdge",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.0,
+   2.1,
+   0.2
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.VenomEdge"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "ApprenticeStaff",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.3,
+   7.1,
+   0.3
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.ApprenticeStaff"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "EmberStaff",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.5,
+   7.1,
+   0.4
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.EmberStaff"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "FlangedMace",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.6,
+   3.6,
+   0.7
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.FlangedMace"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "FrostwoodStaff",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.9,
+   7.3,
+   0.9
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.FrostwoodStaff"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "GolemFist",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.7,
+   3.4,
+   0.8
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.GolemFist"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "HexweaverStaff",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.5,
+   7.3,
+   1.2
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.HexweaverStaff"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 7,
+  "name": "HobCrusher",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.5,
+   3.4,
+   0.6
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.HobCrusher"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "InfernalMorningstar",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.1,
+   3.9,
+   1.1
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.InfernalMorningstar"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "IronMace",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.9,
+   3.6,
+   0.9
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.IronMace"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "IronwoodStaff",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.4,
+   7.1,
+   0.4
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.IronwoodStaff"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "Kingbreaker",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.5,
+   4.1,
+   1.4
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.Kingbreaker"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "OakStaff",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.9,
+   7.1,
+   0.9
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.OakStaff"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 9,
+  "name": "SoulreaperStaff",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   2.5,
+   8.3,
+   0.8
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.SoulreaperStaff"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "SpikedCudgel",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.9,
+   3.7,
+   0.9
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.SpikedCudgel"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 7,
+  "name": "SpiritbloomStaff",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.2,
+   7.2,
+   1.1
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.SpiritbloomStaff"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "StormglassStaff",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.6,
+   7.4,
+   0.6
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.StormglassStaff"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "ThunderMaul",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.3,
+   3.6,
+   0.5
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.ThunderMaul"
+ },
+ {
+  "batch": "WeaponsC",
+  "category": "Weapons",
+  "fbx": "art/Weapons/WeaponsC.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 3,
+  "name": "WoodenClub",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.5,
+   3.8,
+   0.5
+  ],
+  "template": "ReplicatedStorage.Assets.Weapons.WoodenClub"
+ },
+ {
+  "batch": "Props",
+  "category": "Props",
+  "fbx": "art/Props/Props.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "FloorGate",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   21.2,
+   26.8,
+   11.4
+  ],
+  "template": "ReplicatedStorage.Assets.Props.FloorGate"
+ },
+ {
+  "batch": "Props",
+  "category": "Props",
+  "fbx": "art/Props/Props.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "LootBag",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.2,
+   1.5,
+   1.2
+  ],
+  "template": "ReplicatedStorage.Assets.Props.LootBag"
+ },
+ {
+  "batch": "Props",
+  "category": "Props",
+  "fbx": "art/Props/Props.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 2,
+  "name": "LootCoin",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.2,
+   0.6,
+   1.1
+  ],
+  "template": "ReplicatedStorage.Assets.Props.LootCoin"
+ },
+ {
+  "batch": "Props",
+  "category": "Props",
+  "fbx": "art/Props/Props.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 7,
+  "name": "LootPotion",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   0.9,
+   1.1,
+   0.9
+  ],
+  "template": "ReplicatedStorage.Assets.Props.LootPotion"
+ },
+ {
+  "batch": "Props",
+  "category": "Props",
+  "fbx": "art/Props/Props.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 8,
+  "name": "Waystone",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   9.3,
+   10.9,
+   8.5
+  ],
+  "template": "ReplicatedStorage.Assets.Props.Waystone"
+ },
+ {
+  "batch": "Floor1Foliage",
+  "category": "Foliage",
+  "fbx": "art/Foliage/Floor1Foliage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 2,
+  "name": "BirchTree",
+  "pack": "packs/Glaze Creations",
+  "template": "ReplicatedStorage.Assets.Foliage.BirchTree"
+ },
+ {
+  "batch": "Floor1Foliage",
+  "category": "Foliage",
+  "fbx": "art/Foliage/Floor1Foliage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 1,
+  "name": "Bush",
+  "pack": "packs/Glaze Creations",
+  "template": "ReplicatedStorage.Assets.Foliage.Bush"
+ },
+ {
+  "batch": "Floor1Foliage",
+  "category": "Foliage",
+  "fbx": "art/Foliage/Floor1Foliage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 2,
+  "name": "OakTree",
+  "pack": "packs/Glaze Creations",
+  "template": "ReplicatedStorage.Assets.Foliage.OakTree"
+ },
+ {
+  "batch": "Floor1Foliage",
+  "category": "Foliage",
+  "fbx": "art/Foliage/Floor1Foliage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 2,
+  "name": "PineTree",
+  "pack": "packs/Glaze Creations",
+  "template": "ReplicatedStorage.Assets.Foliage.PineTree"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 14,
+  "name": "Barn",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   26.1,
+   37.3,
+   33.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.Barn",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 15,
+  "name": "ChickenCoop",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   16.0,
+   7.8,
+   8.6
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChickenCoop",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "ChiefHouse1",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   32.2,
+   37.6,
+   23.1
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse1",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "ChiefHouse10",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   34.2,
+   36.9,
+   20.7
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse10",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 20,
+  "name": "ChiefHouse11",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   34.7,
+   36.3,
+   27.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse11",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 20,
+  "name": "ChiefHouse12",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   34.7,
+   40.7,
+   26.5
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse12",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 16,
+  "name": "ChiefHouse13",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   35.8,
+   42.0,
+   26.1
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse13",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 17,
+  "name": "ChiefHouse14",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   34.6,
+   32.3,
+   31.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse14",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "ChiefHouse15",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   37.3,
+   37.0,
+   20.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse15",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 20,
+  "name": "ChiefHouse16",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   36.4,
+   39.3,
+   28.7
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse16",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "ChiefHouse17",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   34.8,
+   43.2,
+   26.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse17",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 22,
+  "name": "ChiefHouse18",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   37.8,
+   38.9,
+   28.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse18",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 21,
+  "name": "ChiefHouse2",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   36.7,
+   40.7,
+   29.5
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse2",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 21,
+  "name": "ChiefHouse3",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   33.3,
+   39.2,
+   28.3
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse3",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 17,
+  "name": "ChiefHouse4",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   38.1,
+   36.1,
+   28.5
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse4",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 16,
+  "name": "ChiefHouse5",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   29.5,
+   39.3,
+   24.1
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse5",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 19,
+  "name": "ChiefHouse6",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   34.8,
+   36.4,
+   27.4
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse6",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 20,
+  "name": "ChiefHouse7",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   37.3,
+   37.4,
+   25.6
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse7",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "ChiefHouse8",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   31.5,
+   39.3,
+   27.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse8",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 19,
+  "name": "ChiefHouse9",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   34.7,
+   35.5,
+   31.4
+  ],
+  "template": "ServerStorage.Assets.Buildings.ChiefHouse9",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 21,
+  "name": "FarmHouse",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   30.3,
+   25.9,
+   18.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.FarmHouse",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 11,
+  "name": "Granary",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   14.0,
+   18.6,
+   14.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.Granary",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 12,
+  "name": "Stable",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   28.0,
+   18.1,
+   16.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.Stable",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 16,
+  "name": "VillageCottageA",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   22.6,
+   25.3,
+   23.6
+  ],
+  "template": "ServerStorage.Assets.Buildings.VillageCottageA",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "VillageCottageB",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   21.4,
+   26.9,
+   16.4
+  ],
+  "template": "ServerStorage.Assets.Buildings.VillageCottageB",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "VillageCottageC",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   23.2,
+   21.3,
+   18.6
+  ],
+  "template": "ServerStorage.Assets.Buildings.VillageCottageC",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 21,
+  "name": "VillageCottageD",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   22.3,
+   23.3,
+   20.0
+  ],
+  "template": "ServerStorage.Assets.Buildings.VillageCottageD",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 24,
+  "name": "VillageInn",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   27.4,
+   37.1,
+   23.4
+  ],
+  "template": "ServerStorage.Assets.Buildings.VillageInn",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "VillageLonghouse",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   40.0,
+   25.7,
+   20.6
+  ],
+  "template": "ServerStorage.Assets.Buildings.VillageLonghouse",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 14,
+  "name": "VillageShrine",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   15.1,
+   22.9,
+   17.0
+  ],
+  "template": "ServerStorage.Assets.Buildings.VillageShrine",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 21,
+  "name": "VillageTwoStory",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   16.0,
+   36.9,
+   18.3
+  ],
+  "template": "ServerStorage.Assets.Buildings.VillageTwoStory",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 17,
+  "name": "Windmill",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   23.3,
+   37.7,
+   23.3
+  ],
+  "template": "ServerStorage.Assets.Buildings.Windmill",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsVillage",
+  "category": "Village buildings",
+  "fbx": "art/Buildings/BuildingsVillage.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 10,
+  "name": "WorkShed",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   19.4,
+   11.6,
+   13.5
+  ],
+  "template": "ServerStorage.Assets.Buildings.WorkShed",
+  "tier": "Village"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 23,
+  "name": "Apothecary",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   21.6,
+   40.0,
+   24.1
+  ],
+  "template": "ServerStorage.Assets.Buildings.Apothecary",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 24,
+  "name": "Bakery",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   32.3,
+   27.9,
+   22.1
+  ],
+  "template": "ServerStorage.Assets.Buildings.Bakery",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 40,
+  "name": "EarlManor",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   56.3,
+   57.4,
+   41.5
+  ],
+  "template": "ServerStorage.Assets.Buildings.EarlManor",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "GuardHouse",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   26.9,
+   34.0,
+   25.1
+  ],
+  "template": "ServerStorage.Assets.Buildings.GuardHouse",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 23,
+  "name": "Tailor",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   25.3,
+   34.7,
+   21.4
+  ],
+  "template": "ServerStorage.Assets.Buildings.Tailor",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 24,
+  "name": "TownBlacksmith",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   38.6,
+   30.9,
+   27.7
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownBlacksmith",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 17,
+  "name": "TownChapel",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   28.1,
+   54.2,
+   38.0
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownChapel",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 11,
+  "name": "TownGate",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   40.5,
+   45.0,
+   17.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownGate",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 40,
+  "name": "TownGeneralStore",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   29.4,
+   35.5,
+   25.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownGeneralStore",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 19,
+  "name": "TownHall",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   35.3,
+   60.0,
+   26.3
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownHall",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 16,
+  "name": "TownHouseA",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   21.2,
+   48.8,
+   23.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownHouseA",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 22,
+  "name": "TownHouseB",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   22.9,
+   37.3,
+   23.7
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownHouseB",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "TownHouseC",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   25.7,
+   46.3,
+   22.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownHouseC",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 24,
+  "name": "TownHouseD",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   20.4,
+   39.5,
+   22.3
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownHouseD",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 17,
+  "name": "TownHouseE",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   28.6,
+   36.4,
+   25.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownHouseE",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 17,
+  "name": "TownHouseF",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   28.2,
+   45.4,
+   26.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownHouseF",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 15,
+  "name": "TownHouseG",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   28.0,
+   41.5,
+   21.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownHouseG",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 14,
+  "name": "TownHouseH",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   24.8,
+   45.1,
+   23.1
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownHouseH",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "TownHouseI",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   28.8,
+   35.7,
+   21.5
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownHouseI",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 19,
+  "name": "TownHouseJ",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   22.9,
+   34.5,
+   25.3
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownHouseJ",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 14,
+  "name": "TownHouseK",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   20.4,
+   49.9,
+   20.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownHouseK",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 18,
+  "name": "TownHouseL",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   28.6,
+   35.5,
+   21.7
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownHouseL",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 38,
+  "name": "TownInn",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   34.7,
+   38.1,
+   30.1
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownInn",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 17,
+  "name": "TownStable",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   31.4,
+   25.4,
+   23.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.TownStable",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 16,
+  "name": "Warehouse",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   28.1,
+   30.8,
+   34.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.Warehouse",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsTown",
+  "category": "Town buildings",
+  "fbx": "art/Buildings/BuildingsTown.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 15,
+  "name": "WatchTower",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   17.7,
+   56.8,
+   19.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.WatchTower",
+  "tier": "Town"
+ },
+ {
+  "batch": "BuildingsCastle",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCastle.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 12,
+  "name": "CityGatehouse",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   54.6,
+   64.6,
+   21.0
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityGatehouse",
+  "tier": "City"
+ },
+ {
+  "batch": "BuildingsCastle",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCastle.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 9,
+  "name": "CityWallSegment",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   40.0,
+   26.4,
+   11.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityWallSegment",
+  "tier": "City"
+ },
+ {
+  "batch": "BuildingsCastle",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCastle.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 10,
+  "name": "CityWallTower",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   19.0,
+   53.4,
+   19.0
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityWallTower",
+  "tier": "City"
+ },
+ {
+  "batch": "BuildingsCastle",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCastle.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 46,
+  "name": "KingsCastle",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   162.0,
+   118.9,
+   146.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.KingsCastle",
+  "tier": "Castle"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 25,
+  "name": "Barracks",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   50.0,
+   35.6,
+   55.6
+  ],
+  "template": "ServerStorage.Assets.Buildings.Barracks",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 19,
+  "name": "Bathhouse",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   45.6,
+   45.2,
+   44.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.Bathhouse",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 37,
+  "name": "Cathedral",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   53.0,
+   96.0,
+   96.1
+  ],
+  "template": "ServerStorage.Assets.Buildings.Cathedral",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 19,
+  "name": "ClockTower",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   21.0,
+   91.6,
+   21.1
+  ],
+  "template": "ServerStorage.Assets.Buildings.ClockTower",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 19,
+  "name": "MageTower",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   22.6,
+   97.6,
+   23.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.MageTower",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 26,
+  "name": "NobleManorA",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   57.0,
+   62.3,
+   65.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.NobleManorA",
+  "tier": "CityNoble"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 23,
+  "name": "NobleManorB",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   53.0,
+   56.1,
+   62.4
+  ],
+  "template": "ServerStorage.Assets.Buildings.NobleManorB",
+  "tier": "CityNoble"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 25,
+  "name": "NobleManorC",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   61.0,
+   44.6,
+   56.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.NobleManorC",
+  "tier": "CityNoble"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 27,
+  "name": "NobleManorD",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   57.0,
+   45.8,
+   62.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.NobleManorD",
+  "tier": "CityNoble"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 22,
+  "name": "NobleManorE",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   49.0,
+   63.6,
+   55.5
+  ],
+  "template": "ServerStorage.Assets.Buildings.NobleManorE",
+  "tier": "CityNoble"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 25,
+  "name": "NobleManorF",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   57.0,
+   48.9,
+   60.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.NobleManorF",
+  "tier": "CityNoble"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 27,
+  "name": "NobleManorG",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   51.8,
+   38.4,
+   42.5
+  ],
+  "template": "ServerStorage.Assets.Buildings.NobleManorG",
+  "tier": "CityNoble"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 31,
+  "name": "NobleManorH",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   58.9,
+   50.4,
+   55.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.NobleManorH",
+  "tier": "CityNoble"
+ },
+ {
+  "batch": "BuildingsCityCivic",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 13,
+  "name": "Treasury",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   40.4,
+   37.3,
+   38.6
+  ],
+  "template": "ServerStorage.Assets.Buildings.Treasury",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 12,
+  "name": "CityInnerHouseA",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   20.0,
+   52.9,
+   26.6
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityInnerHouseA",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 13,
+  "name": "CityInnerHouseB",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   31.0,
+   71.9,
+   30.6
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityInnerHouseB",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 11,
+  "name": "CityInnerHouseC",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   24.4,
+   43.8,
+   25.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityInnerHouseC",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 12,
+  "name": "CityInnerHouseD",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   16.5,
+   57.7,
+   26.6
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityInnerHouseD",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 16,
+  "name": "CityInnerHouseE",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   24.0,
+   49.1,
+   27.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityInnerHouseE",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 12,
+  "name": "CityInnerHouseF",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   28.2,
+   54.5,
+   27.0
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityInnerHouseF",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 12,
+  "name": "CityInnerHouseG",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   21.7,
+   50.8,
+   27.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityInnerHouseG",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 13,
+  "name": "CityInnerHouseH",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   24.6,
+   52.4,
+   25.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityInnerHouseH",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 12,
+  "name": "CityInnerHouseI",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   18.6,
+   62.7,
+   28.6
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityInnerHouseI",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 12,
+  "name": "CityInnerHouseJ",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   26.1,
+   58.0,
+   28.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityInnerHouseJ",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 13,
+  "name": "CityInnerHouseK",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   18.1,
+   59.5,
+   26.4
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityInnerHouseK",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 14,
+  "name": "CityInnerHouseL",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   20.1,
+   55.1,
+   25.3
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityInnerHouseL",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 17,
+  "name": "CityOuterHouseA",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   14.6,
+   48.6,
+   25.6
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityOuterHouseA",
+  "tier": "CityOuter"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 20,
+  "name": "CityOuterHouseB",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   30.1,
+   37.0,
+   24.1
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityOuterHouseB",
+  "tier": "CityOuter"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 14,
+  "name": "CityOuterHouseC",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   18.0,
+   36.1,
+   23.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityOuterHouseC",
+  "tier": "CityOuter"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 14,
+  "name": "CityOuterHouseD",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   15.6,
+   46.9,
+   24.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityOuterHouseD",
+  "tier": "CityOuter"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 16,
+  "name": "CityOuterHouseE",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   24.5,
+   35.5,
+   24.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityOuterHouseE",
+  "tier": "CityOuter"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 21,
+  "name": "CityOuterHouseF",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   16.1,
+   36.3,
+   23.7
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityOuterHouseF",
+  "tier": "CityOuter"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 20,
+  "name": "CityOuterHouseG",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   29.4,
+   48.2,
+   25.1
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityOuterHouseG",
+  "tier": "CityOuter"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 14,
+  "name": "CityOuterHouseH",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   22.0,
+   34.6,
+   21.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityOuterHouseH",
+  "tier": "CityOuter"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 20,
+  "name": "CityOuterHouseI",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   16.6,
+   46.3,
+   23.5
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityOuterHouseI",
+  "tier": "CityOuter"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 16,
+  "name": "CityOuterHouseJ",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   18.1,
+   33.2,
+   25.5
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityOuterHouseJ",
+  "tier": "CityOuter"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 21,
+  "name": "CityOuterHouseK",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   31.6,
+   45.5,
+   23.4
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityOuterHouseK",
+  "tier": "CityOuter"
+ },
+ {
+  "batch": "BuildingsCityHouses",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 13,
+  "name": "CityOuterHouseL",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   14.0,
+   48.3,
+   18.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.CityOuterHouseL",
+  "tier": "CityOuter"
+ },
+ {
+  "batch": "BuildingsCityShops",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityShops.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 38,
+  "name": "EnchantingShop",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   32.2,
+   54.6,
+   34.7
+  ],
+  "template": "ServerStorage.Assets.Buildings.EnchantingShop",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityShops",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityShops.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 32,
+  "name": "GrandBlacksmith",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   40.2,
+   33.8,
+   38.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.GrandBlacksmith",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityShops",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityShops.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 35,
+  "name": "GrandTavern",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   45.9,
+   44.5,
+   37.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.GrandTavern",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityShops",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityShops.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 35,
+  "name": "GuildHall",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   43.7,
+   46.7,
+   45.4
+  ],
+  "template": "ServerStorage.Assets.Buildings.GuildHall",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityShops",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityShops.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 42,
+  "name": "MerchantAlchemist",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   27.8,
+   35.6,
+   30.2
+  ],
+  "template": "ServerStorage.Assets.Buildings.MerchantAlchemist",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityShops",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityShops.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 23,
+  "name": "MerchantArmory",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   35.0,
+   37.1,
+   31.3
+  ],
+  "template": "ServerStorage.Assets.Buildings.MerchantArmory",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityShops",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityShops.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 42,
+  "name": "MerchantGeneral",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   41.5,
+   47.8,
+   36.8
+  ],
+  "template": "ServerStorage.Assets.Buildings.MerchantGeneral",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCityShops",
+  "category": "City buildings",
+  "fbx": "art/Buildings/BuildingsCityShops.fbx",
+  "from": "Glaze Creations",
+  "interior": true,
+  "kind": "pack",
+  "meshes": 26,
+  "name": "MerchantJeweler",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   27.6,
+   28.4,
+   26.9
+  ],
+  "template": "ServerStorage.Assets.Buildings.MerchantJeweler",
+  "tier": "CityInner"
+ },
+ {
+  "batch": "BuildingsCastle",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/BuildingsCastle.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 9,
+  "name": "CentralFountain",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   36.4,
+   33.7,
+   36.4
+  ],
+  "template": "ServerStorage.Assets.Decor.CentralFountain"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "BannerPole",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   3.8,
+   16.1,
+   1.8
+  ],
+  "template": "ServerStorage.Assets.Decor.BannerPole"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "BarrelStack",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   4.3,
+   4.4,
+   4.2
+  ],
+  "template": "ServerStorage.Assets.Decor.BarrelStack"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 2,
+  "name": "Bench",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   6.0,
+   4.3,
+   2.3
+  ],
+  "template": "ServerStorage.Assets.Decor.Bench"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "CrateStack",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   5.4,
+   4.6,
+   4.9
+  ],
+  "template": "ServerStorage.Assets.Decor.CrateStack"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 3,
+  "name": "FenceGate",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   8.8,
+   5.5,
+   0.8
+  ],
+  "template": "ServerStorage.Assets.Decor.FenceGate"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 3,
+  "name": "FencePicket",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   8.6,
+   4.4,
+   1.3
+  ],
+  "template": "ServerStorage.Assets.Decor.FencePicket"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "FenceWood",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   8.6,
+   4.2,
+   1.4
+  ],
+  "template": "ServerStorage.Assets.Decor.FenceWood"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 7,
+  "name": "FlowerBed",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   6.4,
+   1.4,
+   3.4
+  ],
+  "template": "ServerStorage.Assets.Decor.FlowerBed"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "Gazebo",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   13.3,
+   17.1,
+   14.8
+  ],
+  "template": "ServerStorage.Assets.Decor.Gazebo"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "HandCart",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   4.3,
+   3.4,
+   6.7
+  ],
+  "template": "ServerStorage.Assets.Decor.HandCart"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "HayCart",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   5.5,
+   6.9,
+   11.3
+  ],
+  "template": "ServerStorage.Assets.Decor.HayCart"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "Haystack",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   7.4,
+   6.4,
+   6.9
+  ],
+  "template": "ServerStorage.Assets.Decor.Haystack"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 2,
+  "name": "HedgeRow",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   8.0,
+   3.9,
+   2.7
+  ],
+  "template": "ServerStorage.Assets.Decor.HedgeRow"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "IronFence",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   9.6,
+   7.1,
+   1.6
+  ],
+  "template": "ServerStorage.Assets.Decor.IronFence"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "KnightStatue",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   5.4,
+   13.5,
+   5.4
+  ],
+  "template": "ServerStorage.Assets.Decor.KnightStatue"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 3,
+  "name": "LampPostIron",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.7,
+   11.1,
+   1.4
+  ],
+  "template": "ServerStorage.Assets.Decor.LampPostIron"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "LampPostOrnate",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   4.3,
+   12.2,
+   1.7
+  ],
+  "template": "ServerStorage.Assets.Decor.LampPostOrnate"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "LampPostWood",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   1.7,
+   9.3,
+   3.3
+  ],
+  "template": "ServerStorage.Assets.Decor.LampPostWood"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 9,
+  "name": "MarketStallBlue",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   9.2,
+   8.8,
+   6.1
+  ],
+  "template": "ServerStorage.Assets.Decor.MarketStallBlue"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 9,
+  "name": "MarketStallGreen",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   8.7,
+   8.8,
+   6.0
+  ],
+  "template": "ServerStorage.Assets.Decor.MarketStallGreen"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 10,
+  "name": "MarketStallRed",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   8.7,
+   8.8,
+   6.0
+  ],
+  "template": "ServerStorage.Assets.Decor.MarketStallRed"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 7,
+  "name": "NoticeBoard",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   6.6,
+   9.1,
+   2.7
+  ],
+  "template": "ServerStorage.Assets.Decor.NoticeBoard"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 6,
+  "name": "Planter",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   3.5,
+   7.7,
+   3.5
+  ],
+  "template": "ServerStorage.Assets.Decor.Planter"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "Sacks",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   4.1,
+   2.6,
+   4.5
+  ],
+  "template": "ServerStorage.Assets.Decor.Sacks"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 10,
+  "name": "Scarecrow",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   5.0,
+   7.9,
+   2.2
+  ],
+  "template": "ServerStorage.Assets.Decor.Scarecrow"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "Signpost",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   5.2,
+   9.0,
+   3.8
+  ],
+  "template": "ServerStorage.Assets.Decor.Signpost"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "StoneWallLow",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   8.0,
+   2.9,
+   2.7
+  ],
+  "template": "ServerStorage.Assets.Decor.StoneWallLow"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 5,
+  "name": "Trough",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   6.6,
+   1.9,
+   3.2
+  ],
+  "template": "ServerStorage.Assets.Decor.Trough"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 7,
+  "name": "WellCity",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   6.8,
+   10.2,
+   6.8
+  ],
+  "template": "ServerStorage.Assets.Decor.WellCity"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 9,
+  "name": "WellVillage",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   6.6,
+   8.2,
+   5.7
+  ],
+  "template": "ServerStorage.Assets.Decor.WellVillage"
+ },
+ {
+  "batch": "SettlementDecor",
+  "category": "Settlement decor",
+  "fbx": "art/Buildings/SettlementDecor.fbx",
+  "from": "Glaze Creations",
+  "kind": "pack",
+  "meshes": 4,
+  "name": "WoodPile",
+  "pack": "packs/Glaze Creations",
+  "size": [
+   5.9,
+   3.4,
+   5.2
+  ],
+  "template": "ServerStorage.Assets.Decor.WoodPile"
  }
 ]

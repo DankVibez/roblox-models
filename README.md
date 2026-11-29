@@ -10,6 +10,7 @@ Every Roblox model we've made or picked, in one place, so any of our games can u
 | `store/store.json` | Creator Store models we use, by asset id, with how to clean each one up. |
 | `links/links.json` | Models of ours that are already on Roblox, by asset id (from any of our games). |
 | `studio/<Game>/` | Models saved straight out of Studio as `.rbxm` / `.rbxmx` files. |
+| `packs/<Game>/` | A game's own Blender models, copied whole with their scripts, `.blend` / `.fbx` files and setup code. The first is [Glaze Creations](packs/Glaze%20Creations/README.md), with 254 models (enemies, weapons, village, town and city buildings, decor). |
 | `uploads/` | The Roblox mesh ids for the Blender models, one file per owner (see [Who can use what](#who-can-use-what)). |
 | `luau/Art.luau` | The code a game uses to build Blender models (`Art.build`) and fit armor to a character (`Art.attach`). |
 | `previews/` | Picture sheets of the Blender models, shown in the catalog. |
@@ -43,6 +44,10 @@ py -3.13 -I tools/art.py preview
 ```
 
 To get its meshes onto Roblox, see [Uploading Blender models](#uploading-blender-models).
+
+**A game's own Blender models** (a game with its own Blender pipeline, like Glaze Creations): copy its scripts,
+`.blend` / `.fbx` files and setup code into `packs/<Game>/`. Add a `models.json` listing the models (follow
+`packs/Glaze Creations/models.json`) and a README saying how to use them. The catalog lists every model in it.
 
 ## Using it in a game
 

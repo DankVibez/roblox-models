@@ -1,0 +1,3477 @@
+{
+ "game": "Glaze Creations",
+ "repo": "https://github.com/DankVibez/Glaze-Creations",
+ "owner": "Glaze Creations Limited",
+ "previews": {
+  "BuildingsCastle": "previews/BuildingsCastle.png",
+  "BuildingsCityCivic": "previews/BuildingsCityCivic.png",
+  "BuildingsCityHouses": "previews/BuildingsCityHouses.png",
+  "BuildingsCityShops": "previews/BuildingsCityShops.png",
+  "BuildingsTown": "previews/BuildingsTown.png",
+  "BuildingsVillage": "previews/BuildingsVillage.png",
+  "SettlementDecor": "previews/SettlementDecor.png",
+  "Floor1MobsA": "previews/Floor1MobsA.png",
+  "Floor1MobsB": "previews/Floor1MobsB.png",
+  "Floor1MobsC": "previews/Floor1MobsC.png",
+  "Floor1MobsD": "previews/Floor1MobsD.png",
+  "Props": "previews/Props.png",
+  "WeaponsA": "previews/WeaponsA.png",
+  "WeaponsB": "previews/WeaponsB.png",
+  "WeaponsC": "previews/WeaponsC.png",
+  "Floor1Foliage": "previews/Floor1Foliage.png"
+ },
+ "models": [
+  {
+   "name": "BlueSlime",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.BlueSlime",
+   "size": [
+    3.0,
+    2.9,
+    2.9
+   ],
+   "meshes": 12,
+   "rig": "Slime"
+  },
+  {
+   "name": "Boar",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Boar",
+   "size": [
+    2.0,
+    3.4,
+    5.7
+   ],
+   "meshes": 26,
+   "rig": "Quadruped"
+  },
+  {
+   "name": "EarthGolem",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.EarthGolem",
+   "size": [
+    7.9,
+    7.8,
+    4.5
+   ],
+   "meshes": 26,
+   "rig": "Biped"
+  },
+  {
+   "name": "EmberSpirit",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.EmberSpirit",
+   "size": [
+    3.0,
+    4.7,
+    2.4
+   ],
+   "meshes": 18,
+   "rig": "Floater",
+   "recolorOf": "ShadowSpirit"
+  },
+  {
+   "name": "FireGolem",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.FireGolem",
+   "size": [
+    7.9,
+    7.8,
+    4.5
+   ],
+   "meshes": 26,
+   "rig": "Biped",
+   "recolorOf": "EarthGolem"
+  },
+  {
+   "name": "ForestSpider",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.ForestSpider",
+   "size": [
+    5.5,
+    2.1,
+    5.6
+   ],
+   "meshes": 24,
+   "rig": "Spider"
+  },
+  {
+   "name": "FrostGolem",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.FrostGolem",
+   "size": [
+    7.9,
+    7.8,
+    4.5
+   ],
+   "meshes": 26,
+   "rig": "Biped",
+   "recolorOf": "EarthGolem"
+  },
+  {
+   "name": "GreenSlime",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.GreenSlime",
+   "size": [
+    2.8,
+    2.8,
+    2.8
+   ],
+   "meshes": 9,
+   "rig": "Slime"
+  },
+  {
+   "name": "KingCrab",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.KingCrab",
+   "size": [
+    10.4,
+    5.2,
+    9.8
+   ],
+   "meshes": 36,
+   "rig": "Crab"
+  },
+  {
+   "name": "LightSpirit",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.LightSpirit",
+   "size": [
+    2.5,
+    3.9,
+    1.9
+   ],
+   "meshes": 17,
+   "rig": "Floater"
+  },
+  {
+   "name": "PinkSlime",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.PinkSlime",
+   "size": [
+    3.2,
+    3.0,
+    3.2
+   ],
+   "meshes": 11,
+   "rig": "Slime"
+  },
+  {
+   "name": "ShadowSpirit",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.ShadowSpirit",
+   "size": [
+    3.0,
+    4.7,
+    2.4
+   ],
+   "meshes": 18,
+   "rig": "Floater"
+  },
+  {
+   "name": "ShoreCrab",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.ShoreCrab",
+   "size": [
+    4.7,
+    2.2,
+    4.0
+   ],
+   "meshes": 29,
+   "rig": "Crab"
+  },
+  {
+   "name": "StormGolem",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.StormGolem",
+   "size": [
+    7.9,
+    7.8,
+    4.5
+   ],
+   "meshes": 26,
+   "rig": "Biped",
+   "recolorOf": "EarthGolem"
+  },
+  {
+   "name": "TrainingDummy",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.TrainingDummy",
+   "size": [
+    4.0,
+    5.4,
+    2.5
+   ],
+   "meshes": 15,
+   "rig": "Post"
+  },
+  {
+   "name": "WindSpirit",
+   "category": "Enemies",
+   "batch": "Floor1MobsA",
+   "fbx": "art/Enemies/Floor1MobsA.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.WindSpirit",
+   "size": [
+    2.5,
+    3.9,
+    1.9
+   ],
+   "meshes": 17,
+   "rig": "Floater",
+   "recolorOf": "LightSpirit"
+  },
+  {
+   "name": "Bear",
+   "category": "Enemies",
+   "batch": "Floor1MobsB",
+   "fbx": "art/Enemies/Floor1MobsB.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Bear",
+   "size": [
+    3.0,
+    5.8,
+    8.0
+   ],
+   "meshes": 36,
+   "rig": "Quadruped"
+  },
+  {
+   "name": "DireWolf",
+   "category": "Enemies",
+   "batch": "Floor1MobsB",
+   "fbx": "art/Enemies/Floor1MobsB.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.DireWolf",
+   "size": [
+    7.5,
+    9.7,
+    14.7
+   ],
+   "meshes": 42,
+   "rig": "Quadruped"
+  },
+  {
+   "name": "ForestWolf",
+   "category": "Enemies",
+   "batch": "Floor1MobsB",
+   "fbx": "art/Enemies/Floor1MobsB.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.ForestWolf",
+   "size": [
+    1.7,
+    3.6,
+    5.5
+   ],
+   "meshes": 34,
+   "rig": "Quadruped"
+  },
+  {
+   "name": "GiantWolf",
+   "category": "Enemies",
+   "batch": "Floor1MobsB",
+   "fbx": "art/Enemies/Floor1MobsB.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.GiantWolf",
+   "size": [
+    4.3,
+    6.6,
+    10.3
+   ],
+   "meshes": 41,
+   "rig": "Quadruped"
+  },
+  {
+   "name": "Gryphon",
+   "category": "Enemies",
+   "batch": "Floor1MobsB",
+   "fbx": "art/Enemies/Floor1MobsB.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Gryphon",
+   "size": [
+    5.0,
+    8.4,
+    13.1
+   ],
+   "meshes": 39,
+   "rig": "Quadruped"
+  },
+  {
+   "name": "Sphinx",
+   "category": "Enemies",
+   "batch": "Floor1MobsB",
+   "fbx": "art/Enemies/Floor1MobsB.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Sphinx",
+   "size": [
+    3.1,
+    7.0,
+    11.4
+   ],
+   "meshes": 35,
+   "rig": "Quadruped"
+  },
+  {
+   "name": "Gnoll",
+   "category": "Enemies",
+   "batch": "Floor1MobsC",
+   "fbx": "art/Enemies/Floor1MobsC.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Gnoll",
+   "size": [
+    3.2,
+    6.5,
+    4.8
+   ],
+   "meshes": 41,
+   "rig": "Biped"
+  },
+  {
+   "name": "Goblin",
+   "category": "Enemies",
+   "batch": "Floor1MobsC",
+   "fbx": "art/Enemies/Floor1MobsC.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Goblin",
+   "size": [
+    2.8,
+    3.9,
+    2.6
+   ],
+   "meshes": 38,
+   "rig": "Biped"
+  },
+  {
+   "name": "GoblinArcher",
+   "category": "Enemies",
+   "batch": "Floor1MobsC",
+   "fbx": "art/Enemies/Floor1MobsC.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.GoblinArcher",
+   "size": [
+    2.4,
+    3.7,
+    2.2
+   ],
+   "meshes": 37,
+   "rig": "Biped"
+  },
+  {
+   "name": "GoblinKing",
+   "category": "Enemies",
+   "batch": "Floor1MobsC",
+   "fbx": "art/Enemies/Floor1MobsC.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.GoblinKing",
+   "size": [
+    6.3,
+    10.0,
+    7.9
+   ],
+   "meshes": 44,
+   "rig": "Biped"
+  },
+  {
+   "name": "Hobgoblin",
+   "category": "Enemies",
+   "batch": "Floor1MobsC",
+   "fbx": "art/Enemies/Floor1MobsC.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Hobgoblin",
+   "size": [
+    3.2,
+    6.8,
+    5.7
+   ],
+   "meshes": 44,
+   "rig": "Biped"
+  },
+  {
+   "name": "Imp",
+   "category": "Enemies",
+   "batch": "Floor1MobsC",
+   "fbx": "art/Enemies/Floor1MobsC.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Imp",
+   "size": [
+    3.0,
+    2.9,
+    2.1
+   ],
+   "meshes": 34,
+   "rig": "Biped"
+  },
+  {
+   "name": "Kobold",
+   "category": "Enemies",
+   "batch": "Floor1MobsC",
+   "fbx": "art/Enemies/Floor1MobsC.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Kobold",
+   "size": [
+    1.1,
+    3.5,
+    3.7
+   ],
+   "meshes": 35,
+   "rig": "Biped"
+  },
+  {
+   "name": "RisenDead",
+   "category": "Enemies",
+   "batch": "Floor1MobsC",
+   "fbx": "art/Enemies/Floor1MobsC.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.RisenDead",
+   "size": [
+    2.1,
+    5.4,
+    2.9
+   ],
+   "meshes": 33,
+   "rig": "Biped",
+   "recolorOf": "Zombie"
+  },
+  {
+   "name": "Zombie",
+   "category": "Enemies",
+   "batch": "Floor1MobsC",
+   "fbx": "art/Enemies/Floor1MobsC.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Zombie",
+   "size": [
+    2.1,
+    5.4,
+    2.9
+   ],
+   "meshes": 33,
+   "rig": "Biped"
+  },
+  {
+   "name": "Bandit",
+   "category": "Enemies",
+   "batch": "Floor1MobsD",
+   "fbx": "art/Enemies/Floor1MobsD.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Bandit",
+   "size": [
+    2.3,
+    5.5,
+    4.1
+   ],
+   "meshes": 40,
+   "rig": "Biped"
+  },
+  {
+   "name": "BanditArcher",
+   "category": "Enemies",
+   "batch": "Floor1MobsD",
+   "fbx": "art/Enemies/Floor1MobsD.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.BanditArcher",
+   "size": [
+    3.3,
+    5.5,
+    3.0
+   ],
+   "meshes": 42,
+   "rig": "Biped"
+  },
+  {
+   "name": "Demon",
+   "category": "Enemies",
+   "batch": "Floor1MobsD",
+   "fbx": "art/Enemies/Floor1MobsD.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Demon",
+   "size": [
+    7.8,
+    10.0,
+    8.1
+   ],
+   "meshes": 41,
+   "rig": "Biped"
+  },
+  {
+   "name": "Minotaur",
+   "category": "Enemies",
+   "batch": "Floor1MobsD",
+   "fbx": "art/Enemies/Floor1MobsD.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Minotaur",
+   "size": [
+    7.0,
+    13.8,
+    12.8
+   ],
+   "meshes": 44,
+   "rig": "Biped"
+  },
+  {
+   "name": "Necromancer",
+   "category": "Enemies",
+   "batch": "Floor1MobsD",
+   "fbx": "art/Enemies/Floor1MobsD.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Necromancer",
+   "size": [
+    7.5,
+    9.1,
+    8.0
+   ],
+   "meshes": 34,
+   "rig": "Floater"
+  },
+  {
+   "name": "Troll",
+   "category": "Enemies",
+   "batch": "Floor1MobsD",
+   "fbx": "art/Enemies/Floor1MobsD.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Troll",
+   "size": [
+    6.7,
+    10.3,
+    10.8
+   ],
+   "meshes": 38,
+   "rig": "Biped"
+  },
+  {
+   "name": "Witch",
+   "category": "Enemies",
+   "batch": "Floor1MobsD",
+   "fbx": "art/Enemies/Floor1MobsD.fbx",
+   "template": "ReplicatedStorage.Assets.Enemies.Witch",
+   "size": [
+    3.9,
+    6.9,
+    4.1
+   ],
+   "meshes": 41,
+   "rig": "Biped"
+  },
+  {
+   "name": "CaptainBrann",
+   "category": "NPCs",
+   "batch": "Props",
+   "fbx": "art/Props/Props.fbx",
+   "template": "ReplicatedStorage.Assets.Npcs.CaptainBrann",
+   "size": [
+    2.9,
+    5.8,
+    1.5
+   ],
+   "meshes": 35,
+   "rig": "Biped"
+  },
+  {
+   "name": "Mira",
+   "category": "NPCs",
+   "batch": "Props",
+   "fbx": "art/Props/Props.fbx",
+   "template": "ReplicatedStorage.Assets.Npcs.Mira",
+   "size": [
+    2.3,
+    5.3,
+    1.5
+   ],
+   "meshes": 32,
+   "rig": "Biped"
+  },
+  {
+   "name": "ScoutPell",
+   "category": "NPCs",
+   "batch": "Props",
+   "fbx": "art/Props/Props.fbx",
+   "template": "ReplicatedStorage.Assets.Npcs.ScoutPell",
+   "size": [
+    2.4,
+    5.5,
+    1.8
+   ],
+   "meshes": 31,
+   "rig": "Biped"
+  },
+  {
+   "name": "Dawnbringer",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Dawnbringer",
+   "size": [
+    2.0,
+    4.9,
+    0.4
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "Demonbane",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Demonbane",
+   "size": [
+    2.1,
+    6.8,
+    0.3
+   ],
+   "meshes": 8
+  },
+  {
+   "name": "Emberbrand",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Emberbrand",
+   "size": [
+    1.5,
+    4.7,
+    0.3
+   ],
+   "meshes": 7
+  },
+  {
+   "name": "GolemheartGreatsword",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.GolemheartGreatsword",
+   "size": [
+    1.4,
+    6.7,
+    0.6
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "IronGreatsword",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.IronGreatsword",
+   "size": [
+    1.8,
+    6.6,
+    0.3
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "IronSword",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.IronSword",
+   "size": [
+    1.2,
+    4.4,
+    0.2
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "KnightBlade",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.KnightBlade",
+   "size": [
+    1.6,
+    4.8,
+    0.3
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "MoonsteelSword",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.MoonsteelSword",
+   "size": [
+    1.0,
+    4.6,
+    0.3
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "OakGreatsword",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.OakGreatsword",
+   "size": [
+    1.4,
+    6.5,
+    0.4
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "Runeblade",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Runeblade",
+   "size": [
+    1.5,
+    4.5,
+    0.3
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "SteelClaymore",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.SteelClaymore",
+   "size": [
+    1.6,
+    6.7,
+    0.2
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "SteelSword",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.SteelSword",
+   "size": [
+    1.5,
+    4.6,
+    0.2
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "StormcallerGreatsword",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.StormcallerGreatsword",
+   "size": [
+    1.6,
+    6.6,
+    0.5
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "TrainingSword",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.TrainingSword",
+   "size": [
+    1.2,
+    4.4,
+    0.2
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "TrollCleaver",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.TrollCleaver",
+   "size": [
+    1.2,
+    6.4,
+    0.4
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "TuskCleaver",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.TuskCleaver",
+   "size": [
+    1.9,
+    6.7,
+    0.3
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "WolfFangSword",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.WolfFangSword",
+   "size": [
+    1.5,
+    4.7,
+    0.3
+   ],
+   "meshes": 7
+  },
+  {
+   "name": "Worldsplitter",
+   "category": "Weapons",
+   "batch": "WeaponsA",
+   "fbx": "art/Weapons/WeaponsA.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Worldsplitter",
+   "size": [
+    2.4,
+    7.6,
+    0.6
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "BambooKatana",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.BambooKatana",
+   "size": [
+    0.5,
+    4.6,
+    0.4
+   ],
+   "meshes": 8
+  },
+  {
+   "name": "BanditShiv",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.BanditShiv",
+   "size": [
+    0.4,
+    2.0,
+    0.2
+   ],
+   "meshes": 7
+  },
+  {
+   "name": "CrimsonLotus",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.CrimsonLotus",
+   "size": [
+    0.9,
+    4.8,
+    0.9
+   ],
+   "meshes": 12
+  },
+  {
+   "name": "DuelistRapier",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.DuelistRapier",
+   "size": [
+    0.9,
+    5.0,
+    0.6
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "FangKnife",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.FangKnife",
+   "size": [
+    0.7,
+    2.1,
+    0.2
+   ],
+   "meshes": 8
+  },
+  {
+   "name": "Heavenfall",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Heavenfall",
+   "size": [
+    1.1,
+    4.9,
+    0.6
+   ],
+   "meshes": 13
+  },
+  {
+   "name": "IronDagger",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.IronDagger",
+   "size": [
+    0.6,
+    1.9,
+    0.2
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "IronKatana",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.IronKatana",
+   "size": [
+    0.5,
+    4.7,
+    0.5
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "IronRapier",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.IronRapier",
+   "size": [
+    0.8,
+    4.7,
+    0.4
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "MoonlitKatana",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.MoonlitKatana",
+   "size": [
+    0.6,
+    4.8,
+    0.6
+   ],
+   "meshes": 10
+  },
+  {
+   "name": "Nightwhisper",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Nightwhisper",
+   "size": [
+    0.8,
+    2.2,
+    0.3
+   ],
+   "meshes": 9
+  },
+  {
+   "name": "PracticeFoil",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.PracticeFoil",
+   "size": [
+    0.5,
+    4.5,
+    0.5
+   ],
+   "meshes": 8
+  },
+  {
+   "name": "RedwrapKatana",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.RedwrapKatana",
+   "size": [
+    0.6,
+    5.3,
+    0.5
+   ],
+   "meshes": 11
+  },
+  {
+   "name": "RoninBlade",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.RoninBlade",
+   "size": [
+    0.6,
+    4.7,
+    0.5
+   ],
+   "meshes": 10
+  },
+  {
+   "name": "Rosethorn",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Rosethorn",
+   "size": [
+    0.8,
+    4.7,
+    0.6
+   ],
+   "meshes": 11
+  },
+  {
+   "name": "RustyKnife",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.RustyKnife",
+   "size": [
+    0.2,
+    1.8,
+    0.1
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "SerpentKris",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.SerpentKris",
+   "size": [
+    0.4,
+    2.2,
+    0.2
+   ],
+   "meshes": 7
+  },
+  {
+   "name": "Shadowfang",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Shadowfang",
+   "size": [
+    0.5,
+    2.1,
+    0.1
+   ],
+   "meshes": 8
+  },
+  {
+   "name": "SilverThorn",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.SilverThorn",
+   "size": [
+    0.9,
+    4.7,
+    0.6
+   ],
+   "meshes": 9
+  },
+  {
+   "name": "Spiritpiercer",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Spiritpiercer",
+   "size": [
+    1.3,
+    4.9,
+    0.5
+   ],
+   "meshes": 8
+  },
+  {
+   "name": "Starneedle",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Starneedle",
+   "size": [
+    1.0,
+    4.8,
+    0.2
+   ],
+   "meshes": 10
+  },
+  {
+   "name": "SteelDirk",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.SteelDirk",
+   "size": [
+    0.2,
+    2.0,
+    0.2
+   ],
+   "meshes": 7
+  },
+  {
+   "name": "SteelKatana",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.SteelKatana",
+   "size": [
+    0.6,
+    4.7,
+    0.5
+   ],
+   "meshes": 7
+  },
+  {
+   "name": "SteelRapier",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.SteelRapier",
+   "size": [
+    0.9,
+    4.7,
+    0.5
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "Swiftsting",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Swiftsting",
+   "size": [
+    1.0,
+    4.8,
+    0.2
+   ],
+   "meshes": 11
+  },
+  {
+   "name": "Thunderclap",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Thunderclap",
+   "size": [
+    0.7,
+    4.8,
+    0.6
+   ],
+   "meshes": 9
+  },
+  {
+   "name": "VenomEdge",
+   "category": "Weapons",
+   "batch": "WeaponsB",
+   "fbx": "art/Weapons/WeaponsB.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.VenomEdge",
+   "size": [
+    1.0,
+    2.1,
+    0.2
+   ],
+   "meshes": 8
+  },
+  {
+   "name": "ApprenticeStaff",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.ApprenticeStaff",
+   "size": [
+    0.3,
+    7.1,
+    0.3
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "EmberStaff",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.EmberStaff",
+   "size": [
+    0.5,
+    7.1,
+    0.4
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "FlangedMace",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.FlangedMace",
+   "size": [
+    0.6,
+    3.6,
+    0.7
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "FrostwoodStaff",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.FrostwoodStaff",
+   "size": [
+    0.9,
+    7.3,
+    0.9
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "GolemFist",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.GolemFist",
+   "size": [
+    0.7,
+    3.4,
+    0.8
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "HexweaverStaff",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.HexweaverStaff",
+   "size": [
+    1.5,
+    7.3,
+    1.2
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "HobCrusher",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.HobCrusher",
+   "size": [
+    1.5,
+    3.4,
+    0.6
+   ],
+   "meshes": 7
+  },
+  {
+   "name": "InfernalMorningstar",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.InfernalMorningstar",
+   "size": [
+    1.1,
+    3.9,
+    1.1
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "IronMace",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.IronMace",
+   "size": [
+    0.9,
+    3.6,
+    0.9
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "IronwoodStaff",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.IronwoodStaff",
+   "size": [
+    0.4,
+    7.1,
+    0.4
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "Kingbreaker",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.Kingbreaker",
+   "size": [
+    1.5,
+    4.1,
+    1.4
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "OakStaff",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.OakStaff",
+   "size": [
+    0.9,
+    7.1,
+    0.9
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "SoulreaperStaff",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.SoulreaperStaff",
+   "size": [
+    2.5,
+    8.3,
+    0.8
+   ],
+   "meshes": 9
+  },
+  {
+   "name": "SpikedCudgel",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.SpikedCudgel",
+   "size": [
+    0.9,
+    3.7,
+    0.9
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "SpiritbloomStaff",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.SpiritbloomStaff",
+   "size": [
+    1.2,
+    7.2,
+    1.1
+   ],
+   "meshes": 7
+  },
+  {
+   "name": "StormglassStaff",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.StormglassStaff",
+   "size": [
+    0.6,
+    7.4,
+    0.6
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "ThunderMaul",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.ThunderMaul",
+   "size": [
+    1.3,
+    3.6,
+    0.5
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "WoodenClub",
+   "category": "Weapons",
+   "batch": "WeaponsC",
+   "fbx": "art/Weapons/WeaponsC.fbx",
+   "template": "ReplicatedStorage.Assets.Weapons.WoodenClub",
+   "size": [
+    0.5,
+    3.8,
+    0.5
+   ],
+   "meshes": 3
+  },
+  {
+   "name": "FloorGate",
+   "category": "Props",
+   "batch": "Props",
+   "fbx": "art/Props/Props.fbx",
+   "template": "ReplicatedStorage.Assets.Props.FloorGate",
+   "size": [
+    21.2,
+    26.8,
+    11.4
+   ],
+   "meshes": 18
+  },
+  {
+   "name": "LootBag",
+   "category": "Props",
+   "batch": "Props",
+   "fbx": "art/Props/Props.fbx",
+   "template": "ReplicatedStorage.Assets.Props.LootBag",
+   "size": [
+    1.2,
+    1.5,
+    1.2
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "LootCoin",
+   "category": "Props",
+   "batch": "Props",
+   "fbx": "art/Props/Props.fbx",
+   "template": "ReplicatedStorage.Assets.Props.LootCoin",
+   "size": [
+    1.2,
+    0.6,
+    1.1
+   ],
+   "meshes": 2
+  },
+  {
+   "name": "LootPotion",
+   "category": "Props",
+   "batch": "Props",
+   "fbx": "art/Props/Props.fbx",
+   "template": "ReplicatedStorage.Assets.Props.LootPotion",
+   "size": [
+    0.9,
+    1.1,
+    0.9
+   ],
+   "meshes": 7
+  },
+  {
+   "name": "Waystone",
+   "category": "Props",
+   "batch": "Props",
+   "fbx": "art/Props/Props.fbx",
+   "template": "ReplicatedStorage.Assets.Props.Waystone",
+   "size": [
+    9.3,
+    10.9,
+    8.5
+   ],
+   "meshes": 8
+  },
+  {
+   "name": "BirchTree",
+   "category": "Foliage",
+   "batch": "Floor1Foliage",
+   "fbx": "art/Foliage/Floor1Foliage.fbx",
+   "template": "ReplicatedStorage.Assets.Foliage.BirchTree",
+   "meshes": 2
+  },
+  {
+   "name": "Bush",
+   "category": "Foliage",
+   "batch": "Floor1Foliage",
+   "fbx": "art/Foliage/Floor1Foliage.fbx",
+   "template": "ReplicatedStorage.Assets.Foliage.Bush",
+   "meshes": 1
+  },
+  {
+   "name": "OakTree",
+   "category": "Foliage",
+   "batch": "Floor1Foliage",
+   "fbx": "art/Foliage/Floor1Foliage.fbx",
+   "template": "ReplicatedStorage.Assets.Foliage.OakTree",
+   "meshes": 2
+  },
+  {
+   "name": "PineTree",
+   "category": "Foliage",
+   "batch": "Floor1Foliage",
+   "fbx": "art/Foliage/Floor1Foliage.fbx",
+   "template": "ReplicatedStorage.Assets.Foliage.PineTree",
+   "meshes": 2
+  },
+  {
+   "name": "Barn",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.Barn",
+   "size": [
+    26.1,
+    37.3,
+    33.8
+   ],
+   "meshes": 14,
+   "tier": "Village"
+  },
+  {
+   "name": "ChickenCoop",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChickenCoop",
+   "size": [
+    16.0,
+    7.8,
+    8.6
+   ],
+   "meshes": 15,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse1",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse1",
+   "size": [
+    32.2,
+    37.6,
+    23.1
+   ],
+   "meshes": 18,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse10",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse10",
+   "size": [
+    34.2,
+    36.9,
+    20.7
+   ],
+   "meshes": 18,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse11",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse11",
+   "size": [
+    34.7,
+    36.3,
+    27.8
+   ],
+   "meshes": 20,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse12",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse12",
+   "size": [
+    34.7,
+    40.7,
+    26.5
+   ],
+   "meshes": 20,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse13",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse13",
+   "size": [
+    35.8,
+    42.0,
+    26.1
+   ],
+   "meshes": 16,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse14",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse14",
+   "size": [
+    34.6,
+    32.3,
+    31.2
+   ],
+   "meshes": 17,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse15",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse15",
+   "size": [
+    37.3,
+    37.0,
+    20.2
+   ],
+   "meshes": 18,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse16",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse16",
+   "size": [
+    36.4,
+    39.3,
+    28.7
+   ],
+   "meshes": 20,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse17",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse17",
+   "size": [
+    34.8,
+    43.2,
+    26.8
+   ],
+   "meshes": 18,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse18",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse18",
+   "size": [
+    37.8,
+    38.9,
+    28.2
+   ],
+   "meshes": 22,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse2",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse2",
+   "size": [
+    36.7,
+    40.7,
+    29.5
+   ],
+   "meshes": 21,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse3",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse3",
+   "size": [
+    33.3,
+    39.2,
+    28.3
+   ],
+   "meshes": 21,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse4",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse4",
+   "size": [
+    38.1,
+    36.1,
+    28.5
+   ],
+   "meshes": 17,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse5",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse5",
+   "size": [
+    29.5,
+    39.3,
+    24.1
+   ],
+   "meshes": 16,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse6",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse6",
+   "size": [
+    34.8,
+    36.4,
+    27.4
+   ],
+   "meshes": 19,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse7",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse7",
+   "size": [
+    37.3,
+    37.4,
+    25.6
+   ],
+   "meshes": 20,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse8",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse8",
+   "size": [
+    31.5,
+    39.3,
+    27.9
+   ],
+   "meshes": 18,
+   "tier": "Village"
+  },
+  {
+   "name": "ChiefHouse9",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.ChiefHouse9",
+   "size": [
+    34.7,
+    35.5,
+    31.4
+   ],
+   "meshes": 19,
+   "tier": "Village"
+  },
+  {
+   "name": "FarmHouse",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.FarmHouse",
+   "size": [
+    30.3,
+    25.9,
+    18.9
+   ],
+   "meshes": 21,
+   "tier": "Village"
+  },
+  {
+   "name": "Granary",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.Granary",
+   "size": [
+    14.0,
+    18.6,
+    14.9
+   ],
+   "meshes": 11,
+   "tier": "Village"
+  },
+  {
+   "name": "Stable",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.Stable",
+   "size": [
+    28.0,
+    18.1,
+    16.9
+   ],
+   "meshes": 12,
+   "tier": "Village"
+  },
+  {
+   "name": "VillageCottageA",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.VillageCottageA",
+   "size": [
+    22.6,
+    25.3,
+    23.6
+   ],
+   "meshes": 16,
+   "tier": "Village"
+  },
+  {
+   "name": "VillageCottageB",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.VillageCottageB",
+   "size": [
+    21.4,
+    26.9,
+    16.4
+   ],
+   "meshes": 18,
+   "tier": "Village"
+  },
+  {
+   "name": "VillageCottageC",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.VillageCottageC",
+   "size": [
+    23.2,
+    21.3,
+    18.6
+   ],
+   "meshes": 18,
+   "tier": "Village"
+  },
+  {
+   "name": "VillageCottageD",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.VillageCottageD",
+   "size": [
+    22.3,
+    23.3,
+    20.0
+   ],
+   "meshes": 21,
+   "tier": "Village"
+  },
+  {
+   "name": "VillageInn",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.VillageInn",
+   "size": [
+    27.4,
+    37.1,
+    23.4
+   ],
+   "meshes": 24,
+   "tier": "Village"
+  },
+  {
+   "name": "VillageLonghouse",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.VillageLonghouse",
+   "size": [
+    40.0,
+    25.7,
+    20.6
+   ],
+   "meshes": 18,
+   "tier": "Village"
+  },
+  {
+   "name": "VillageShrine",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.VillageShrine",
+   "size": [
+    15.1,
+    22.9,
+    17.0
+   ],
+   "meshes": 14,
+   "tier": "Village"
+  },
+  {
+   "name": "VillageTwoStory",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.VillageTwoStory",
+   "size": [
+    16.0,
+    36.9,
+    18.3
+   ],
+   "meshes": 21,
+   "tier": "Village"
+  },
+  {
+   "name": "Windmill",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.Windmill",
+   "size": [
+    23.3,
+    37.7,
+    23.3
+   ],
+   "meshes": 17,
+   "tier": "Village"
+  },
+  {
+   "name": "WorkShed",
+   "category": "Village buildings",
+   "batch": "BuildingsVillage",
+   "fbx": "art/Buildings/BuildingsVillage.fbx",
+   "template": "ServerStorage.Assets.Buildings.WorkShed",
+   "size": [
+    19.4,
+    11.6,
+    13.5
+   ],
+   "meshes": 10,
+   "tier": "Village"
+  },
+  {
+   "name": "Apothecary",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.Apothecary",
+   "size": [
+    21.6,
+    40.0,
+    24.1
+   ],
+   "meshes": 23,
+   "tier": "Town"
+  },
+  {
+   "name": "Bakery",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.Bakery",
+   "size": [
+    32.3,
+    27.9,
+    22.1
+   ],
+   "meshes": 24,
+   "tier": "Town"
+  },
+  {
+   "name": "EarlManor",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.EarlManor",
+   "size": [
+    56.3,
+    57.4,
+    41.5
+   ],
+   "meshes": 40,
+   "tier": "Town",
+   "interior": true
+  },
+  {
+   "name": "GuardHouse",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.GuardHouse",
+   "size": [
+    26.9,
+    34.0,
+    25.1
+   ],
+   "meshes": 18,
+   "tier": "Town"
+  },
+  {
+   "name": "Tailor",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.Tailor",
+   "size": [
+    25.3,
+    34.7,
+    21.4
+   ],
+   "meshes": 23,
+   "tier": "Town"
+  },
+  {
+   "name": "TownBlacksmith",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownBlacksmith",
+   "size": [
+    38.6,
+    30.9,
+    27.7
+   ],
+   "meshes": 24,
+   "tier": "Town",
+   "interior": true
+  },
+  {
+   "name": "TownChapel",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownChapel",
+   "size": [
+    28.1,
+    54.2,
+    38.0
+   ],
+   "meshes": 17,
+   "tier": "Town"
+  },
+  {
+   "name": "TownGate",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownGate",
+   "size": [
+    40.5,
+    45.0,
+    17.9
+   ],
+   "meshes": 11,
+   "tier": "Town"
+  },
+  {
+   "name": "TownGeneralStore",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownGeneralStore",
+   "size": [
+    29.4,
+    35.5,
+    25.9
+   ],
+   "meshes": 40,
+   "tier": "Town",
+   "interior": true
+  },
+  {
+   "name": "TownHall",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownHall",
+   "size": [
+    35.3,
+    60.0,
+    26.3
+   ],
+   "meshes": 19,
+   "tier": "Town"
+  },
+  {
+   "name": "TownHouseA",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownHouseA",
+   "size": [
+    21.2,
+    48.8,
+    23.8
+   ],
+   "meshes": 16,
+   "tier": "Town"
+  },
+  {
+   "name": "TownHouseB",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownHouseB",
+   "size": [
+    22.9,
+    37.3,
+    23.7
+   ],
+   "meshes": 22,
+   "tier": "Town"
+  },
+  {
+   "name": "TownHouseC",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownHouseC",
+   "size": [
+    25.7,
+    46.3,
+    22.9
+   ],
+   "meshes": 18,
+   "tier": "Town"
+  },
+  {
+   "name": "TownHouseD",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownHouseD",
+   "size": [
+    20.4,
+    39.5,
+    22.3
+   ],
+   "meshes": 24,
+   "tier": "Town"
+  },
+  {
+   "name": "TownHouseE",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownHouseE",
+   "size": [
+    28.6,
+    36.4,
+    25.2
+   ],
+   "meshes": 17,
+   "tier": "Town"
+  },
+  {
+   "name": "TownHouseF",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownHouseF",
+   "size": [
+    28.2,
+    45.4,
+    26.8
+   ],
+   "meshes": 17,
+   "tier": "Town"
+  },
+  {
+   "name": "TownHouseG",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownHouseG",
+   "size": [
+    28.0,
+    41.5,
+    21.2
+   ],
+   "meshes": 15,
+   "tier": "Town"
+  },
+  {
+   "name": "TownHouseH",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownHouseH",
+   "size": [
+    24.8,
+    45.1,
+    23.1
+   ],
+   "meshes": 14,
+   "tier": "Town"
+  },
+  {
+   "name": "TownHouseI",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownHouseI",
+   "size": [
+    28.8,
+    35.7,
+    21.5
+   ],
+   "meshes": 18,
+   "tier": "Town"
+  },
+  {
+   "name": "TownHouseJ",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownHouseJ",
+   "size": [
+    22.9,
+    34.5,
+    25.3
+   ],
+   "meshes": 19,
+   "tier": "Town"
+  },
+  {
+   "name": "TownHouseK",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownHouseK",
+   "size": [
+    20.4,
+    49.9,
+    20.8
+   ],
+   "meshes": 14,
+   "tier": "Town"
+  },
+  {
+   "name": "TownHouseL",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownHouseL",
+   "size": [
+    28.6,
+    35.5,
+    21.7
+   ],
+   "meshes": 18,
+   "tier": "Town"
+  },
+  {
+   "name": "TownInn",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownInn",
+   "size": [
+    34.7,
+    38.1,
+    30.1
+   ],
+   "meshes": 38,
+   "tier": "Town",
+   "interior": true
+  },
+  {
+   "name": "TownStable",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.TownStable",
+   "size": [
+    31.4,
+    25.4,
+    23.2
+   ],
+   "meshes": 17,
+   "tier": "Town"
+  },
+  {
+   "name": "Warehouse",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.Warehouse",
+   "size": [
+    28.1,
+    30.8,
+    34.9
+   ],
+   "meshes": 16,
+   "tier": "Town"
+  },
+  {
+   "name": "WatchTower",
+   "category": "Town buildings",
+   "batch": "BuildingsTown",
+   "fbx": "art/Buildings/BuildingsTown.fbx",
+   "template": "ServerStorage.Assets.Buildings.WatchTower",
+   "size": [
+    17.7,
+    56.8,
+    19.2
+   ],
+   "meshes": 15,
+   "tier": "Town"
+  },
+  {
+   "name": "CityGatehouse",
+   "category": "City buildings",
+   "batch": "BuildingsCastle",
+   "fbx": "art/Buildings/BuildingsCastle.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityGatehouse",
+   "size": [
+    54.6,
+    64.6,
+    21.0
+   ],
+   "meshes": 12,
+   "tier": "City"
+  },
+  {
+   "name": "CityWallSegment",
+   "category": "City buildings",
+   "batch": "BuildingsCastle",
+   "fbx": "art/Buildings/BuildingsCastle.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityWallSegment",
+   "size": [
+    40.0,
+    26.4,
+    11.2
+   ],
+   "meshes": 9,
+   "tier": "City"
+  },
+  {
+   "name": "CityWallTower",
+   "category": "City buildings",
+   "batch": "BuildingsCastle",
+   "fbx": "art/Buildings/BuildingsCastle.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityWallTower",
+   "size": [
+    19.0,
+    53.4,
+    19.0
+   ],
+   "meshes": 10,
+   "tier": "City"
+  },
+  {
+   "name": "KingsCastle",
+   "category": "City buildings",
+   "batch": "BuildingsCastle",
+   "fbx": "art/Buildings/BuildingsCastle.fbx",
+   "template": "ServerStorage.Assets.Buildings.KingsCastle",
+   "size": [
+    162.0,
+    118.9,
+    146.8
+   ],
+   "meshes": 46,
+   "tier": "Castle",
+   "interior": true
+  },
+  {
+   "name": "Barracks",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.Barracks",
+   "size": [
+    50.0,
+    35.6,
+    55.6
+   ],
+   "meshes": 25,
+   "tier": "CityInner"
+  },
+  {
+   "name": "Bathhouse",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.Bathhouse",
+   "size": [
+    45.6,
+    45.2,
+    44.9
+   ],
+   "meshes": 19,
+   "tier": "CityInner"
+  },
+  {
+   "name": "Cathedral",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.Cathedral",
+   "size": [
+    53.0,
+    96.0,
+    96.1
+   ],
+   "meshes": 37,
+   "tier": "CityInner",
+   "interior": true
+  },
+  {
+   "name": "ClockTower",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.ClockTower",
+   "size": [
+    21.0,
+    91.6,
+    21.1
+   ],
+   "meshes": 19,
+   "tier": "CityInner"
+  },
+  {
+   "name": "MageTower",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.MageTower",
+   "size": [
+    22.6,
+    97.6,
+    23.9
+   ],
+   "meshes": 19,
+   "tier": "CityInner"
+  },
+  {
+   "name": "NobleManorA",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.NobleManorA",
+   "size": [
+    57.0,
+    62.3,
+    65.2
+   ],
+   "meshes": 26,
+   "tier": "CityNoble"
+  },
+  {
+   "name": "NobleManorB",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.NobleManorB",
+   "size": [
+    53.0,
+    56.1,
+    62.4
+   ],
+   "meshes": 23,
+   "tier": "CityNoble"
+  },
+  {
+   "name": "NobleManorC",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.NobleManorC",
+   "size": [
+    61.0,
+    44.6,
+    56.9
+   ],
+   "meshes": 25,
+   "tier": "CityNoble"
+  },
+  {
+   "name": "NobleManorD",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.NobleManorD",
+   "size": [
+    57.0,
+    45.8,
+    62.8
+   ],
+   "meshes": 27,
+   "tier": "CityNoble"
+  },
+  {
+   "name": "NobleManorE",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.NobleManorE",
+   "size": [
+    49.0,
+    63.6,
+    55.5
+   ],
+   "meshes": 22,
+   "tier": "CityNoble"
+  },
+  {
+   "name": "NobleManorF",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.NobleManorF",
+   "size": [
+    57.0,
+    48.9,
+    60.8
+   ],
+   "meshes": 25,
+   "tier": "CityNoble"
+  },
+  {
+   "name": "NobleManorG",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.NobleManorG",
+   "size": [
+    51.8,
+    38.4,
+    42.5
+   ],
+   "meshes": 27,
+   "tier": "CityNoble"
+  },
+  {
+   "name": "NobleManorH",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.NobleManorH",
+   "size": [
+    58.9,
+    50.4,
+    55.8
+   ],
+   "meshes": 31,
+   "tier": "CityNoble"
+  },
+  {
+   "name": "Treasury",
+   "category": "City buildings",
+   "batch": "BuildingsCityCivic",
+   "fbx": "art/Buildings/BuildingsCityCivic.fbx",
+   "template": "ServerStorage.Assets.Buildings.Treasury",
+   "size": [
+    40.4,
+    37.3,
+    38.6
+   ],
+   "meshes": 13,
+   "tier": "CityInner"
+  },
+  {
+   "name": "CityInnerHouseA",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityInnerHouseA",
+   "size": [
+    20.0,
+    52.9,
+    26.6
+   ],
+   "meshes": 12,
+   "tier": "CityInner"
+  },
+  {
+   "name": "CityInnerHouseB",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityInnerHouseB",
+   "size": [
+    31.0,
+    71.9,
+    30.6
+   ],
+   "meshes": 13,
+   "tier": "CityInner"
+  },
+  {
+   "name": "CityInnerHouseC",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityInnerHouseC",
+   "size": [
+    24.4,
+    43.8,
+    25.2
+   ],
+   "meshes": 11,
+   "tier": "CityInner"
+  },
+  {
+   "name": "CityInnerHouseD",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityInnerHouseD",
+   "size": [
+    16.5,
+    57.7,
+    26.6
+   ],
+   "meshes": 12,
+   "tier": "CityInner"
+  },
+  {
+   "name": "CityInnerHouseE",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityInnerHouseE",
+   "size": [
+    24.0,
+    49.1,
+    27.2
+   ],
+   "meshes": 16,
+   "tier": "CityInner"
+  },
+  {
+   "name": "CityInnerHouseF",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityInnerHouseF",
+   "size": [
+    28.2,
+    54.5,
+    27.0
+   ],
+   "meshes": 12,
+   "tier": "CityInner"
+  },
+  {
+   "name": "CityInnerHouseG",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityInnerHouseG",
+   "size": [
+    21.7,
+    50.8,
+    27.2
+   ],
+   "meshes": 12,
+   "tier": "CityInner"
+  },
+  {
+   "name": "CityInnerHouseH",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityInnerHouseH",
+   "size": [
+    24.6,
+    52.4,
+    25.8
+   ],
+   "meshes": 13,
+   "tier": "CityInner"
+  },
+  {
+   "name": "CityInnerHouseI",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityInnerHouseI",
+   "size": [
+    18.6,
+    62.7,
+    28.6
+   ],
+   "meshes": 12,
+   "tier": "CityInner"
+  },
+  {
+   "name": "CityInnerHouseJ",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityInnerHouseJ",
+   "size": [
+    26.1,
+    58.0,
+    28.2
+   ],
+   "meshes": 12,
+   "tier": "CityInner"
+  },
+  {
+   "name": "CityInnerHouseK",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityInnerHouseK",
+   "size": [
+    18.1,
+    59.5,
+    26.4
+   ],
+   "meshes": 13,
+   "tier": "CityInner"
+  },
+  {
+   "name": "CityInnerHouseL",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityInnerHouseL",
+   "size": [
+    20.1,
+    55.1,
+    25.3
+   ],
+   "meshes": 14,
+   "tier": "CityInner"
+  },
+  {
+   "name": "CityOuterHouseA",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityOuterHouseA",
+   "size": [
+    14.6,
+    48.6,
+    25.6
+   ],
+   "meshes": 17,
+   "tier": "CityOuter"
+  },
+  {
+   "name": "CityOuterHouseB",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityOuterHouseB",
+   "size": [
+    30.1,
+    37.0,
+    24.1
+   ],
+   "meshes": 20,
+   "tier": "CityOuter"
+  },
+  {
+   "name": "CityOuterHouseC",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityOuterHouseC",
+   "size": [
+    18.0,
+    36.1,
+    23.2
+   ],
+   "meshes": 14,
+   "tier": "CityOuter"
+  },
+  {
+   "name": "CityOuterHouseD",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityOuterHouseD",
+   "size": [
+    15.6,
+    46.9,
+    24.8
+   ],
+   "meshes": 14,
+   "tier": "CityOuter"
+  },
+  {
+   "name": "CityOuterHouseE",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityOuterHouseE",
+   "size": [
+    24.5,
+    35.5,
+    24.9
+   ],
+   "meshes": 16,
+   "tier": "CityOuter"
+  },
+  {
+   "name": "CityOuterHouseF",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityOuterHouseF",
+   "size": [
+    16.1,
+    36.3,
+    23.7
+   ],
+   "meshes": 21,
+   "tier": "CityOuter"
+  },
+  {
+   "name": "CityOuterHouseG",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityOuterHouseG",
+   "size": [
+    29.4,
+    48.2,
+    25.1
+   ],
+   "meshes": 20,
+   "tier": "CityOuter"
+  },
+  {
+   "name": "CityOuterHouseH",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityOuterHouseH",
+   "size": [
+    22.0,
+    34.6,
+    21.9
+   ],
+   "meshes": 14,
+   "tier": "CityOuter"
+  },
+  {
+   "name": "CityOuterHouseI",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityOuterHouseI",
+   "size": [
+    16.6,
+    46.3,
+    23.5
+   ],
+   "meshes": 20,
+   "tier": "CityOuter"
+  },
+  {
+   "name": "CityOuterHouseJ",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityOuterHouseJ",
+   "size": [
+    18.1,
+    33.2,
+    25.5
+   ],
+   "meshes": 16,
+   "tier": "CityOuter"
+  },
+  {
+   "name": "CityOuterHouseK",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityOuterHouseK",
+   "size": [
+    31.6,
+    45.5,
+    23.4
+   ],
+   "meshes": 21,
+   "tier": "CityOuter"
+  },
+  {
+   "name": "CityOuterHouseL",
+   "category": "City buildings",
+   "batch": "BuildingsCityHouses",
+   "fbx": "art/Buildings/BuildingsCityHouses.fbx",
+   "template": "ServerStorage.Assets.Buildings.CityOuterHouseL",
+   "size": [
+    14.0,
+    48.3,
+    18.8
+   ],
+   "meshes": 13,
+   "tier": "CityOuter"
+  },
+  {
+   "name": "EnchantingShop",
+   "category": "City buildings",
+   "batch": "BuildingsCityShops",
+   "fbx": "art/Buildings/BuildingsCityShops.fbx",
+   "template": "ServerStorage.Assets.Buildings.EnchantingShop",
+   "size": [
+    32.2,
+    54.6,
+    34.7
+   ],
+   "meshes": 38,
+   "tier": "CityInner",
+   "interior": true
+  },
+  {
+   "name": "GrandBlacksmith",
+   "category": "City buildings",
+   "batch": "BuildingsCityShops",
+   "fbx": "art/Buildings/BuildingsCityShops.fbx",
+   "template": "ServerStorage.Assets.Buildings.GrandBlacksmith",
+   "size": [
+    40.2,
+    33.8,
+    38.9
+   ],
+   "meshes": 32,
+   "tier": "CityInner",
+   "interior": true
+  },
+  {
+   "name": "GrandTavern",
+   "category": "City buildings",
+   "batch": "BuildingsCityShops",
+   "fbx": "art/Buildings/BuildingsCityShops.fbx",
+   "template": "ServerStorage.Assets.Buildings.GrandTavern",
+   "size": [
+    45.9,
+    44.5,
+    37.9
+   ],
+   "meshes": 35,
+   "tier": "CityInner",
+   "interior": true
+  },
+  {
+   "name": "GuildHall",
+   "category": "City buildings",
+   "batch": "BuildingsCityShops",
+   "fbx": "art/Buildings/BuildingsCityShops.fbx",
+   "template": "ServerStorage.Assets.Buildings.GuildHall",
+   "size": [
+    43.7,
+    46.7,
+    45.4
+   ],
+   "meshes": 35,
+   "tier": "CityInner",
+   "interior": true
+  },
+  {
+   "name": "MerchantAlchemist",
+   "category": "City buildings",
+   "batch": "BuildingsCityShops",
+   "fbx": "art/Buildings/BuildingsCityShops.fbx",
+   "template": "ServerStorage.Assets.Buildings.MerchantAlchemist",
+   "size": [
+    27.8,
+    35.6,
+    30.2
+   ],
+   "meshes": 42,
+   "tier": "CityInner",
+   "interior": true
+  },
+  {
+   "name": "MerchantArmory",
+   "category": "City buildings",
+   "batch": "BuildingsCityShops",
+   "fbx": "art/Buildings/BuildingsCityShops.fbx",
+   "template": "ServerStorage.Assets.Buildings.MerchantArmory",
+   "size": [
+    35.0,
+    37.1,
+    31.3
+   ],
+   "meshes": 23,
+   "tier": "CityInner",
+   "interior": true
+  },
+  {
+   "name": "MerchantGeneral",
+   "category": "City buildings",
+   "batch": "BuildingsCityShops",
+   "fbx": "art/Buildings/BuildingsCityShops.fbx",
+   "template": "ServerStorage.Assets.Buildings.MerchantGeneral",
+   "size": [
+    41.5,
+    47.8,
+    36.8
+   ],
+   "meshes": 42,
+   "tier": "CityInner",
+   "interior": true
+  },
+  {
+   "name": "MerchantJeweler",
+   "category": "City buildings",
+   "batch": "BuildingsCityShops",
+   "fbx": "art/Buildings/BuildingsCityShops.fbx",
+   "template": "ServerStorage.Assets.Buildings.MerchantJeweler",
+   "size": [
+    27.6,
+    28.4,
+    26.9
+   ],
+   "meshes": 26,
+   "tier": "CityInner",
+   "interior": true
+  },
+  {
+   "name": "CentralFountain",
+   "category": "Settlement decor",
+   "batch": "BuildingsCastle",
+   "fbx": "art/Buildings/BuildingsCastle.fbx",
+   "template": "ServerStorage.Assets.Decor.CentralFountain",
+   "size": [
+    36.4,
+    33.7,
+    36.4
+   ],
+   "meshes": 9
+  },
+  {
+   "name": "BannerPole",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.BannerPole",
+   "size": [
+    3.8,
+    16.1,
+    1.8
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "BarrelStack",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.BarrelStack",
+   "size": [
+    4.3,
+    4.4,
+    4.2
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "Bench",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.Bench",
+   "size": [
+    6.0,
+    4.3,
+    2.3
+   ],
+   "meshes": 2
+  },
+  {
+   "name": "CrateStack",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.CrateStack",
+   "size": [
+    5.4,
+    4.6,
+    4.9
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "FenceGate",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.FenceGate",
+   "size": [
+    8.8,
+    5.5,
+    0.8
+   ],
+   "meshes": 3
+  },
+  {
+   "name": "FencePicket",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.FencePicket",
+   "size": [
+    8.6,
+    4.4,
+    1.3
+   ],
+   "meshes": 3
+  },
+  {
+   "name": "FenceWood",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.FenceWood",
+   "size": [
+    8.6,
+    4.2,
+    1.4
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "FlowerBed",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.FlowerBed",
+   "size": [
+    6.4,
+    1.4,
+    3.4
+   ],
+   "meshes": 7
+  },
+  {
+   "name": "Gazebo",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.Gazebo",
+   "size": [
+    13.3,
+    17.1,
+    14.8
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "HandCart",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.HandCart",
+   "size": [
+    4.3,
+    3.4,
+    6.7
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "HayCart",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.HayCart",
+   "size": [
+    5.5,
+    6.9,
+    11.3
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "Haystack",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.Haystack",
+   "size": [
+    7.4,
+    6.4,
+    6.9
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "HedgeRow",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.HedgeRow",
+   "size": [
+    8.0,
+    3.9,
+    2.7
+   ],
+   "meshes": 2
+  },
+  {
+   "name": "IronFence",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.IronFence",
+   "size": [
+    9.6,
+    7.1,
+    1.6
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "KnightStatue",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.KnightStatue",
+   "size": [
+    5.4,
+    13.5,
+    5.4
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "LampPostIron",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.LampPostIron",
+   "size": [
+    1.7,
+    11.1,
+    1.4
+   ],
+   "meshes": 3
+  },
+  {
+   "name": "LampPostOrnate",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.LampPostOrnate",
+   "size": [
+    4.3,
+    12.2,
+    1.7
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "LampPostWood",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.LampPostWood",
+   "size": [
+    1.7,
+    9.3,
+    3.3
+   ],
+   "meshes": 4
+  },
+  {
+   "name": "MarketStallBlue",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.MarketStallBlue",
+   "size": [
+    9.2,
+    8.8,
+    6.1
+   ],
+   "meshes": 9
+  },
+  {
+   "name": "MarketStallGreen",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.MarketStallGreen",
+   "size": [
+    8.7,
+    8.8,
+    6.0
+   ],
+   "meshes": 9
+  },
+  {
+   "name": "MarketStallRed",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.MarketStallRed",
+   "size": [
+    8.7,
+    8.8,
+    6.0
+   ],
+   "meshes": 10
+  },
+  {
+   "name": "NoticeBoard",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.NoticeBoard",
+   "size": [
+    6.6,
+    9.1,
+    2.7
+   ],
+   "meshes": 7
+  },
+  {
+   "name": "Planter",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.Planter",
+   "size": [
+    3.5,
+    7.7,
+    3.5
+   ],
+   "meshes": 6
+  },
+  {
+   "name": "Sacks",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.Sacks",
+   "size": [
+    4.1,
+    2.6,
+    4.5
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "Scarecrow",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.Scarecrow",
+   "size": [
+    5.0,
+    7.9,
+    2.2
+   ],
+   "meshes": 10
+  },
+  {
+   "name": "Signpost",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.Signpost",
+   "size": [
+    5.2,
+    9.0,
+    3.8
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "StoneWallLow",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.StoneWallLow",
+   "size": [
+    8.0,
+    2.9,
+    2.7
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "Trough",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.Trough",
+   "size": [
+    6.6,
+    1.9,
+    3.2
+   ],
+   "meshes": 5
+  },
+  {
+   "name": "WellCity",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.WellCity",
+   "size": [
+    6.8,
+    10.2,
+    6.8
+   ],
+   "meshes": 7
+  },
+  {
+   "name": "WellVillage",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.WellVillage",
+   "size": [
+    6.6,
+    8.2,
+    5.7
+   ],
+   "meshes": 9
+  },
+  {
+   "name": "WoodPile",
+   "category": "Settlement decor",
+   "batch": "SettlementDecor",
+   "fbx": "art/Buildings/SettlementDecor.fbx",
+   "template": "ServerStorage.Assets.Decor.WoodPile",
+   "size": [
+    5.9,
+    3.4,
+    5.2
+   ],
+   "meshes": 4
+  }
+ ]
+}
