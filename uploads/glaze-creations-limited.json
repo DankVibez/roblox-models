@@ -29,6 +29,20 @@
    "Rope": "rbxassetid://113246634370707"
   }
  },
+ "BrambleSlime_Body": {
+  "assetId": "studio-import",
+  "hash": "46bb20c3d6915740",
+  "meshes": {
+   "Blush": "rbxassetid://108274249439536",
+   "Bubbles": "rbxassetid://116198808083293",
+   "Core": "rbxassetid://137125364389001",
+   "Face": "rbxassetid://129148486749755",
+   "Gel": "rbxassetid://105922624869255",
+   "Leaves": "rbxassetid://101125631016720",
+   "Shine": "rbxassetid://83924349160494",
+   "Thorns": "rbxassetid://93773106989145"
+  }
+ },
  "Buoy": {
   "assetId": "studio-import",
   "hash": "910e33770c70a1f7",
@@ -156,12 +170,820 @@
    "PlanksDark": "rbxassetid://115555602004829"
   }
  },
+ "GelsteelCuirass_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "d60676d8bcc4b750",
+  "meshes": {
+   "Accent": "rbxassetid://118491874056918",
+   "Gel": "rbxassetid://94556970007958",
+   "Steel": "rbxassetid://116310528250731",
+   "Trim": "rbxassetid://73490398607217"
+  }
+ },
+ "GelsteelCuirass_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "c4c7d2e12ea082e5",
+  "meshes": {
+   "Accent": "rbxassetid://105949185816963",
+   "Bubbles": "rbxassetid://72058468620798",
+   "Gel": "rbxassetid://108192522302670",
+   "Steel": "rbxassetid://138041815929339",
+   "Trim": "rbxassetid://96807163730983"
+  }
+ },
+ "GelsteelCuirass_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "22fef3245a62e276",
+  "meshes": {
+   "Accent": "rbxassetid://78933953426868",
+   "Gel": "rbxassetid://136426344865853",
+   "Steel": "rbxassetid://77068281796292",
+   "Trim": "rbxassetid://135056489030252"
+  }
+ },
+ "GelsteelCuirass_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "049115fe051190df",
+  "meshes": {
+   "Accent": "rbxassetid://112476063088589",
+   "Bubbles": "rbxassetid://124736273463870",
+   "Gel": "rbxassetid://127592819690728",
+   "Steel": "rbxassetid://109927206281541",
+   "Trim": "rbxassetid://137714120620910"
+  }
+ },
+ "GelsteelCuirass_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "30d692efc8570beb",
+  "meshes": {
+   "Accent": "rbxassetid://97267469544690",
+   "Bubbles": "rbxassetid://137953899537577",
+   "Gel": "rbxassetid://74341990277505",
+   "Steel": "rbxassetid://139822547869698",
+   "Trim": "rbxassetid://127304732340030"
+  }
+ },
+ "GelsteelGreaves_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "10198686a0f973ea",
+  "meshes": {
+   "Accent": "rbxassetid://86375593102469",
+   "Bubbles": "rbxassetid://92451992551262",
+   "Gel": "rbxassetid://97373385631329",
+   "Steel": "rbxassetid://87122956734764",
+   "Trim": "rbxassetid://100984230659564"
+  }
+ },
+ "GelsteelGreaves_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "7d6fdfb2ca3526ec",
+  "meshes": {
+   "Accent": "rbxassetid://120212288531621",
+   "Belt": "rbxassetid://94537916909984",
+   "Gel": "rbxassetid://117803179935032",
+   "Steel": "rbxassetid://136691295362683"
+  }
+ },
+ "GelsteelGreaves_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "848a603c5262a505",
+  "meshes": {
+   "Accent": "rbxassetid://140268384294579",
+   "Bubbles": "rbxassetid://127575942325165",
+   "Gel": "rbxassetid://132566240881743",
+   "Steel": "rbxassetid://81348858077364",
+   "Trim": "rbxassetid://127968967579278"
+  }
+ },
+ "GelsteelHelm_Head": {
+  "assetId": "studio-import",
+  "hash": "5102b646a109707b",
+  "meshes": {
+   "Accent": "rbxassetid://105752516878558",
+   "Bubbles": "rbxassetid://136677974660646",
+   "Gel": "rbxassetid://100037319888499",
+   "Steel": "rbxassetid://133436292121680",
+   "Trim": "rbxassetid://133898355013690"
+  }
+ },
+ "GelsteelSabatons_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "988bcf36cb475257",
+  "meshes": {
+   "Accent": "rbxassetid://107601304533040",
+   "Gel": "rbxassetid://124470949934215",
+   "Sole": "rbxassetid://110351230386496",
+   "Steel": "rbxassetid://139511522167720",
+   "Trim": "rbxassetid://139493365351211"
+  }
+ },
+ "GelsteelSabatons_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "3d064e8b28d14632",
+  "meshes": {
+   "Accent": "rbxassetid://77981181764453",
+   "Gel": "rbxassetid://81770717166798",
+   "Steel": "rbxassetid://130501415897271",
+   "Trim": "rbxassetid://70929451295011"
+  }
+ },
+ "GelsteelSabatons_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "69848db089d2d72f",
+  "meshes": {
+   "Accent": "rbxassetid://92240702633262",
+   "Gel": "rbxassetid://139293156396233",
+   "Sole": "rbxassetid://97698826260846",
+   "Steel": "rbxassetid://85457706196101",
+   "Trim": "rbxassetid://126243200528885"
+  }
+ },
+ "GelsteelSabatons_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "c3d08bcc0c35229f",
+  "meshes": {
+   "Accent": "rbxassetid://86507321731958",
+   "Gel": "rbxassetid://122238536419315",
+   "Steel": "rbxassetid://139679684725278",
+   "Trim": "rbxassetid://133389179733529"
+  }
+ },
+ "GelsteelSlime_Body": {
+  "assetId": "studio-import",
+  "hash": "83d1c4d708515da1",
+  "meshes": {
+   "Blush": "rbxassetid://109647246357596",
+   "Bubbles": "rbxassetid://132877658241730",
+   "Face": "rbxassetid://100388487029487",
+   "Gel": "rbxassetid://121575501498101",
+   "Nugget": "rbxassetid://118577701057122",
+   "Shine": "rbxassetid://107106678841115"
+  }
+ },
+ "GloopCrown_Head": {
+  "assetId": "studio-import",
+  "hash": "a374cf193ff47261",
+  "meshes": {
+   "Accent": "rbxassetid://97122332246968",
+   "Crown": "rbxassetid://88788605449579",
+   "Gems": "rbxassetid://117473154264968",
+   "GemsBlue": "rbxassetid://94309268894315",
+   "Velvet": "rbxassetid://72917361236490"
+  }
+ },
+ "GloopScepter": {
+  "assetId": "studio-import",
+  "hash": "7d683e93cffaeb41",
+  "meshes": {
+   "Accent": "rbxassetid://99532334099277",
+   "Blade": "rbxassetid://128778719964547",
+   "Bubbles": "rbxassetid://106352818893223",
+   "Core": "rbxassetid://126197537990375",
+   "Flanges": "rbxassetid://125575368103433",
+   "Gel": "rbxassetid://84020339911854",
+   "Grip": "rbxassetid://103171216104514"
+  }
+ },
+ "Gloopcaliber": {
+  "assetId": "studio-import",
+  "hash": "6a0676c151c1b0f6",
+  "meshes": {
+   "Accent": "rbxassetid://117135783466899",
+   "Blade": "rbxassetid://86000636048847",
+   "Bubbles": "rbxassetid://92489612046811",
+   "Gel": "rbxassetid://101700173430529",
+   "Grip": "rbxassetid://109165698620438",
+   "Guard": "rbxassetid://100842417251899",
+   "SlimeGem": "rbxassetid://73330620154698"
+  }
+ },
+ "GoldenSlime_Body": {
+  "assetId": "studio-import",
+  "hash": "ccd782f9125e585d",
+  "meshes": {
+   "Blush": "rbxassetid://113671626532088",
+   "Bubbles": "rbxassetid://72098800855039",
+   "Core": "rbxassetid://97643332747635",
+   "Face": "rbxassetid://127812928875934",
+   "Gel": "rbxassetid://108732015876338",
+   "Shine": "rbxassetid://84557327405542",
+   "Sparkle": "rbxassetid://97397434116934"
+  }
+ },
  "GrassTuft": {
   "assetId": "studio-import",
   "hash": "b55549f1146704fc",
   "meshes": {
    "Grass": "rbxassetid://83512447892863",
    "GrassLight": "rbxassetid://100612085093319"
+  }
+ },
+ "GuardBarbute_Head": {
+  "assetId": "studio-import",
+  "hash": "87362b872da8f6bb",
+  "meshes": {
+   "Accent": "rbxassetid://113790828351941",
+   "Plume": "rbxassetid://113682570104686",
+   "Steel": "rbxassetid://119659082478918",
+   "Trim": "rbxassetid://124570006288442"
+  }
+ },
+ "GuardBreastplate_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "0e5563ed7aeed518",
+  "meshes": {
+   "Accent": "rbxassetid://93607168882909",
+   "Steel": "rbxassetid://128405283882263",
+   "Trim": "rbxassetid://90300028537287"
+  }
+ },
+ "GuardBreastplate_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "6c4b96940519d08a",
+  "meshes": {
+   "Accent": "rbxassetid://130455571121550",
+   "Steel": "rbxassetid://83763466613906",
+   "Trim": "rbxassetid://135053959873835"
+  }
+ },
+ "GuardBreastplate_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "33b14fb3a20cbf39",
+  "meshes": {
+   "Accent": "rbxassetid://90799377592970",
+   "Steel": "rbxassetid://140355407514627",
+   "Trim": "rbxassetid://107247696656376"
+  }
+ },
+ "GuardBreastplate_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "ad7edcf0eb94b10f",
+  "meshes": {
+   "Accent": "rbxassetid://91925840312387",
+   "Steel": "rbxassetid://111830217368431",
+   "Trim": "rbxassetid://128194118724399"
+  }
+ },
+ "GuardBreastplate_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "ea9840ebcf7ef65f",
+  "meshes": {
+   "Accent": "rbxassetid://94917400664739",
+   "Steel": "rbxassetid://86409997442959",
+   "Tabard": "rbxassetid://139775239112763",
+   "Trim": "rbxassetid://82418143928953"
+  }
+ },
+ "GuardSabatons_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "39f220ff8c860d3d",
+  "meshes": {
+   "Accent": "rbxassetid://126791855963602",
+   "Sole": "rbxassetid://79601256216265",
+   "Steel": "rbxassetid://122410669910037",
+   "Trim": "rbxassetid://84985228980589"
+  }
+ },
+ "GuardSabatons_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "3424e944e827c3c7",
+  "meshes": {
+   "Accent": "rbxassetid://113256186460045",
+   "Steel": "rbxassetid://94688481371586",
+   "Trim": "rbxassetid://71909392179767"
+  }
+ },
+ "GuardSabatons_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "3acd7a9fc07459bc",
+  "meshes": {
+   "Accent": "rbxassetid://118845983225341",
+   "Sole": "rbxassetid://96686097287025",
+   "Steel": "rbxassetid://129911950922678",
+   "Trim": "rbxassetid://113039448120751"
+  }
+ },
+ "GuardSabatons_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "149080115f038b1d",
+  "meshes": {
+   "Accent": "rbxassetid://81639994182271",
+   "Steel": "rbxassetid://99338840707617",
+   "Trim": "rbxassetid://133606840187987"
+  }
+ },
+ "GuardTassets_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "4aaea49359579c01",
+  "meshes": {
+   "Accent": "rbxassetid://104005156456627",
+   "Steel": "rbxassetid://124020487419509",
+   "Trim": "rbxassetid://81691301323474"
+  }
+ },
+ "GuardTassets_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "dd06c744bfb83666",
+  "meshes": {
+   "Accent": "rbxassetid://114314358598249",
+   "Steel": "rbxassetid://131323264865984",
+   "Tabard": "rbxassetid://73357422219331",
+   "Trim": "rbxassetid://139100276792260"
+  }
+ },
+ "GuardTassets_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "edcdbfba818271f4",
+  "meshes": {
+   "Accent": "rbxassetid://110065154738304",
+   "Steel": "rbxassetid://87304252300121",
+   "Trim": "rbxassetid://125210795603292"
+  }
+ },
+ "HubTerrain_0_0": {
+  "assetId": "studio-import",
+  "hash": "8be57555e29404da",
+  "meshes": {
+   "Grass": "rbxassetid://115740017725430"
+  }
+ },
+ "HubTerrain_0_1": {
+  "assetId": "studio-import",
+  "hash": "82128590e9ff9a8e",
+  "meshes": {
+   "Grass": "rbxassetid://140470331187353"
+  }
+ },
+ "HubTerrain_0_2": {
+  "assetId": "studio-import",
+  "hash": "aa416215e6f70194",
+  "meshes": {
+   "Grass": "rbxassetid://116783346186787"
+  }
+ },
+ "HubTerrain_0_3": {
+  "assetId": "studio-import",
+  "hash": "8564f9ced50b27f6",
+  "meshes": {
+   "Grass": "rbxassetid://114158113441721"
+  }
+ },
+ "HubTerrain_0_4": {
+  "assetId": "studio-import",
+  "hash": "0f55219d071c9d9f",
+  "meshes": {
+   "Grass": "rbxassetid://134884367408936",
+   "Rock": "rbxassetid://73486781353196",
+   "Sand": "rbxassetid://88291289689178"
+  }
+ },
+ "HubTerrain_0_5": {
+  "assetId": "studio-import",
+  "hash": "55c19ad17a7969b8",
+  "meshes": {
+   "Sand": "rbxassetid://96205013357224"
+  }
+ },
+ "HubTerrain_0_6": {
+  "assetId": "studio-import",
+  "hash": "c97758d2d1c1317a",
+  "meshes": {
+   "Sand": "rbxassetid://80055178660324"
+  }
+ },
+ "HubTerrain_0_7": {
+  "assetId": "studio-import",
+  "hash": "3d39fdd7ae387418",
+  "meshes": {
+   "Sand": "rbxassetid://129266199362733"
+  }
+ },
+ "HubTerrain_1_0": {
+  "assetId": "studio-import",
+  "hash": "846b562661085a5d",
+  "meshes": {
+   "Grass": "rbxassetid://131659851115054"
+  }
+ },
+ "HubTerrain_1_1": {
+  "assetId": "studio-import",
+  "hash": "e26f6fb858778ff1",
+  "meshes": {
+   "Grass": "rbxassetid://94565235920622",
+   "Stones": "rbxassetid://110817456500601"
+  }
+ },
+ "HubTerrain_1_2": {
+  "assetId": "studio-import",
+  "hash": "8eb8beb77d0999b5",
+  "meshes": {
+   "Grass": "rbxassetid://140089986651616",
+   "Stones": "rbxassetid://75816025400148"
+  }
+ },
+ "HubTerrain_1_3": {
+  "assetId": "studio-import",
+  "hash": "19e39fd950d8a4b5",
+  "meshes": {
+   "Grass": "rbxassetid://99135763704368",
+   "Stones": "rbxassetid://106989912408664"
+  }
+ },
+ "HubTerrain_1_4": {
+  "assetId": "studio-import",
+  "hash": "23facd1cbd00fe87",
+  "meshes": {
+   "Grass": "rbxassetid://101114348307209",
+   "Rock": "rbxassetid://126367363691847",
+   "Sand": "rbxassetid://100538608259234",
+   "Stones": "rbxassetid://116727522054519"
+  }
+ },
+ "HubTerrain_1_5": {
+  "assetId": "studio-import",
+  "hash": "aabd9e5fa2068943",
+  "meshes": {
+   "Sand": "rbxassetid://84140367121757"
+  }
+ },
+ "HubTerrain_1_6": {
+  "assetId": "studio-import",
+  "hash": "ee7b98a50f1310cd",
+  "meshes": {
+   "Sand": "rbxassetid://121676039887844"
+  }
+ },
+ "HubTerrain_1_7": {
+  "assetId": "studio-import",
+  "hash": "0b6b110bc0efc92f",
+  "meshes": {
+   "Sand": "rbxassetid://117246920252581"
+  }
+ },
+ "HubTerrain_2_0": {
+  "assetId": "studio-import",
+  "hash": "ac55783b0ba364ec",
+  "meshes": {
+   "Grass": "rbxassetid://140199946933513"
+  }
+ },
+ "HubTerrain_2_1": {
+  "assetId": "studio-import",
+  "hash": "626002007af36fc2",
+  "meshes": {
+   "Grass": "rbxassetid://100580905923233",
+   "Stones": "rbxassetid://92433601175807"
+  }
+ },
+ "HubTerrain_2_2": {
+  "assetId": "studio-import",
+  "hash": "15498387bf40a3fb",
+  "meshes": {
+   "Grass": "rbxassetid://111801291385420"
+  }
+ },
+ "HubTerrain_2_3": {
+  "assetId": "studio-import",
+  "hash": "487978a9cc89440a",
+  "meshes": {
+   "Grass": "rbxassetid://114399427398206",
+   "Stones": "rbxassetid://138728616956545"
+  }
+ },
+ "HubTerrain_2_4": {
+  "assetId": "studio-import",
+  "hash": "1d6d7b0adc834ba2",
+  "meshes": {
+   "Grass": "rbxassetid://120877602428153",
+   "Rock": "rbxassetid://135895631228887",
+   "Sand": "rbxassetid://123219125566304",
+   "Stones": "rbxassetid://81480360512085"
+  }
+ },
+ "HubTerrain_2_5": {
+  "assetId": "studio-import",
+  "hash": "d0d07883658aacfd",
+  "meshes": {
+   "Grass": "rbxassetid://73465159661078",
+   "Rock": "rbxassetid://137696114009481",
+   "Sand": "rbxassetid://126722229379023"
+  }
+ },
+ "HubTerrain_2_6": {
+  "assetId": "studio-import",
+  "hash": "cebf0a3b4597fccb",
+  "meshes": {
+   "Sand": "rbxassetid://76395919295048"
+  }
+ },
+ "HubTerrain_2_7": {
+  "assetId": "studio-import",
+  "hash": "dbb37c67291d8eee",
+  "meshes": {
+   "Sand": "rbxassetid://125924462497721"
+  }
+ },
+ "HubTerrain_3_0": {
+  "assetId": "studio-import",
+  "hash": "6dd9077633e8f64c",
+  "meshes": {
+   "Grass": "rbxassetid://138260673196480"
+  }
+ },
+ "HubTerrain_3_1": {
+  "assetId": "studio-import",
+  "hash": "eb501562efab3625",
+  "meshes": {
+   "Grass": "rbxassetid://113674849745012",
+   "Stones": "rbxassetid://131739734874105"
+  }
+ },
+ "HubTerrain_3_2": {
+  "assetId": "studio-import",
+  "hash": "3a962ef5571aa89d",
+  "meshes": {
+   "Grass": "rbxassetid://91101627982851",
+   "Stones": "rbxassetid://126919546313411"
+  }
+ },
+ "HubTerrain_3_3": {
+  "assetId": "studio-import",
+  "hash": "17ce824e0c4ffee1",
+  "meshes": {
+   "Grass": "rbxassetid://82380414285200",
+   "Stones": "rbxassetid://71393243993404"
+  }
+ },
+ "HubTerrain_3_4": {
+  "assetId": "studio-import",
+  "hash": "0c24af72cb3ede2e",
+  "meshes": {
+   "Grass": "rbxassetid://112857557186533",
+   "Rock": "rbxassetid://133970230735798",
+   "Sand": "rbxassetid://114231826874701"
+  }
+ },
+ "HubTerrain_3_5": {
+  "assetId": "studio-import",
+  "hash": "4d06ebe66038187f",
+  "meshes": {
+   "Rock": "rbxassetid://134768837718365",
+   "Sand": "rbxassetid://87487369422701"
+  }
+ },
+ "HubTerrain_3_6": {
+  "assetId": "studio-import",
+  "hash": "0deab1c5c74d9f9c",
+  "meshes": {
+   "Sand": "rbxassetid://104155952933446"
+  }
+ },
+ "HubTerrain_3_7": {
+  "assetId": "studio-import",
+  "hash": "bf80d08f159c9b18",
+  "meshes": {
+   "Sand": "rbxassetid://106167270607964"
+  }
+ },
+ "HubTerrain_4_0": {
+  "assetId": "studio-import",
+  "hash": "f9844a3786d8545f",
+  "meshes": {
+   "Grass": "rbxassetid://96832024298074"
+  }
+ },
+ "HubTerrain_4_1": {
+  "assetId": "studio-import",
+  "hash": "d720ac44011bd5ed",
+  "meshes": {
+   "Grass": "rbxassetid://136123211008981"
+  }
+ },
+ "HubTerrain_4_2": {
+  "assetId": "studio-import",
+  "hash": "10e02579bbc2a5f8",
+  "meshes": {
+   "Grass": "rbxassetid://104181539090857",
+   "Stones": "rbxassetid://75419291346951"
+  }
+ },
+ "HubTerrain_4_3": {
+  "assetId": "studio-import",
+  "hash": "920717f1c14cb9ca",
+  "meshes": {
+   "Grass": "rbxassetid://111577660747834",
+   "Stones": "rbxassetid://91969682055093"
+  }
+ },
+ "HubTerrain_4_4": {
+  "assetId": "studio-import",
+  "hash": "8866e911a7b3bf47",
+  "meshes": {
+   "Grass": "rbxassetid://119358145184541",
+   "Rock": "rbxassetid://121796871082222",
+   "Sand": "rbxassetid://139519459786139"
+  }
+ },
+ "HubTerrain_4_5": {
+  "assetId": "studio-import",
+  "hash": "eaea23b769976485",
+  "meshes": {
+   "Grass": "rbxassetid://80522660628566",
+   "Sand": "rbxassetid://83114183068131"
+  }
+ },
+ "HubTerrain_4_6": {
+  "assetId": "studio-import",
+  "hash": "dd1853b2ffb39191",
+  "meshes": {
+   "Sand": "rbxassetid://123475143820017"
+  }
+ },
+ "HubTerrain_4_7": {
+  "assetId": "studio-import",
+  "hash": "e60776a510b8a604",
+  "meshes": {
+   "Sand": "rbxassetid://83006190827027"
+  }
+ },
+ "HubTerrain_5_0": {
+  "assetId": "studio-import",
+  "hash": "36e950bddb3a225a",
+  "meshes": {
+   "Grass": "rbxassetid://97211682485181"
+  }
+ },
+ "HubTerrain_5_1": {
+  "assetId": "studio-import",
+  "hash": "9187694d5e049f3b",
+  "meshes": {
+   "Grass": "rbxassetid://74562442970496"
+  }
+ },
+ "HubTerrain_5_2": {
+  "assetId": "studio-import",
+  "hash": "cee5b92b81410723",
+  "meshes": {
+   "Grass": "rbxassetid://75207754268797"
+  }
+ },
+ "HubTerrain_5_3": {
+  "assetId": "studio-import",
+  "hash": "a503878a24ef3808",
+  "meshes": {
+   "Grass": "rbxassetid://90768009435571"
+  }
+ },
+ "HubTerrain_5_4": {
+  "assetId": "studio-import",
+  "hash": "97c510daade8ce4c",
+  "meshes": {
+   "Grass": "rbxassetid://84156000256321",
+   "Rock": "rbxassetid://115542891244019",
+   "Sand": "rbxassetid://137532314937162",
+   "Stones": "rbxassetid://99362285855791"
+  }
+ },
+ "HubTerrain_5_5": {
+  "assetId": "studio-import",
+  "hash": "b041d1672e792aaa",
+  "meshes": {
+   "Grass": "rbxassetid://112518656369620",
+   "Rock": "rbxassetid://83337550846333",
+   "Sand": "rbxassetid://133226406025384",
+   "Stones": "rbxassetid://71471732186550"
+  }
+ },
+ "HubTerrain_5_6": {
+  "assetId": "studio-import",
+  "hash": "1369b92cc9c66485",
+  "meshes": {
+   "Sand": "rbxassetid://73592665916833"
+  }
+ },
+ "HubTerrain_5_7": {
+  "assetId": "studio-import",
+  "hash": "0404153908788af4",
+  "meshes": {
+   "Sand": "rbxassetid://132811724456027"
+  }
+ },
+ "HubTerrain_6_0": {
+  "assetId": "studio-import",
+  "hash": "cc2d6c0a8bf01680",
+  "meshes": {
+   "Grass": "rbxassetid://120696971130722"
+  }
+ },
+ "HubTerrain_6_1": {
+  "assetId": "studio-import",
+  "hash": "dc59028c6f7edf92",
+  "meshes": {
+   "Grass": "rbxassetid://100542759576824",
+   "Stones": "rbxassetid://76664945280338"
+  }
+ },
+ "HubTerrain_6_2": {
+  "assetId": "studio-import",
+  "hash": "c150fb76ff2b1f40",
+  "meshes": {
+   "Grass": "rbxassetid://110252064273592"
+  }
+ },
+ "HubTerrain_6_3": {
+  "assetId": "studio-import",
+  "hash": "0dda041565038d12",
+  "meshes": {
+   "Grass": "rbxassetid://83409074479678",
+   "Stones": "rbxassetid://87019205611438"
+  }
+ },
+ "HubTerrain_6_4": {
+  "assetId": "studio-import",
+  "hash": "83bcf1c22fd189e0",
+  "meshes": {
+   "Grass": "rbxassetid://107653597000274",
+   "Rock": "rbxassetid://123068152864258",
+   "Sand": "rbxassetid://129303248618843"
+  }
+ },
+ "HubTerrain_6_5": {
+  "assetId": "studio-import",
+  "hash": "1247328bb4181f68",
+  "meshes": {
+   "Sand": "rbxassetid://113505786168965"
+  }
+ },
+ "HubTerrain_6_6": {
+  "assetId": "studio-import",
+  "hash": "5237f87494f27c9e",
+  "meshes": {
+   "Sand": "rbxassetid://95268213665362"
+  }
+ },
+ "HubTerrain_6_7": {
+  "assetId": "studio-import",
+  "hash": "80c402af2f80cb04",
+  "meshes": {
+   "Sand": "rbxassetid://119301995214109"
+  }
+ },
+ "HubTerrain_7_0": {
+  "assetId": "studio-import",
+  "hash": "b59ad3fcff941097",
+  "meshes": {
+   "Grass": "rbxassetid://112650689585742"
+  }
+ },
+ "HubTerrain_7_1": {
+  "assetId": "studio-import",
+  "hash": "fb5b361926f26f28",
+  "meshes": {
+   "Grass": "rbxassetid://90771814460443"
+  }
+ },
+ "HubTerrain_7_2": {
+  "assetId": "studio-import",
+  "hash": "ab2577572e3a0c09",
+  "meshes": {
+   "Grass": "rbxassetid://93711495924251"
+  }
+ },
+ "HubTerrain_7_3": {
+  "assetId": "studio-import",
+  "hash": "4d2d38e333677447",
+  "meshes": {
+   "Grass": "rbxassetid://130940655021584"
+  }
+ },
+ "HubTerrain_7_4": {
+  "assetId": "studio-import",
+  "hash": "da4546bf23879a79",
+  "meshes": {
+   "Grass": "rbxassetid://73689361385191",
+   "Rock": "rbxassetid://105397844016598",
+   "Sand": "rbxassetid://102610575254240"
+  }
+ },
+ "HubTerrain_7_5": {
+  "assetId": "studio-import",
+  "hash": "c3820ffd2988aad8",
+  "meshes": {
+   "Sand": "rbxassetid://86906332585781"
+  }
+ },
+ "HubTerrain_7_6": {
+  "assetId": "studio-import",
+  "hash": "8bb7f0fd6289bb42",
+  "meshes": {
+   "Sand": "rbxassetid://129458701734592"
+  }
+ },
+ "HubTerrain_7_7": {
+  "assetId": "studio-import",
+  "hash": "526e796773f3ad13",
+  "meshes": {
+   "Sand": "rbxassetid://79720394598107"
   }
  },
  "IronBoots_LeftFoot": {
@@ -520,6 +1342,141 @@
    "StoneDark": "rbxassetid://127544189463880"
   }
  },
+ "RegalBoots_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "eb8d1ad5ceee23a1",
+  "meshes": {
+   "Accent": "rbxassetid://127030375836597",
+   "Enamel": "rbxassetid://132777622270799",
+   "Gold": "rbxassetid://113068634211815",
+   "SlimeGems": "rbxassetid://137604038527632",
+   "Sole": "rbxassetid://82408088378220"
+  }
+ },
+ "RegalBoots_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "44bda64bccaae9e5",
+  "meshes": {
+   "Accent": "rbxassetid://129973940563109",
+   "Enamel": "rbxassetid://125519609612079",
+   "Gold": "rbxassetid://119814614111844"
+  }
+ },
+ "RegalBoots_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "50a72b6b394b1a57",
+  "meshes": {
+   "Accent": "rbxassetid://101856880562154",
+   "Enamel": "rbxassetid://82375163635235",
+   "Gold": "rbxassetid://76299646358126",
+   "SlimeGems": "rbxassetid://139218293482403",
+   "Sole": "rbxassetid://72308636136199"
+  }
+ },
+ "RegalBoots_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "8563788dc9f412e8",
+  "meshes": {
+   "Accent": "rbxassetid://90211649626077",
+   "Enamel": "rbxassetid://115154178492503",
+   "Gold": "rbxassetid://120583708108919"
+  }
+ },
+ "RegalGreaves_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "0b8bf821dd180a1a",
+  "meshes": {
+   "Accent": "rbxassetid://79757290893361",
+   "Enamel": "rbxassetid://79997295238701",
+   "Gold": "rbxassetid://82678710290124",
+   "SlimeGems": "rbxassetid://81530839587808"
+  }
+ },
+ "RegalGreaves_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "be6fe3ca1a7029f5",
+  "meshes": {
+   "Accent": "rbxassetid://104243166082987",
+   "Fauld": "rbxassetid://130164787079786",
+   "Gold": "rbxassetid://137048686730393",
+   "SlimeGems": "rbxassetid://74964450935165"
+  }
+ },
+ "RegalGreaves_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "2f64c37b2bf2edd3",
+  "meshes": {
+   "Accent": "rbxassetid://128480288485875",
+   "Enamel": "rbxassetid://90936997924197",
+   "Gold": "rbxassetid://74332254272818",
+   "SlimeGems": "rbxassetid://129031828836687"
+  }
+ },
+ "RegalHelm_Head": {
+  "assetId": "studio-import",
+  "hash": "644e3ff70a8e5aca",
+  "meshes": {
+   "Accent": "rbxassetid://116711566162456",
+   "Enamel": "rbxassetid://74588592211399",
+   "Ermine": "rbxassetid://79257802188090",
+   "Gold": "rbxassetid://97859169393557",
+   "SlimeGems": "rbxassetid://121135362019710",
+   "Spots": "rbxassetid://106640289608244"
+  }
+ },
+ "RegalMantle_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "737be96947c2f051",
+  "meshes": {
+   "Accent": "rbxassetid://119763869779659",
+   "Enamel": "rbxassetid://116559307751970",
+   "Gold": "rbxassetid://99928928449418",
+   "SlimeGems": "rbxassetid://117326434564882"
+  }
+ },
+ "RegalMantle_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "f7be9aa568b9b5ad",
+  "meshes": {
+   "Accent": "rbxassetid://130345311481153",
+   "Enamel": "rbxassetid://75165875706778",
+   "Gold": "rbxassetid://100240902569968",
+   "SlimeGems": "rbxassetid://95633506761803"
+  }
+ },
+ "RegalMantle_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "5699a5d03e1f8359",
+  "meshes": {
+   "Accent": "rbxassetid://113933370016385",
+   "Enamel": "rbxassetid://138469863128467",
+   "Gold": "rbxassetid://116171093330085",
+   "SlimeGems": "rbxassetid://90911270724374"
+  }
+ },
+ "RegalMantle_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "3b57a5264626570c",
+  "meshes": {
+   "Accent": "rbxassetid://135887013331615",
+   "Enamel": "rbxassetid://75930345505596",
+   "Gold": "rbxassetid://107161305171476",
+   "SlimeGems": "rbxassetid://137707467671758"
+  }
+ },
+ "RegalMantle_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "f200fe0239541b0a",
+  "meshes": {
+   "Accent": "rbxassetid://114140461865111",
+   "Cape": "rbxassetid://106093740369366",
+   "Enamel": "rbxassetid://94028430511047",
+   "Ermine": "rbxassetid://134347308239274",
+   "Gold": "rbxassetid://72076611285808",
+   "SlimeGems": "rbxassetid://137490217703191",
+   "Spots": "rbxassetid://75991553827469"
+  }
+ },
  "Rock1": {
   "assetId": "studio-import",
   "hash": "129020280a3605af",
@@ -607,6 +1564,17 @@
    "Sails": "rbxassetid://98032386247324",
    "Trim": "rbxassetid://110262216641887",
    "Wood": "rbxassetid://78815180770726"
+  }
+ },
+ "ShadeSlime_Body": {
+  "assetId": "studio-import",
+  "hash": "dd71339c18a69949",
+  "meshes": {
+   "Bubbles": "rbxassetid://137187190279679",
+   "Core": "rbxassetid://133882687882921",
+   "Eyes": "rbxassetid://138464516541186",
+   "Gel": "rbxassetid://117217005119582",
+   "Shine": "rbxassetid://73182138481787"
   }
  },
  "ShopStall": {
@@ -737,6 +1705,127 @@
    "Handle": "rbxassetid://74778601312662",
    "Iron": "rbxassetid://106340679768235",
    "Wrap": "rbxassetid://130947512029531"
+  }
+ },
+ "WardenBoots_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "782632a93e35e653",
+  "meshes": {
+   "Accent": "rbxassetid://127260304090375",
+   "Leather": "rbxassetid://90140492026231",
+   "Sole": "rbxassetid://129185358639895"
+  }
+ },
+ "WardenBoots_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "bbff02305bd7dd8c",
+  "meshes": {
+   "Accent": "rbxassetid://74782210327848",
+   "Cuff": "rbxassetid://99427578500476",
+   "Leather": "rbxassetid://117787335760111"
+  }
+ },
+ "WardenBoots_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "3ed91c0f783dca77",
+  "meshes": {
+   "Accent": "rbxassetid://116435861647378",
+   "Leather": "rbxassetid://105257944907721",
+   "Sole": "rbxassetid://82624016034898"
+  }
+ },
+ "WardenBoots_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "5899fb99652e03cf",
+  "meshes": {
+   "Accent": "rbxassetid://71667175334093",
+   "Cuff": "rbxassetid://136953338336187",
+   "Leather": "rbxassetid://124451673997644"
+  }
+ },
+ "WardenHood_Head": {
+  "assetId": "studio-import",
+  "hash": "777f799f6a8e1d63",
+  "meshes": {
+   "Accent": "rbxassetid://85010204844492",
+   "Hood": "rbxassetid://138013323451822",
+   "Trim": "rbxassetid://71240828315412"
+  }
+ },
+ "WardenJerkin_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "4591f1654c0b02b8",
+  "meshes": {
+   "Accent": "rbxassetid://102199892806648",
+   "Laces": "rbxassetid://124833944511947",
+   "Leather": "rbxassetid://106431169248435",
+   "Plate": "rbxassetid://129232064718486"
+  }
+ },
+ "WardenJerkin_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "92fdbc53e644c229",
+  "meshes": {
+   "Accent": "rbxassetid://104083382242802",
+   "Leather": "rbxassetid://109793155237914",
+   "Pad": "rbxassetid://73171965412435"
+  }
+ },
+ "WardenJerkin_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "c07318b058dd93bf",
+  "meshes": {
+   "Accent": "rbxassetid://107081035907611",
+   "Laces": "rbxassetid://94582025260175",
+   "Leather": "rbxassetid://81173844145923",
+   "Plate": "rbxassetid://132497532277806"
+  }
+ },
+ "WardenJerkin_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "ef47d8187142d8d4",
+  "meshes": {
+   "Accent": "rbxassetid://118692865156155",
+   "Leather": "rbxassetid://79721394682112",
+   "Pad": "rbxassetid://83771493886628"
+  }
+ },
+ "WardenJerkin_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "d1a6b58c31f5ac3a",
+  "meshes": {
+   "Accent": "rbxassetid://126098141946380",
+   "Cape": "rbxassetid://121104878528158",
+   "Leather": "rbxassetid://133892364891439",
+   "Strap": "rbxassetid://103910756524817",
+   "Trim": "rbxassetid://91953777760164"
+  }
+ },
+ "WardenLeggings_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "8a0e4d66aaa24a7f",
+  "meshes": {
+   "Accent": "rbxassetid://86562639950279",
+   "Guard": "rbxassetid://102863612336008",
+   "Leather": "rbxassetid://105531865972160"
+  }
+ },
+ "WardenLeggings_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "6c7b3d3d3b5bfcd1",
+  "meshes": {
+   "Accent": "rbxassetid://125330863876131",
+   "Belt": "rbxassetid://122185437884840",
+   "Flaps": "rbxassetid://81017344139996"
+  }
+ },
+ "WardenLeggings_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "84973a2bdca52027",
+  "meshes": {
+   "Accent": "rbxassetid://77108883134062",
+   "Guard": "rbxassetid://125151110800653",
+   "Leather": "rbxassetid://85910953328871"
   }
  },
  "WoodenSword": {

@@ -27,7 +27,7 @@ def main():
         ox = (i % cols) * spacing
         oy = -(i // cols) * spacing
         pieces = models.MODELS[name]()
-        weapon = name.startswith(("Wooden", "Iron", "Meadow"))
+        weapon = name.startswith(("Wooden", "Iron", "Meadow", "Gloopcaliber", "GloopScepter"))
         small = name in ("GrassTuft", "Flowers", "Pebbles", "WallTorch", "Bollard", "Buoy", "Telescope")
         for piece in pieces:
             obj = piece.build()

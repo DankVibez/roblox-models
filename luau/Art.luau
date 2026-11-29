@@ -16,6 +16,7 @@ local FIDELITY = {
 	Box = Enum.CollisionFidelity.Box,
 	Hull = Enum.CollisionFidelity.Hull,
 	Default = Enum.CollisionFidelity.Default,
+	Precise = Enum.CollisionFidelity.PreciseConvexDecomposition, -- ground you walk on (hub_terrain.py)
 	None = Enum.CollisionFidelity.Box,
 }
 

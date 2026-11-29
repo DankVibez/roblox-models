@@ -47,6 +47,14 @@ py -3.13 -I tools/art.py preview
 
 To get its meshes onto Roblox, see [Uploading Blender models](#uploading-blender-models).
 
+Each piece says how it collides: `Box`, `Hull`, `Default`, `Precise` or `None`. Don't give big ground
+meshes `Precise`: Roblox's convex decomposition of a large open sheet fills its valleys.
+
+**Ground**: `blender/hub_terrain.py` is Bot in an RPG's harbour hub ground, a height field in world
+coordinates cut into 256-stud chunks (`HubTerrain_<col>_<row>`, one catalog entry). Its meshes are only for
+looking at; the game builds the ground you walk on from the same heights, which `write_heights` exports as
+a Luau module (the file's docstring has the command).
+
 **A game's own Blender models** (a game with its own Blender pipeline, like Glaze Creations): copy its scripts,
 `.blend` / `.fbx` files and setup code into `packs/<Game>/`. Add a `models.json` listing the models (follow
 `packs/Glaze Creations/models.json`) and a README saying how to use them. The catalog lists every model in it.

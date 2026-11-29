@@ -1,6 +1,6 @@
 """Every Blender model in the library, as code. Each function returns a list of lowpoly.Piece.
 
-Nature lives in nature.py, weapons in weapons.py, armor in armor.py, enemies in enemies.py and
+Nature lives in nature.py, weapons in weapons.py, armor in armor.py (Slime Meadow's higher tiers in armor_tiers.py), enemies in enemies.py and
 bedroom props in bedroom.py, the dungeon kit in dungeon.py, the port kit in port.py; the village buildings are here. MODELS is the registry (name ->
 function), CATEGORIES (at the bottom) sorts them for the catalog.
 
@@ -13,12 +13,14 @@ import math
 
 from lowpoly import Piece, rng_for
 from nature import bush, fence, flowers, grass_tuft, pebbles, rock, signpost, tree_pine, tree_round
-from weapons import iron_sword, meadow_cleaver, wooden_sword
+from weapons import gloop_scepter, gloopcaliber, iron_sword, meadow_cleaver, wooden_sword
 import armor
+import armor_tiers
 import enemies
 import bedroom
 import dungeon
 import port
+import hub_terrain
 
 # --------------------------------------------------------------------------------- hub
 
@@ -204,21 +206,25 @@ MODELS = {
     "WoodenSword": wooden_sword,
     "IronSword": iron_sword,
     "MeadowCleaver": meadow_cleaver,
+    "Gloopcaliber": gloopcaliber,
+    "GloopScepter": gloop_scepter,
 }
 
 MODELS.update(armor.MODELS)
+MODELS.update(armor_tiers.MODELS)
 MODELS.update(enemies.MODELS)
 MODELS.update(bedroom.MODELS)
 MODELS.update(dungeon.MODELS)
 MODELS.update(port.MODELS)
+MODELS.update(hub_terrain.MODELS)
 
 # Where each model shows up in the catalog and the previews/ sheets. Armor sets are listed by
 # themselves (their pieces carry a body-part bone). Add every new model to one of these.
 CATEGORIES = {
     "Nature": ["TreeRound1", "TreeRound2", "TreeRound3", "TreePine1", "TreePine2", "Rock1", "Rock2", "Rock3", "Bush1", "Bush2", "GrassTuft", "Flowers", "Pebbles"],
     "Village": ["LampPost", "PortalArch", "ShopStall", "Forge", "Appraiser", "Fence", "Signpost"],
-    "Weapons": ["WoodenSword", "IronSword", "MeadowCleaver"],
-    "Enemies": ["Slime_Body", "KingSlime_Body"],
+    "Weapons": ["WoodenSword", "IronSword", "MeadowCleaver", "Gloopcaliber", "GloopScepter"],
+    "Enemies": ["Slime_Body", "KingSlime_Body", "BrambleSlime_Body", "GelsteelSlime_Body", "ShadeSlime_Body", "GoldenSlime_Body"],
     "Bedroom": ["GamingDesk", "BedroomWindow", "Phone"],
     "Dungeon": ["RuinWall1", "RuinWall2", "RuinPillar", "RuinPillarBroken", "GateArch", "GateDoor", "WallTorch", "TreasureChest", "TreasureChestLid", "ExitPortal", "FlagstonePath", "SpawnCircle"],
     "Port": ["PierSection", "Bollard", "CargoCrane", "NetRack", "SailingShip", "RowBoat", "Buoy", "Lighthouse", "Telescope"],

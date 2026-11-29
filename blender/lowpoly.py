@@ -33,7 +33,7 @@ class Piece:
         self.name = name
         self.material = material
         self.color = color
-        self.collide = collide  # "Box", "Hull", "Default" or "None"
+        self.collide = collide  # "Box", "Hull", "Default", "Precise" (walkable ground) or "None"
         self.variant = variant  # optional MaterialVariant name
         self.light = neon_light  # optional {"range":..,"brightness":..} for a PointLight
         self.transparency = transparency  # e.g. slime gel (Glass material) you can see into

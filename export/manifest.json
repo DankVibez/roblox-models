@@ -291,6 +291,243 @@
    }
   ]
  },
+ "BrambleSlime_Body": {
+  "pieces": [
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     128,
+     176,
+     72
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     -0.0657,
+     -0.026,
+     0.0517
+    ],
+    "ref": [
+     4.4,
+     3.2,
+     4.4
+    ],
+    "size": [
+     4.4757,
+     3.181,
+     4.4607
+    ],
+    "transparency": 0.22,
+    "tris": 1290,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     70,
+     112,
+     44
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Core",
+    "offset": [
+     -0.0061,
+     -0.3745,
+     0.1023
+    ],
+    "ref": [
+     4.4,
+     3.2,
+     4.4
+    ],
+    "size": [
+     2.3706,
+     2.0935,
+     2.4606
+    ],
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     214,
+     240,
+     170
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Bubbles",
+    "offset": [
+     -0.4171,
+     0.3069,
+     0.283
+    ],
+    "ref": [
+     4.4,
+     3.2,
+     4.4
+    ],
+    "size": [
+     1.3853,
+     1.4223,
+     2.0308
+    ],
+    "tris": 120,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     22,
+     22,
+     30
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Face",
+    "offset": [
+     0.0,
+     0.3052,
+     -1.8332
+    ],
+    "ref": [
+     4.4,
+     3.2,
+     4.4
+    ],
+    "size": [
+     2.0483,
+     1.194,
+     0.6642
+    ],
+    "tris": 216,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     250,
+     252,
+     255
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Shine",
+    "offset": [
+     -0.3186,
+     0.9172,
+     -1.3501
+    ],
+    "ref": [
+     4.4,
+     3.2,
+     4.4
+    ],
+    "size": [
+     1.9262,
+     0.8616,
+     1.0999
+    ],
+    "tris": 140,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     255,
+     150,
+     172
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Blush",
+    "offset": [
+     0.0,
+     -0.064,
+     -1.6138
+    ],
+    "ref": [
+     4.4,
+     3.2,
+     4.4
+    ],
+    "size": [
+     3.0243,
+     0.308,
+     0.1123
+    ],
+    "tris": 40,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     96,
+     66,
+     42
+    ],
+    "light": null,
+    "material": "Wood",
+    "name": "Thorns",
+    "offset": [
+     0.2603,
+     0.8793,
+     0.9574
+    ],
+    "ref": [
+     4.4,
+     3.2,
+     4.4
+    ],
+    "size": [
+     4.4053,
+     1.4684,
+     2.2994
+    ],
+    "tris": 144,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     70,
+     132,
+     52
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Leaves",
+    "offset": [
+     -0.0485,
+     1.344,
+     0.8956
+    ],
+    "ref": [
+     4.4,
+     3.2,
+     4.4
+    ],
+    "size": [
+     2.9752,
+     0.132,
+     1.281
+    ],
+    "tris": 80,
+    "variant": null
+   }
+  ]
+ },
  "Buoy": {
   "pieces": [
    {
@@ -1615,6 +1852,2679 @@
    }
   ]
  },
+ "GelsteelCuirass_LeftLowerArm": {
+  "pieces": [
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     74,
+     82,
+     86
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.03,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     1.2,
+     0.94,
+     1.2
+    ],
+    "tris": 140,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     40,
+     46,
+     50
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     -0.015,
+     -0.03,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     1.27,
+     1.02,
+     1.24
+    ],
+    "tris": 320,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     110,
+     220,
+     100
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     -0.6028,
+     -0.02,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.0744,
+     0.68,
+     0.8939
+    ],
+    "transparency": 0.3,
+    "tris": 52,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     170,
+     196,
+     164
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     -0.66,
+     -0.02,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.0572,
+     0.624,
+     0.6544
+    ],
+    "tris": 80,
+    "variant": null
+   }
+  ]
+ },
+ "GelsteelCuirass_LeftUpperArm": {
+  "pieces": [
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     74,
+     82,
+     86
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     -0.06,
+     0.13,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.56,
+     1.5,
+     1.48
+    ],
+    "tris": 1050,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     40,
+     46,
+     50
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     -0.036,
+     -0.245,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.46,
+     0.79,
+     1.38
+    ],
+    "tris": 292,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     110,
+     220,
+     100
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     -0.1609,
+     0.6401,
+     0.0276
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     0.8713,
+     0.7765,
+     1.1311
+    ],
+    "transparency": 0.3,
+    "tris": 160,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     210,
+     255,
+     200
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Bubbles",
+    "offset": [
+     -0.2112,
+     0.823,
+     0.0025
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     0.2651,
+     0.2371,
+     0.1329
+    ],
+    "tris": 100,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     170,
+     196,
+     164
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     -0.1053,
+     0.31,
+     -0.0285
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.5724,
+     0.07,
+     1.5684
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "GelsteelCuirass_RightLowerArm": {
+  "pieces": [
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     74,
+     82,
+     86
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.03,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     1.2,
+     0.94,
+     1.2
+    ],
+    "tris": 140,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     40,
+     46,
+     50
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.015,
+     -0.03,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     1.27,
+     1.02,
+     1.24
+    ],
+    "tris": 320,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     110,
+     220,
+     100
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     0.6028,
+     -0.02,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.0744,
+     0.68,
+     0.8939
+    ],
+    "transparency": 0.3,
+    "tris": 52,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     170,
+     196,
+     164
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.66,
+     -0.02,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.0572,
+     0.624,
+     0.6544
+    ],
+    "tris": 80,
+    "variant": null
+   }
+  ]
+ },
+ "GelsteelCuirass_RightUpperArm": {
+  "pieces": [
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     74,
+     82,
+     86
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.06,
+     0.13,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.56,
+     1.5,
+     1.48
+    ],
+    "tris": 1050,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     40,
+     46,
+     50
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.036,
+     -0.245,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.46,
+     0.79,
+     1.38
+    ],
+    "tris": 292,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     110,
+     220,
+     100
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     0.1591,
+     0.6395,
+     0.0251
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     0.8693,
+     0.7877,
+     1.1497
+    ],
+    "transparency": 0.3,
+    "tris": 160,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     210,
+     255,
+     200
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Bubbles",
+    "offset": [
+     0.2112,
+     0.823,
+     0.0025
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     0.2651,
+     0.2371,
+     0.1329
+    ],
+    "tris": 100,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     170,
+     196,
+     164
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.1053,
+     0.31,
+     -0.0285
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.5724,
+     0.07,
+     1.5684
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "GelsteelCuirass_UpperTorso": {
+  "pieces": [
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     74,
+     82,
+     86
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     0.05,
+     -0.0592
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     2.1979,
+     1.9,
+     1.3176
+    ],
+    "tris": 744,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     40,
+     46,
+     50
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     0.08,
+     -0.0275
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     2.22,
+     2.0,
+     1.375
+    ],
+    "tris": 616,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     110,
+     220,
+     100
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     -0.0201,
+     -0.2089,
+     -0.6833
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     1.4909,
+     1.9242,
+     0.2534
+    ],
+    "transparency": 0.3,
+    "tris": 364,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     210,
+     255,
+     200
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Bubbles",
+    "offset": [
+     -0.0089,
+     0.2615,
+     -0.7226
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     1.1397,
+     0.3963,
+     0.126
+    ],
+    "tris": 240,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     170,
+     196,
+     164
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.155,
+     -0.466
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     2.224,
+     1.79,
+     0.3701
+    ],
+    "tris": 160,
+    "variant": null
+   }
+  ]
+ },
+ "GelsteelGreaves_LeftUpperLeg": {
+  "pieces": [
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     74,
+     82,
+     86
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.14,
+     -0.0951
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.1798,
+     1.56,
+     1.3498
+    ],
+    "tris": 316,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     40,
+     46,
+     50
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     0.05,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.22,
+     1.22,
+     1.22
+    ],
+    "tris": 216,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     110,
+     220,
+     100
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     0.0,
+     -0.62,
+     -0.72
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     0.3234,
+     0.34,
+     0.204
+    ],
+    "transparency": 0.3,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     210,
+     255,
+     200
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Bubbles",
+    "offset": [
+     -0.0128,
+     -0.6204,
+     -0.7544
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     0.1032,
+     0.1034,
+     0.0576
+    ],
+    "tris": 60,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     170,
+     196,
+     164
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.04,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.2626,
+     0.79,
+     0.0595
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "GelsteelGreaves_LowerTorso": {
+  "pieces": [
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     74,
+     82,
+     86
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.24,
+     -0.0549
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     2.24,
+     0.84,
+     1.2102
+    ],
+    "tris": 272,
+    "variant": null
+   },
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     46,
+     56,
+     50
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Belt",
+    "offset": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     2.16,
+     0.36,
+     1.2
+    ],
+    "tris": 108,
+    "variant": null
+   },
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     110,
+     220,
+     100
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     0.0,
+     0.0,
+     -0.66
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     0.3557,
+     0.374,
+     0.17
+    ],
+    "transparency": 0.3,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     170,
+     196,
+     164
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.0,
+     -0.33
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     2.3426,
+     0.07,
+     0.7195
+    ],
+    "tris": 80,
+    "variant": null
+   }
+  ]
+ },
+ "GelsteelGreaves_RightUpperLeg": {
+  "pieces": [
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     74,
+     82,
+     86
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.14,
+     -0.0951
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.1798,
+     1.56,
+     1.3498
+    ],
+    "tris": 316,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     40,
+     46,
+     50
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     0.05,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.22,
+     1.22,
+     1.22
+    ],
+    "tris": 216,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     110,
+     220,
+     100
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     0.0,
+     -0.62,
+     -0.72
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     0.3234,
+     0.34,
+     0.204
+    ],
+    "transparency": 0.3,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     210,
+     255,
+     200
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Bubbles",
+    "offset": [
+     0.0128,
+     -0.6204,
+     -0.7544
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     0.1032,
+     0.1034,
+     0.0576
+    ],
+    "tris": 60,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     170,
+     196,
+     164
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.04,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.2626,
+     0.79,
+     0.0595
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "GelsteelHelm_Head": {
+  "pieces": [
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     74,
+     82,
+     86
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     0.18,
+     0.1362
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.6667,
+     1.2,
+     1.7924
+    ],
+    "tris": 1278,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     40,
+     46,
+     50
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     -0.055,
+     0.15
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.752,
+     0.79,
+     1.84
+    ],
+    "tris": 272,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     110,
+     220,
+     100
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     0.0,
+     0.2663,
+     0.04
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     0.26,
+     1.3946,
+     1.4868
+    ],
+    "transparency": 0.3,
+    "tris": 172,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     210,
+     255,
+     200
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Bubbles",
+    "offset": [
+     0.0,
+     0.7972,
+     0.068
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     0.0626,
+     0.1844,
+     0.9715
+    ],
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     170,
+     196,
+     164
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.28,
+     0.1032
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.6607,
+     0.068,
+     1.5177
+    ],
+    "tris": 240,
+    "variant": null
+   }
+  ]
+ },
+ "GelsteelSabatons_LeftFoot": {
+  "pieces": [
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     74,
+     82,
+     86
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     0.095,
+     -0.075
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.18,
+     0.57,
+     1.25
+    ],
+    "tris": 242,
+    "variant": null
+   },
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     40,
+     46,
+     50
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     0.135,
+     -0.145
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.215,
+     0.37,
+     0.25
+    ],
+    "tris": 152,
+    "variant": null
+   },
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     34,
+     38,
+     36
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Sole",
+    "offset": [
+     0.0,
+     -0.2,
+     -0.0
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.2,
+     0.08,
+     1.2
+    ],
+    "tris": 76,
+    "variant": null
+   },
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     110,
+     220,
+     100
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     0.0,
+     0.02,
+     -0.5
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     0.4565,
+     0.24,
+     0.4
+    ],
+    "transparency": 0.3,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     170,
+     196,
+     164
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.06,
+     0.2
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.2626,
+     0.07,
+     0.0595
+    ],
+    "tris": 40,
+    "variant": null
+   }
+  ]
+ },
+ "GelsteelSabatons_LeftLowerLeg": {
+  "pieces": [
+   {
+    "bone": "LeftLowerLeg",
+    "collide": "None",
+    "color": [
+     74,
+     82,
+     86
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.04,
+     -0.0354
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.2372,
+     1.24,
+     1.2693
+    ],
+    "tris": 284,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerLeg",
+    "collide": "None",
+    "color": [
+     40,
+     46,
+     50
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     -0.02,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.29,
+     1.28,
+     1.29
+    ],
+    "tris": 216,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerLeg",
+    "collide": "None",
+    "color": [
+     110,
+     220,
+     100
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     0.0,
+     -0.1296,
+     -0.675
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     0.16,
+     1.1058,
+     0.1699
+    ],
+    "transparency": 0.3,
+    "tris": 84,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerLeg",
+    "collide": "None",
+    "color": [
+     170,
+     196,
+     164
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.06,
+     -0.15
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.2608,
+     0.948,
+     0.0578
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "GelsteelSabatons_RightFoot": {
+  "pieces": [
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     74,
+     82,
+     86
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     0.095,
+     -0.075
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.18,
+     0.57,
+     1.25
+    ],
+    "tris": 242,
+    "variant": null
+   },
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     40,
+     46,
+     50
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     0.135,
+     -0.145
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.215,
+     0.37,
+     0.25
+    ],
+    "tris": 152,
+    "variant": null
+   },
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     34,
+     38,
+     36
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Sole",
+    "offset": [
+     0.0,
+     -0.2,
+     -0.0
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.2,
+     0.08,
+     1.2
+    ],
+    "tris": 76,
+    "variant": null
+   },
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     110,
+     220,
+     100
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     0.0,
+     0.02,
+     -0.5
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     0.4565,
+     0.24,
+     0.4
+    ],
+    "transparency": 0.3,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     170,
+     196,
+     164
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.06,
+     0.2
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.2626,
+     0.07,
+     0.0595
+    ],
+    "tris": 40,
+    "variant": null
+   }
+  ]
+ },
+ "GelsteelSabatons_RightLowerLeg": {
+  "pieces": [
+   {
+    "bone": "RightLowerLeg",
+    "collide": "None",
+    "color": [
+     74,
+     82,
+     86
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.04,
+     -0.0354
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.2372,
+     1.24,
+     1.2693
+    ],
+    "tris": 284,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerLeg",
+    "collide": "None",
+    "color": [
+     40,
+     46,
+     50
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     -0.02,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.29,
+     1.28,
+     1.29
+    ],
+    "tris": 216,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerLeg",
+    "collide": "None",
+    "color": [
+     110,
+     220,
+     100
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     0.0,
+     -0.1296,
+     -0.675
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     0.16,
+     1.1058,
+     0.1699
+    ],
+    "transparency": 0.3,
+    "tris": 84,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerLeg",
+    "collide": "None",
+    "color": [
+     170,
+     196,
+     164
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.06,
+     -0.15
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.2608,
+     0.948,
+     0.0578
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "GelsteelSlime_Body": {
+  "pieces": [
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     104,
+     166,
+     94
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     0.0198,
+     -0.028,
+     -0.0062
+    ],
+    "ref": [
+     4.6,
+     3.4,
+     4.6
+    ],
+    "size": [
+     4.7202,
+     3.3825,
+     4.5503
+    ],
+    "transparency": 0.22,
+    "tris": 1290,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     210,
+     250,
+     200
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Bubbles",
+    "offset": [
+     0.0378,
+     0.1765,
+     0.42
+    ],
+    "ref": [
+     4.6,
+     3.4,
+     4.6
+    ],
+    "size": [
+     2.434,
+     1.1088,
+     1.5675
+    ],
+    "tris": 120,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     22,
+     22,
+     30
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Face",
+    "offset": [
+     0.0,
+     0.3205,
+     -1.9165
+    ],
+    "ref": [
+     4.6,
+     3.4,
+     4.6
+    ],
+    "size": [
+     2.1414,
+     1.2596,
+     0.6944
+    ],
+    "tris": 216,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     250,
+     252,
+     255
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Shine",
+    "offset": [
+     -0.3331,
+     0.9728,
+     -1.4115
+    ],
+    "ref": [
+     4.6,
+     3.4,
+     4.6
+    ],
+    "size": [
+     2.0137,
+     0.9144,
+     1.1499
+    ],
+    "tris": 140,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     255,
+     150,
+     172
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Blush",
+    "offset": [
+     0.0,
+     -0.068,
+     -1.6871
+    ],
+    "ref": [
+     4.6,
+     3.4,
+     4.6
+    ],
+    "size": [
+     3.1617,
+     0.322,
+     0.1174
+    ],
+    "tris": 40,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     150,
+     156,
+     162
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Nugget",
+    "offset": [
+     0.1777,
+     -0.3139,
+     0.1082
+    ],
+    "ref": [
+     4.6,
+     3.4,
+     4.6
+    ],
+    "size": [
+     2.2045,
+     2.08,
+     2.3167
+    ],
+    "tris": 56,
+    "variant": null
+   }
+  ]
+ },
+ "GloopCrown_Head": {
+  "pieces": [
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     255,
+     196,
+     52
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Crown",
+    "offset": [
+     0.0,
+     0.6616,
+     -0.0
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.5151,
+     0.9433,
+     1.5415
+    ],
+    "tris": 780,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     220,
+     40,
+     70
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gems",
+    "offset": [
+     -0.1831,
+     0.42,
+     -0.0
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.2778,
+     0.23,
+     1.3853
+    ],
+    "tris": 60,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     60,
+     200,
+     255
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "GemsBlue",
+    "offset": [
+     0.1831,
+     0.42,
+     -0.0
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.2778,
+     0.23,
+     1.3853
+    ],
+    "tris": 60,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     150,
+     24,
+     44
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Velvet",
+    "offset": [
+     0.0,
+     0.74,
+     -0.0
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.3596,
+     0.32,
+     1.386
+    ],
+    "tris": 198,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     255,
+     236,
+     160
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     1.0525,
+     -0.0
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.3413,
+     0.445,
+     1.5469
+    ],
+    "tris": 140,
+    "variant": null
+   }
+  ]
+ },
+ "GloopScepter": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     236,
+     190,
+     72
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Blade",
+    "offset": [
+     0.0326,
+     0.0,
+     -1.5803
+    ],
+    "size": [
+     1.0092,
+     1.0296,
+     5.1605
+    ],
+    "tris": 1649,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     168,
+     60
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Flanges",
+    "offset": [
+     0.0,
+     0.0,
+     -3.175
+    ],
+    "size": [
+     0.5843,
+     0.64,
+     0.45
+    ],
+    "tris": 66,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     120
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     0.0,
+     0.0,
+     -3.65
+    ],
+    "size": [
+     0.7608,
+     0.8,
+     0.8
+    ],
+    "transparency": 0.22,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     50,
+     150,
+     70
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Core",
+    "offset": [
+     0.0,
+     0.0,
+     -3.61
+    ],
+    "size": [
+     0.3424,
+     0.36,
+     0.36
+    ],
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     220,
+     255,
+     210
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Bubbles",
+    "offset": [
+     0.0018,
+     -0.0243,
+     -3.65
+    ],
+    "size": [
+     0.5389,
+     0.4996,
+     0.4595
+    ],
+    "tris": 120,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     250,
+     224,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     -0.043,
+     0.0,
+     -3.7806
+    ],
+    "size": [
+     0.9124,
+     0.966,
+     0.9948
+    ],
+    "tris": 120,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     40,
+     62,
+     160
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Grip",
+    "offset": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "size": [
+     0.324,
+     0.324,
+     1.1
+    ],
+    "tris": 236,
+    "variant": null
+   }
+  ]
+ },
+ "Gloopcaliber": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     216,
+     222,
+     232
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Blade",
+    "offset": [
+     0.0,
+     0.0,
+     -2.8959
+    ],
+    "size": [
+     0.1596,
+     0.5004,
+     4.2317
+    ],
+    "tris": 320,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     120
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     0.0,
+     0.0,
+     -2.625
+    ],
+    "size": [
+     0.15,
+     0.18,
+     2.65
+    ],
+    "transparency": 0.25,
+    "tris": 14,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     220,
+     255,
+     210
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Bubbles",
+    "offset": [
+     0.0,
+     0.004,
+     -2.5
+    ],
+    "size": [
+     0.2044,
+     0.144,
+     1.8476
+    ],
+    "tris": 200,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     236,
+     190,
+     72
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Guard",
+    "offset": [
+     0.0,
+     -0.0002,
+     -0.2845
+    ],
+    "size": [
+     0.4473,
+     1.9473,
+     1.809
+    ],
+    "tris": 432,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     120
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "SlimeGem",
+    "offset": [
+     0.0,
+     0.0,
+     0.86
+    ],
+    "size": [
+     0.4565,
+     0.48,
+     0.528
+    ],
+    "transparency": 0.12,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     250,
+     224,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.0,
+     0.0922
+    ],
+    "size": [
+     0.5194,
+     2.14,
+     1.9176
+    ],
+    "tris": 120,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     40,
+     62,
+     160
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Grip",
+    "offset": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "size": [
+     0.3348,
+     0.3348,
+     1.1
+    ],
+    "tris": 236,
+    "variant": null
+   }
+  ]
+ },
+ "GoldenSlime_Body": {
+  "pieces": [
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     255,
+     200,
+     70
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gel",
+    "offset": [
+     0.0687,
+     -0.0218,
+     0.0618
+    ],
+    "ref": [
+     3.2,
+     2.4,
+     3.2
+    ],
+    "size": [
+     3.3536,
+     2.3786,
+     3.4079
+    ],
+    "tris": 1290,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     230,
+     150,
+     40
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Core",
+    "offset": [
+     -0.0008,
+     -0.2844,
+     0.057
+    ],
+    "ref": [
+     3.2,
+     2.4,
+     3.2
+    ],
+    "size": [
+     1.7075,
+     1.5382,
+     1.8049
+    ],
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     255,
+     250,
+     210
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Bubbles",
+    "offset": [
+     -0.0244,
+     0.262,
+     -0.1287
+    ],
+    "ref": [
+     3.2,
+     2.4,
+     3.2
+    ],
+    "size": [
+     1.918,
+     0.946,
+     1.5293
+    ],
+    "tris": 120,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     22,
+     22,
+     30
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Face",
+    "offset": [
+     0.0,
+     0.2239,
+     -1.3332
+    ],
+    "ref": [
+     3.2,
+     2.4,
+     3.2
+    ],
+    "size": [
+     1.4896,
+     0.8835,
+     0.483
+    ],
+    "tris": 216,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     250,
+     252,
+     255
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Shine",
+    "offset": [
+     -0.2317,
+     0.6856,
+     -0.9819
+    ],
+    "ref": [
+     3.2,
+     2.4,
+     3.2
+    ],
+    "size": [
+     1.4009,
+     0.6448,
+     0.7999
+    ],
+    "tris": 140,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     255,
+     150,
+     172
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Blush",
+    "offset": [
+     0.0,
+     -0.048,
+     -1.1737
+    ],
+    "ref": [
+     3.2,
+     2.4,
+     3.2
+    ],
+    "size": [
+     2.1995,
+     0.224,
+     0.0817
+    ],
+    "tris": 40,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     255,
+     246,
+     200
+    ],
+    "light": null,
+    "material": "Neon",
+    "name": "Sparkle",
+    "offset": [
+     0.032,
+     0.7264,
+     -0.6093
+    ],
+    "ref": [
+     3.2,
+     2.4,
+     3.2
+    ],
+    "size": [
+     2.208,
+     0.8448,
+     0.4729
+    ],
+    "tris": 72,
+    "variant": null
+   }
+  ]
+ },
  "GrassTuft": {
   "pieces": [
    {
@@ -1661,6 +4571,3936 @@
      1.0219
     ],
     "tris": 96,
+    "variant": null
+   }
+  ]
+ },
+ "GuardBarbute_Head": {
+  "pieces": [
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     56,
+     82,
+     160
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     0.16,
+     0.0465
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.5908,
+     1.32,
+     1.5834
+    ],
+    "tris": 1510,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     214,
+     172,
+     74
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     0.1872,
+     0.0407
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.6541,
+     1.4344,
+     1.6587
+    ],
+    "tris": 424,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     236,
+     236,
+     242
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Plume",
+    "offset": [
+     -0.0018,
+     0.8603,
+     -0.0334
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     0.1873,
+     0.5752,
+     1.5679
+    ],
+    "tris": 2880,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     240,
+     204,
+     100
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.2342,
+     0.0062
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.5825,
+     0.2325,
+     1.6264
+    ],
+    "tris": 224,
+    "variant": null
+   }
+  ]
+ },
+ "GuardBreastplate_LeftLowerArm": {
+  "pieces": [
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     56,
+     82,
+     160
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.06,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     1.4,
+     1.0,
+     1.4
+    ],
+    "tris": 300,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     214,
+     172,
+     74
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     -0.06,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     1.46,
+     1.08,
+     1.46
+    ],
+    "tris": 226,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     240,
+     204,
+     100
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     -0.66,
+     0.03,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.0572,
+     0.604,
+     0.6944
+    ],
+    "tris": 80,
+    "variant": null
+   }
+  ]
+ },
+ "GuardBreastplate_LeftUpperArm": {
+  "pieces": [
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     56,
+     82,
+     160
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     -0.08,
+     0.15,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.64,
+     1.54,
+     1.56
+    ],
+    "tris": 1226,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     214,
+     172,
+     74
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     -0.08,
+     0.1838,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.7,
+     1.6476,
+     1.62
+    ],
+    "tris": 532,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     240,
+     204,
+     100
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     -0.1275,
+     0.31,
+     -0.0299
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.6469,
+     0.072,
+     1.6465
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "GuardBreastplate_RightLowerArm": {
+  "pieces": [
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     56,
+     82,
+     160
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.06,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     1.4,
+     1.0,
+     1.4
+    ],
+    "tris": 300,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     214,
+     172,
+     74
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     -0.06,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     1.46,
+     1.08,
+     1.46
+    ],
+    "tris": 226,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     240,
+     204,
+     100
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.66,
+     0.03,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.0572,
+     0.604,
+     0.6944
+    ],
+    "tris": 80,
+    "variant": null
+   }
+  ]
+ },
+ "GuardBreastplate_RightUpperArm": {
+  "pieces": [
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     56,
+     82,
+     160
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.08,
+     0.15,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.64,
+     1.54,
+     1.56
+    ],
+    "tris": 1226,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     214,
+     172,
+     74
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.08,
+     0.1838,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.7,
+     1.6476,
+     1.62
+    ],
+    "tris": 532,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     240,
+     204,
+     100
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.1275,
+     0.31,
+     -0.0299
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.6469,
+     0.072,
+     1.6465
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "GuardBreastplate_UpperTorso": {
+  "pieces": [
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     56,
+     82,
+     160
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     0.05,
+     -0.0711
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     2.1979,
+     1.9,
+     1.3416
+    ],
+    "tris": 744,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     214,
+     172,
+     74
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     0.09,
+     -0.015
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     2.3394,
+     2.02,
+     1.49
+    ],
+    "tris": 460,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     36,
+     44,
+     96
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Tabard",
+    "offset": [
+     0.0,
+     -0.155,
+     -0.015
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     1.0,
+     1.41,
+     1.43
+    ],
+    "tris": 24,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     240,
+     204,
+     100
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.5135,
+     -0.5423
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     1.3072,
+     1.093,
+     0.4974
+    ],
+    "tris": 184,
+    "variant": null
+   }
+  ]
+ },
+ "GuardSabatons_LeftFoot": {
+  "pieces": [
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     56,
+     82,
+     160
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     0.095,
+     -0.095
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.18,
+     0.57,
+     1.29
+    ],
+    "tris": 214,
+    "variant": null
+   },
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     214,
+     172,
+     74
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     0.135,
+     -0.235
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.215,
+     0.37,
+     0.42
+    ],
+    "tris": 228,
+    "variant": null
+   },
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     34,
+     34,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Sole",
+    "offset": [
+     0.0,
+     -0.2,
+     -0.0
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.2,
+     0.08,
+     1.2
+    ],
+    "tris": 76,
+    "variant": null
+   },
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     240,
+     204,
+     100
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.12,
+     -0.5
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     0.1073,
+     0.12,
+     0.0612
+    ],
+    "tris": 20,
+    "variant": null
+   }
+  ]
+ },
+ "GuardSabatons_LeftLowerLeg": {
+  "pieces": [
+   {
+    "bone": "LeftLowerLeg",
+    "collide": "None",
+    "color": [
+     56,
+     82,
+     160
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.04,
+     -0.0405
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.2565,
+     1.24,
+     1.2989
+    ],
+    "tris": 284,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerLeg",
+    "collide": "None",
+    "color": [
+     214,
+     172,
+     74
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     -0.02,
+     -0.0317
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.31,
+     1.28,
+     1.3733
+    ],
+    "tris": 242,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerLeg",
+    "collide": "None",
+    "color": [
+     240,
+     204,
+     100
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.06,
+     -0.15
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.2608,
+     0.948,
+     0.0578
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "GuardSabatons_RightFoot": {
+  "pieces": [
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     56,
+     82,
+     160
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     0.095,
+     -0.095
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.18,
+     0.57,
+     1.29
+    ],
+    "tris": 214,
+    "variant": null
+   },
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     214,
+     172,
+     74
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     0.135,
+     -0.235
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.215,
+     0.37,
+     0.42
+    ],
+    "tris": 228,
+    "variant": null
+   },
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     34,
+     34,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Sole",
+    "offset": [
+     0.0,
+     -0.2,
+     -0.0
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.2,
+     0.08,
+     1.2
+    ],
+    "tris": 76,
+    "variant": null
+   },
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     240,
+     204,
+     100
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.12,
+     -0.5
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     0.1073,
+     0.12,
+     0.0612
+    ],
+    "tris": 20,
+    "variant": null
+   }
+  ]
+ },
+ "GuardSabatons_RightLowerLeg": {
+  "pieces": [
+   {
+    "bone": "RightLowerLeg",
+    "collide": "None",
+    "color": [
+     56,
+     82,
+     160
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.04,
+     -0.0405
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.2565,
+     1.24,
+     1.2989
+    ],
+    "tris": 284,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerLeg",
+    "collide": "None",
+    "color": [
+     214,
+     172,
+     74
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     -0.02,
+     -0.0317
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.31,
+     1.28,
+     1.3733
+    ],
+    "tris": 242,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerLeg",
+    "collide": "None",
+    "color": [
+     240,
+     204,
+     100
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.06,
+     -0.15
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.2608,
+     0.948,
+     0.0578
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "GuardTassets_LeftUpperLeg": {
+  "pieces": [
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     56,
+     82,
+     160
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.119,
+     -0.0401
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.1798,
+     1.5179,
+     1.2398
+    ],
+    "tris": 352,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     214,
+     172,
+     74
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     -0.13,
+     -0.08
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.22,
+     1.58,
+     1.38
+    ],
+    "tris": 548,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     240,
+     204,
+     100
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.128,
+     -0.3885
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.2608,
+     1.164,
+     0.8349
+    ],
+    "tris": 140,
+    "variant": null
+   }
+  ]
+ },
+ "GuardTassets_LowerTorso": {
+  "pieces": [
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     56,
+     82,
+     160
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.26,
+     -0.024
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     2.2321,
+     0.92,
+     1.288
+    ],
+    "tris": 380,
+    "variant": null
+   },
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     214,
+     172,
+     74
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     -0.395,
+     -0.01
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     2.2518,
+     1.23,
+     1.43
+    ],
+    "tris": 404,
+    "variant": null
+   },
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     36,
+     44,
+     96
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Tabard",
+    "offset": [
+     0.0,
+     -0.41,
+     -0.01
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     0.8,
+     1.18,
+     1.42
+    ],
+    "tris": 24,
+    "variant": null
+   },
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     240,
+     204,
+     100
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.0,
+     -0.3287
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     2.3716,
+     0.245,
+     0.7255
+    ],
+    "tris": 100,
+    "variant": null
+   }
+  ]
+ },
+ "GuardTassets_RightUpperLeg": {
+  "pieces": [
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     56,
+     82,
+     160
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Steel",
+    "offset": [
+     0.0,
+     -0.119,
+     -0.0401
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.1798,
+     1.5179,
+     1.2398
+    ],
+    "tris": 352,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     214,
+     172,
+     74
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     -0.13,
+     -0.08
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.22,
+     1.58,
+     1.38
+    ],
+    "tris": 548,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     240,
+     204,
+     100
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.128,
+     -0.3885
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.2608,
+     1.164,
+     0.8349
+    ],
+    "tris": 140,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_0_0": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -896.0,
+     116.5133,
+     -896.0
+    ],
+    "size": [
+     256.0,
+     20.1184,
+     256.0
+    ],
+    "tris": 128,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_0_1": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -896.0,
+     115.9329,
+     -640.0
+    ],
+    "size": [
+     256.0,
+     18.743,
+     256.0
+    ],
+    "tris": 224,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_0_2": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -896.0,
+     115.4411,
+     -384.0
+    ],
+    "size": [
+     256.0,
+     21.5874,
+     256.0
+    ],
+    "tris": 400,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_0_3": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -896.0,
+     106.9867,
+     -128.0
+    ],
+    "size": [
+     256.0,
+     16.7372,
+     256.0
+    ],
+    "tris": 512,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_0_4": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -896.0,
+     54.9306,
+     112.0
+    ],
+    "size": [
+     256.0,
+     124.9922,
+     224.0
+    ],
+    "tris": 481,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     128,
+     122,
+     114
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Rock",
+    "offset": [
+     -896.0,
+     -7.8921,
+     232.0
+    ],
+    "size": [
+     256.0,
+     52.7562,
+     32.0
+    ],
+    "tris": 55,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -896.0,
+     -38.1779,
+     248.0
+    ],
+    "size": [
+     256.0,
+     31.9514,
+     16.0
+    ],
+    "tris": 24,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_0_5": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -896.0,
+     -78.0612,
+     384.0
+    ],
+    "size": [
+     256.0,
+     73.649,
+     256.0
+    ],
+    "tris": 400,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_0_6": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -896.0,
+     -113.775,
+     640.0
+    ],
+    "size": [
+     256.0,
+     1.4575,
+     256.0
+    ],
+    "tris": 224,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_0_7": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -896.0,
+     -113.951,
+     896.0
+    ],
+    "size": [
+     256.0,
+     1.3121,
+     256.0
+    ],
+    "tris": 128,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_1_0": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -640.0,
+     114.448,
+     -896.0
+    ],
+    "size": [
+     256.0,
+     24.2489,
+     256.0
+    ],
+    "tris": 224,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_1_1": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -640.0,
+     114.1058,
+     -640.0
+    ],
+    "size": [
+     256.0,
+     17.2567,
+     256.0
+    ],
+    "tris": 392,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     -591.2708,
+     110.5637,
+     -655.7825
+    ],
+    "size": [
+     17.2104,
+     11.3749,
+     19.3342
+    ],
+    "tris": 40,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_1_2": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -640.0,
+     113.953,
+     -384.0
+    ],
+    "size": [
+     256.0,
+     20.7502,
+     256.0
+    ],
+    "tris": 700,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     -572.6769,
+     111.8089,
+     -294.4395
+    ],
+    "size": [
+     97.2155,
+     22.0646,
+     58.1129
+    ],
+    "tris": 80,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_1_3": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -640.0,
+     127.4773,
+     -128.0
+    ],
+    "size": [
+     256.0,
+     45.6989,
+     256.0
+    ],
+    "tris": 896,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     -681.2232,
+     126.0682,
+     -174.4716
+    ],
+    "size": [
+     26.4899,
+     23.8017,
+     132.0263
+    ],
+    "tris": 80,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_1_4": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -640.0,
+     55.9115,
+     116.0
+    ],
+    "size": [
+     256.0,
+     162.5977,
+     232.0
+    ],
+    "tris": 850,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     128,
+     122,
+     114
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Rock",
+    "offset": [
+     -640.0,
+     33.006,
+     168.0
+    ],
+    "size": [
+     256.0,
+     138.7748,
+     144.0
+    ],
+    "tris": 60,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -640.0,
+     -42.1013,
+     244.0
+    ],
+    "size": [
+     256.0,
+     36.5731,
+     24.0
+    ],
+    "tris": 70,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     -629.5414,
+     -24.1782,
+     231.04
+    ],
+    "size": [
+     18.3886,
+     13.8446,
+     15.5213
+    ],
+    "tris": 40,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_1_5": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -640.0,
+     -83.5481,
+     384.0
+    ],
+    "size": [
+     256.0,
+     62.8152,
+     256.0
+    ],
+    "tris": 700,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_1_6": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -640.0,
+     -113.9167,
+     640.0
+    ],
+    "size": [
+     256.0,
+     1.4512,
+     256.0
+    ],
+    "tris": 392,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_1_7": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -640.0,
+     -114.0742,
+     896.0
+    ],
+    "size": [
+     256.0,
+     1.4033,
+     256.0
+    ],
+    "tris": 224,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_2_0": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -384.0,
+     121.9079,
+     -896.0
+    ],
+    "size": [
+     256.0,
+     39.0008,
+     256.0
+    ],
+    "tris": 400,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_2_1": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -384.0,
+     127.2763,
+     -640.0
+    ],
+    "size": [
+     256.0,
+     50.8739,
+     256.0
+    ],
+    "tris": 700,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     -357.7325,
+     121.3962,
+     -606.1589
+    ],
+    "size": [
+     163.496,
+     48.351,
+     183.7267
+    ],
+    "tris": 200,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_2_2": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -384.0,
+     131.4937,
+     -384.0
+    ],
+    "size": [
+     256.0,
+     46.7792,
+     256.0
+    ],
+    "tris": 1250,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_2_3": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -384.0,
+     96.9207,
+     -128.0
+    ],
+    "size": [
+     256.0,
+     100.8851,
+     256.0
+    ],
+    "tris": 1600,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     -279.8289,
+     91.5897,
+     -122.0871
+    ],
+    "size": [
+     16.3841,
+     11.5206,
+     17.0259
+    ],
+    "tris": 40,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_2_4": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -384.0,
+     48.0842,
+     128.0
+    ],
+    "size": [
+     256.0,
+     161.0666,
+     256.0
+    ],
+    "tris": 1710,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     128,
+     122,
+     114
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Rock",
+    "offset": [
+     -384.0,
+     27.8,
+     176.0
+    ],
+    "size": [
+     256.0,
+     127.1946,
+     160.0
+    ],
+    "tris": 24,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -488.0,
+     -42.5058,
+     244.0
+    ],
+    "size": [
+     48.0,
+     31.4787,
+     24.0
+    ],
+    "tris": 16,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     -385.408,
+     25.0545,
+     165.213
+    ],
+    "size": [
+     239.6239,
+     18.859,
+     43.3729
+    ],
+    "tris": 80,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_2_5": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -360.0,
+     -2.9149,
+     368.0
+    ],
+    "size": [
+     208.0,
+     70.2711,
+     224.0
+    ],
+    "tris": 741,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     128,
+     122,
+     114
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Rock",
+    "offset": [
+     -280.0,
+     -15.4603,
+     312.0
+    ],
+    "size": [
+     48.0,
+     39.3522,
+     112.0
+    ],
+    "tris": 65,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -384.0,
+     -68.654,
+     384.0
+    ],
+    "size": [
+     256.0,
+     92.5792,
+     256.0
+    ],
+    "tris": 444,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_2_6": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -384.0,
+     -84.1976,
+     640.0
+    ],
+    "size": [
+     256.0,
+     61.4919,
+     256.0
+    ],
+    "tris": 700,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_2_7": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -384.0,
+     -113.9502,
+     896.0
+    ],
+    "size": [
+     256.0,
+     1.7824,
+     256.0
+    ],
+    "tris": 400,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_3_0": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -128.0,
+     129.2458,
+     -896.0
+    ],
+    "size": [
+     256.0,
+     37.3981,
+     256.0
+    ],
+    "tris": 544,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_3_1": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -128.0,
+     165.5961,
+     -640.0
+    ],
+    "size": [
+     256.0,
+     49.5691,
+     256.0
+    ],
+    "tris": 952,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     -128.193,
+     174.8525,
+     -598.8448
+    ],
+    "size": [
+     19.0166,
+     13.2135,
+     23.8727
+    ],
+    "tris": 40,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_3_2": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -128.0,
+     128.441,
+     -384.0
+    ],
+    "size": [
+     256.0,
+     122.6128,
+     256.0
+    ],
+    "tris": 1700,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     -136.9224,
+     102.4965,
+     -262.6239
+    ],
+    "size": [
+     22.1042,
+     19.1097,
+     22.2189
+    ],
+    "tris": 40,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_3_3": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -128.0,
+     68.2419,
+     -128.0
+    ],
+    "size": [
+     256.0,
+     138.0548,
+     256.0
+    ],
+    "tris": 1568,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     -42.9169,
+     37.6014,
+     -223.5553
+    ],
+    "size": [
+     18.7388,
+     12.1713,
+     14.9083
+    ],
+    "tris": 40,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_3_4": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     -150.0,
+     7.4764,
+     128.0
+    ],
+    "size": [
+     212.0,
+     78.0037,
+     256.0
+    ],
+    "tris": 1014,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     128,
+     122,
+     114
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Rock",
+    "offset": [
+     -252.0,
+     -27.6832,
+     252.0
+    ],
+    "size": [
+     8.0,
+     9.0778,
+     8.0
+    ],
+    "tris": 1,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -124.0,
+     -42.2885,
+     208.0
+    ],
+    "size": [
+     248.0,
+     30.4702,
+     96.0
+    ],
+    "tris": 531,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_3_5": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     128,
+     122,
+     114
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Rock",
+    "offset": [
+     -252.0,
+     -27.6832,
+     260.0
+    ],
+    "size": [
+     8.0,
+     9.0778,
+     8.0
+    ],
+    "tris": 1,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -128.0,
+     -70.5293,
+     384.0
+    ],
+    "size": [
+     256.0,
+     87.7053,
+     256.0
+    ],
+    "tris": 1699,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_3_6": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -128.0,
+     -83.7987,
+     640.0
+    ],
+    "size": [
+     256.0,
+     61.7412,
+     256.0
+    ],
+    "tris": 952,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_3_7": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     -128.0,
+     -84.005,
+     896.0
+    ],
+    "size": [
+     256.0,
+     61.5793,
+     256.0
+    ],
+    "tris": 544,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_4_0": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     128.0,
+     129.4651,
+     -896.0
+    ],
+    "size": [
+     256.0,
+     37.6044,
+     256.0
+    ],
+    "tris": 544,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_4_1": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     128.0,
+     166.6461,
+     -640.0
+    ],
+    "size": [
+     256.0,
+     51.8603,
+     256.0
+    ],
+    "tris": 952,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_4_2": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     128.0,
+     130.9318,
+     -384.0
+    ],
+    "size": [
+     256.0,
+     123.2888,
+     256.0
+    ],
+    "tris": 1700,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     81.482,
+     134.0416,
+     -379.8396
+    ],
+    "size": [
+     56.9676,
+     91.3,
+     229.928
+    ],
+    "tris": 80,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_4_3": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     128.0,
+     63.4658,
+     -128.0
+    ],
+    "size": [
+     256.0,
+     128.5039,
+     256.0
+    ],
+    "tris": 1568,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     235.594,
+     71.0088,
+     -130.0337
+    ],
+    "size": [
+     26.5772,
+     90.4944,
+     214.0188
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_4_4": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     150.0,
+     8.3761,
+     128.0
+    ],
+    "size": [
+     212.0,
+     82.634,
+     256.0
+    ],
+    "tris": 1007,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     128,
+     122,
+     114
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Rock",
+    "offset": [
+     252.0,
+     -17.7993,
+     236.0
+    ],
+    "size": [
+     8.0,
+     23.4298,
+     24.0
+    ],
+    "tris": 3,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     124.0,
+     -41.984,
+     208.0
+    ],
+    "size": [
+     248.0,
+     31.5119,
+     96.0
+    ],
+    "tris": 532,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_4_5": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     252.0,
+     -28.7292,
+     260.0
+    ],
+    "size": [
+     8.0,
+     8.4233,
+     8.0
+    ],
+    "tris": 1,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     128.0,
+     -71.0961,
+     384.0
+    ],
+    "size": [
+     256.0,
+     87.3265,
+     256.0
+    ],
+    "tris": 1699,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_4_6": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     128.0,
+     -84.0093,
+     640.0
+    ],
+    "size": [
+     256.0,
+     61.4818,
+     256.0
+    ],
+    "tris": 952,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_4_7": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     128.0,
+     -84.2087,
+     896.0
+    ],
+    "size": [
+     256.0,
+     61.2005,
+     256.0
+    ],
+    "tris": 544,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_5_0": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     384.0,
+     126.8943,
+     -896.0
+    ],
+    "size": [
+     256.0,
+     27.6433,
+     256.0
+    ],
+    "tris": 400,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_5_1": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     384.0,
+     148.9495,
+     -640.0
+    ],
+    "size": [
+     256.0,
+     58.2203,
+     256.0
+    ],
+    "tris": 700,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_5_2": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     384.0,
+     143.6209,
+     -384.0
+    ],
+    "size": [
+     256.0,
+     47.5631,
+     256.0
+    ],
+    "tris": 1250,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_5_3": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     384.0,
+     98.5866,
+     -128.0
+    ],
+    "size": [
+     256.0,
+     97.787,
+     256.0
+    ],
+    "tris": 1600,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_5_4": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     384.0,
+     40.9606,
+     128.0
+    ],
+    "size": [
+     256.0,
+     151.7083,
+     256.0
+    ],
+    "tris": 1712,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     128,
+     122,
+     114
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Rock",
+    "offset": [
+     384.0,
+     -14.3638,
+     240.0
+    ],
+    "size": [
+     256.0,
+     42.4176,
+     32.0
+    ],
+    "tris": 29,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     480.0,
+     -33.5043,
+     248.0
+    ],
+    "size": [
+     64.0,
+     21.0796,
+     16.0
+    ],
+    "tris": 9,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     391.4127,
+     26.6322,
+     162.6931
+    ],
+    "size": [
+     190.4651,
+     47.2001,
+     105.7568
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_5_5": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     376.0,
+     -3.5754,
+     368.0
+    ],
+    "size": [
+     208.0,
+     68.0534,
+     224.0
+    ],
+    "tris": 723,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     128,
+     122,
+     114
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Rock",
+    "offset": [
+     352.0,
+     -13.7251,
+     360.0
+    ],
+    "size": [
+     192.0,
+     41.7253,
+     208.0
+    ],
+    "tris": 66,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     384.0,
+     -67.8013,
+     384.0
+    ],
+    "size": [
+     256.0,
+     92.4112,
+     256.0
+    ],
+    "tris": 461,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     329.2021,
+     -4.4221,
+     322.0681
+    ],
+    "size": [
+     145.8496,
+     74.1624,
+     148.7884
+    ],
+    "tris": 160,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_5_6": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     384.0,
+     -82.7528,
+     640.0
+    ],
+    "size": [
+     256.0,
+     64.1534,
+     256.0
+    ],
+    "tris": 700,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_5_7": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     384.0,
+     -114.0978,
+     896.0
+    ],
+    "size": [
+     256.0,
+     1.8578,
+     256.0
+    ],
+    "tris": 400,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_6_0": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     640.0,
+     120.7259,
+     -896.0
+    ],
+    "size": [
+     256.0,
+     21.2286,
+     256.0
+    ],
+    "tris": 224,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_6_1": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     640.0,
+     118.4022,
+     -640.0
+    ],
+    "size": [
+     256.0,
+     25.5094,
+     256.0
+    ],
+    "tris": 392,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     611.1654,
+     120.0699,
+     -624.6577
+    ],
+    "size": [
+     56.299,
+     15.2839,
+     151.1791
+    ],
+    "tris": 80,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_6_2": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     640.0,
+     121.3936,
+     -384.0
+    ],
+    "size": [
+     256.0,
+     31.2895,
+     256.0
+    ],
+    "tris": 700,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_6_3": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     640.0,
+     129.3392,
+     -128.0
+    ],
+    "size": [
+     256.0,
+     44.4169,
+     256.0
+    ],
+    "tris": 896,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     140,
+     134,
+     126
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Stones",
+    "offset": [
+     573.8269,
+     132.8929,
+     -156.015
+    ],
+    "size": [
+     135.0956,
+     26.3579,
+     146.3745
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_6_4": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     640.0,
+     58.9945,
+     116.0
+    ],
+    "size": [
+     256.0,
+     139.8363,
+     232.0
+    ],
+    "tris": 854,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     128,
+     122,
+     114
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Rock",
+    "offset": [
+     640.0,
+     -14.99,
+     232.0
+    ],
+    "size": [
+     256.0,
+     43.2956,
+     32.0
+    ],
+    "tris": 79,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     640.0,
+     -40.4538,
+     248.0
+    ],
+    "size": [
+     256.0,
+     33.5528,
+     16.0
+    ],
+    "tris": 47,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_6_5": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     640.0,
+     -79.196,
+     384.0
+    ],
+    "size": [
+     256.0,
+     71.9335,
+     256.0
+    ],
+    "tris": 700,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_6_6": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     640.0,
+     -114.1771,
+     640.0
+    ],
+    "size": [
+     256.0,
+     1.9714,
+     256.0
+    ],
+    "tris": 392,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_6_7": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     640.0,
+     -113.9296,
+     896.0
+    ],
+    "size": [
+     256.0,
+     1.4595,
+     256.0
+    ],
+    "tris": 224,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_7_0": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     896.0,
+     113.4828,
+     -896.0
+    ],
+    "size": [
+     256.0,
+     24.7314,
+     256.0
+    ],
+    "tris": 128,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_7_1": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     896.0,
+     112.2576,
+     -640.0
+    ],
+    "size": [
+     256.0,
+     17.2795,
+     256.0
+    ],
+    "tris": 224,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_7_2": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     896.0,
+     119.449,
+     -384.0
+    ],
+    "size": [
+     256.0,
+     24.6366,
+     256.0
+    ],
+    "tris": 400,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_7_3": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     896.0,
+     118.3437,
+     -128.0
+    ],
+    "size": [
+     256.0,
+     25.5142,
+     256.0
+    ],
+    "tris": 512,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_7_4": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     98,
+     152,
+     66
+    ],
+    "light": null,
+    "material": "Grass",
+    "name": "Grass",
+    "offset": [
+     896.0,
+     58.2023,
+     112.0
+    ],
+    "size": [
+     256.0,
+     132.8162,
+     224.0
+    ],
+    "tris": 487,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     128,
+     122,
+     114
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Rock",
+    "offset": [
+     896.0,
+     -12.6552,
+     232.0
+    ],
+    "size": [
+     256.0,
+     45.7609,
+     32.0
+    ],
+    "tris": 46,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     896.0,
+     -38.7846,
+     248.0
+    ],
+    "size": [
+     256.0,
+     33.157,
+     16.0
+    ],
+    "tris": 27,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_7_5": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     896.0,
+     -79.7499,
+     384.0
+    ],
+    "size": [
+     256.0,
+     70.8257,
+     256.0
+    ],
+    "tris": 400,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_7_6": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     896.0,
+     -114.2437,
+     640.0
+    ],
+    "size": [
+     256.0,
+     1.8382,
+     256.0
+    ],
+    "tris": 224,
+    "variant": null
+   }
+  ]
+ },
+ "HubTerrain_7_7": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     196,
+     148
+    ],
+    "light": null,
+    "material": "Sand",
+    "name": "Sand",
+    "offset": [
+     896.0,
+     -114.046,
+     896.0
+    ],
+    "size": [
+     256.0,
+     1.9818,
+     256.0
+    ],
+    "tris": 128,
     "variant": null
    }
   ]
@@ -5518,6 +12358,1722 @@
    }
   ]
  },
+ "RegalBoots_LeftFoot": {
+  "pieces": [
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     226,
+     184,
+     80
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gold",
+    "offset": [
+     0.0,
+     0.095,
+     -0.105
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.18,
+     0.57,
+     1.31
+    ],
+    "tris": 214,
+    "variant": null
+   },
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     46,
+     70,
+     170
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Enamel",
+    "offset": [
+     0.0,
+     0.135,
+     -0.235
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.215,
+     0.37,
+     0.42
+    ],
+    "tris": 228,
+    "variant": null
+   },
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     60,
+     40,
+     30
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Sole",
+    "offset": [
+     0.0,
+     -0.2,
+     -0.0
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.2,
+     0.08,
+     1.2
+    ],
+    "tris": 76,
+    "variant": null
+   },
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     140
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "SlimeGems",
+    "offset": [
+     0.0,
+     0.17,
+     -0.474
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     0.1331,
+     0.154,
+     0.077
+    ],
+    "transparency": 0.15,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     250,
+     222,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0002,
+     0.17,
+     -0.4612
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     0.1705,
+     0.1757,
+     0.0228
+    ],
+    "tris": 106,
+    "variant": null
+   }
+  ]
+ },
+ "RegalBoots_LeftLowerLeg": {
+  "pieces": [
+   {
+    "bone": "LeftLowerLeg",
+    "collide": "None",
+    "color": [
+     226,
+     184,
+     80
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gold",
+    "offset": [
+     0.0,
+     -0.02,
+     -0.0125
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.33,
+     1.28,
+     1.355
+    ],
+    "tris": 916,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerLeg",
+    "collide": "None",
+    "color": [
+     46,
+     70,
+     170
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Enamel",
+    "offset": [
+     0.0,
+     -0.03,
+     -0.611
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     0.9524,
+     0.94,
+     0.0781
+    ],
+    "tris": 52,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerLeg",
+    "collide": "None",
+    "color": [
+     250,
+     222,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.06,
+     -0.15
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.2608,
+     0.948,
+     0.0578
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "RegalBoots_RightFoot": {
+  "pieces": [
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     226,
+     184,
+     80
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gold",
+    "offset": [
+     0.0,
+     0.095,
+     -0.105
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.18,
+     0.57,
+     1.31
+    ],
+    "tris": 214,
+    "variant": null
+   },
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     46,
+     70,
+     170
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Enamel",
+    "offset": [
+     0.0,
+     0.135,
+     -0.235
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.215,
+     0.37,
+     0.42
+    ],
+    "tris": 228,
+    "variant": null
+   },
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     60,
+     40,
+     30
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Sole",
+    "offset": [
+     0.0,
+     -0.2,
+     -0.0
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.2,
+     0.08,
+     1.2
+    ],
+    "tris": 76,
+    "variant": null
+   },
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     140
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "SlimeGems",
+    "offset": [
+     0.0,
+     0.17,
+     -0.474
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     0.1331,
+     0.154,
+     0.077
+    ],
+    "transparency": 0.15,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     250,
+     222,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     -0.0002,
+     0.17,
+     -0.4612
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     0.1705,
+     0.1757,
+     0.0228
+    ],
+    "tris": 106,
+    "variant": null
+   }
+  ]
+ },
+ "RegalBoots_RightLowerLeg": {
+  "pieces": [
+   {
+    "bone": "RightLowerLeg",
+    "collide": "None",
+    "color": [
+     226,
+     184,
+     80
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gold",
+    "offset": [
+     0.0,
+     -0.02,
+     -0.0125
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.33,
+     1.28,
+     1.355
+    ],
+    "tris": 916,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerLeg",
+    "collide": "None",
+    "color": [
+     46,
+     70,
+     170
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Enamel",
+    "offset": [
+     0.0,
+     -0.03,
+     -0.611
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     0.9524,
+     0.94,
+     0.0781
+    ],
+    "tris": 52,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerLeg",
+    "collide": "None",
+    "color": [
+     250,
+     222,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.06,
+     -0.15
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.2608,
+     0.948,
+     0.0578
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "RegalGreaves_LeftUpperLeg": {
+  "pieces": [
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     226,
+     184,
+     80
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gold",
+    "offset": [
+     0.0,
+     -0.155,
+     -0.0986
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.1798,
+     1.59,
+     1.3568
+    ],
+    "tris": 808,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     46,
+     70,
+     170
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Enamel",
+    "offset": [
+     0.0,
+     0.05,
+     -0.5649
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.1254,
+     0.9,
+     0.1201
+    ],
+    "tris": 84,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     140
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "SlimeGems",
+    "offset": [
+     0.0,
+     -0.64,
+     -0.782
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     0.2092,
+     0.242,
+     0.121
+    ],
+    "transparency": 0.15,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     250,
+     222,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.162,
+     -0.3754
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.2608,
+     1.232,
+     0.8087
+    ],
+    "tris": 226,
+    "variant": null
+   }
+  ]
+ },
+ "RegalGreaves_LowerTorso": {
+  "pieces": [
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     226,
+     184,
+     80
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gold",
+    "offset": [
+     -0.0,
+     -0.32,
+     -0.0
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     2.304,
+     1.04,
+     1.46
+    ],
+    "tris": 572,
+    "variant": null
+   },
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     130,
+     26,
+     48
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Fauld",
+    "offset": [
+     0.0,
+     -0.49,
+     -0.0
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     2.2731,
+     0.62,
+     1.44
+    ],
+    "tris": 168,
+    "variant": null
+   },
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     140
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "SlimeGems",
+    "offset": [
+     0.0,
+     0.0,
+     -0.69
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     0.2853,
+     0.33,
+     0.165
+    ],
+    "transparency": 0.15,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     250,
+     222,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     -0.0005,
+     0.0,
+     -0.6626
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     0.3653,
+     0.3765,
+     0.0488
+    ],
+    "tris": 106,
+    "variant": null
+   }
+  ]
+ },
+ "RegalGreaves_RightUpperLeg": {
+  "pieces": [
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     226,
+     184,
+     80
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gold",
+    "offset": [
+     0.0,
+     -0.155,
+     -0.0986
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.1798,
+     1.59,
+     1.3568
+    ],
+    "tris": 808,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     46,
+     70,
+     170
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Enamel",
+    "offset": [
+     0.0,
+     0.05,
+     -0.5649
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.1254,
+     0.9,
+     0.1201
+    ],
+    "tris": 84,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     140
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "SlimeGems",
+    "offset": [
+     0.0,
+     -0.64,
+     -0.782
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     0.2092,
+     0.242,
+     0.121
+    ],
+    "transparency": 0.15,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     250,
+     222,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.162,
+     -0.3754
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.2608,
+     1.232,
+     0.8087
+    ],
+    "tris": 226,
+    "variant": null
+   }
+  ]
+ },
+ "RegalHelm_Head": {
+  "pieces": [
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     226,
+     184,
+     80
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gold",
+    "offset": [
+     0.0,
+     0.2566,
+     0.0242
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.6492,
+     1.3932,
+     1.6266
+    ],
+    "tris": 1164,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     46,
+     70,
+     170
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Enamel",
+    "offset": [
+     0.0,
+     0.51,
+     0.02
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.48,
+     0.5,
+     1.5
+    ],
+    "tris": 334,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     240,
+     238,
+     232
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Ermine",
+    "offset": [
+     -0.0007,
+     -0.4398,
+     0.129
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.7584,
+     0.1643,
+     1.5869
+    ],
+    "tris": 758,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     26,
+     26,
+     30
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Spots",
+    "offset": [
+     0.0095,
+     -0.44,
+     0.1087
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.8609,
+     0.098,
+     1.7061
+    ],
+    "tris": 320,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     140
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "SlimeGems",
+    "offset": [
+     0.0,
+     0.317,
+     -0.0701
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.688,
+     0.44,
+     1.6547
+    ],
+    "transparency": 0.15,
+    "tris": 480,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     250,
+     222,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.5784,
+     -0.0463
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.5852,
+     1.0031,
+     1.5543
+    ],
+    "tris": 206,
+    "variant": null
+   }
+  ]
+ },
+ "RegalMantle_LeftLowerArm": {
+  "pieces": [
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     226,
+     184,
+     80
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gold",
+    "offset": [
+     0.0,
+     -0.05,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     1.44,
+     1.06,
+     1.44
+    ],
+    "tris": 380,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     46,
+     70,
+     170
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Enamel",
+    "offset": [
+     -0.5746,
+     0.03,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.1308,
+     0.66,
+     1.1346
+    ],
+    "tris": 84,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     140
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "SlimeGems",
+    "offset": [
+     -0.7,
+     0.04,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.1046,
+     0.22,
+     0.2
+    ],
+    "transparency": 0.15,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     250,
+     222,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     -0.6642,
+     0.03,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.0657,
+     0.644,
+     0.7744
+    ],
+    "tris": 186,
+    "variant": null
+   }
+  ]
+ },
+ "RegalMantle_LeftUpperArm": {
+  "pieces": [
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     226,
+     184,
+     80
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gold",
+    "offset": [
+     -0.08,
+     0.16,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.68,
+     1.56,
+     1.6
+    ],
+    "tris": 1378,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     46,
+     70,
+     170
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Enamel",
+    "offset": [
+     -0.048,
+     0.17,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.58,
+     1.46,
+     1.5
+    ],
+    "tris": 502,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     140
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "SlimeGems",
+    "offset": [
+     -0.7,
+     0.62,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     0.1046,
+     0.22,
+     0.2
+    ],
+    "transparency": 0.15,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     250,
+     222,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     -0.1286,
+     0.5102,
+     -0.0307
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.6833,
+     0.4723,
+     1.6847
+    ],
+    "tris": 226,
+    "variant": null
+   }
+  ]
+ },
+ "RegalMantle_RightLowerArm": {
+  "pieces": [
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     226,
+     184,
+     80
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gold",
+    "offset": [
+     0.0,
+     -0.05,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     1.44,
+     1.06,
+     1.44
+    ],
+    "tris": 380,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     46,
+     70,
+     170
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Enamel",
+    "offset": [
+     0.5746,
+     0.03,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.1308,
+     0.66,
+     1.1346
+    ],
+    "tris": 84,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     140
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "SlimeGems",
+    "offset": [
+     0.7,
+     0.04,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.1046,
+     0.22,
+     0.2
+    ],
+    "transparency": 0.15,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     250,
+     222,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.6642,
+     0.03,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.0657,
+     0.644,
+     0.7744
+    ],
+    "tris": 186,
+    "variant": null
+   }
+  ]
+ },
+ "RegalMantle_RightUpperArm": {
+  "pieces": [
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     226,
+     184,
+     80
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gold",
+    "offset": [
+     0.08,
+     0.16,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.68,
+     1.56,
+     1.6
+    ],
+    "tris": 1378,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     46,
+     70,
+     170
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Enamel",
+    "offset": [
+     0.048,
+     0.17,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.58,
+     1.46,
+     1.5
+    ],
+    "tris": 502,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     140
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "SlimeGems",
+    "offset": [
+     0.7,
+     0.62,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     0.1046,
+     0.22,
+     0.2
+    ],
+    "transparency": 0.15,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     250,
+     222,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.1286,
+     0.5102,
+     -0.0307
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.6833,
+     0.4723,
+     1.6847
+    ],
+    "tris": 226,
+    "variant": null
+   }
+  ]
+ },
+ "RegalMantle_UpperTorso": {
+  "pieces": [
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     226,
+     184,
+     80
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Gold",
+    "offset": [
+     -0.0261,
+     -0.3227,
+     0.1113
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     2.8165,
+     2.6454,
+     1.7381
+    ],
+    "tris": 1324,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     46,
+     70,
+     170
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Enamel",
+    "offset": [
+     0.0,
+     -0.03,
+     -0.6341
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     1.9452,
+     1.66,
+     0.1117
+    ],
+    "tris": 104,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     130,
+     26,
+     48
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Cape",
+    "offset": [
+     -0.0032,
+     -0.3244,
+     0.633
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     2.7438,
+     2.5266,
+     0.606
+    ],
+    "tris": 720,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     240,
+     238,
+     232
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Ermine",
+    "offset": [
+     -0.0013,
+     0.9907,
+     -0.0163
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     2.0736,
+     0.2215,
+     1.1817
+    ],
+    "tris": 456,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     26,
+     26,
+     30
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Spots",
+    "offset": [
+     0.0076,
+     1.0,
+     -0.0146
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     2.0687,
+     0.098,
+     1.2365
+    ],
+    "tris": 200,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     110,
+     230,
+     140
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "SlimeGems",
+    "offset": [
+     0.0,
+     0.12,
+     -0.764
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     0.4185,
+     0.484,
+     0.242
+    ],
+    "transparency": 0.15,
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     250,
+     222,
+     140
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.1745,
+     -0.6147
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     2.2503,
+     1.1411,
+     0.2897
+    ],
+    "tris": 186,
+    "variant": null
+   }
+  ]
+ },
  "Rock1": {
   "pieces": [
    {
@@ -6358,6 +14914,156 @@
      20.08
     ],
     "tris": 92,
+    "variant": null
+   }
+  ]
+ },
+ "ShadeSlime_Body": {
+  "pieces": [
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     70,
+     46,
+     128
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Gel",
+    "offset": [
+     -0.0106,
+     -0.0311,
+     -0.0407
+    ],
+    "ref": [
+     4.0,
+     3.0,
+     4.0
+    ],
+    "size": [
+     3.966,
+     2.9766,
+     4.0278
+    ],
+    "transparency": 0.35,
+    "tris": 1290,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     36,
+     22,
+     70
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Core",
+    "offset": [
+     -0.0044,
+     -0.3544,
+     0.0883
+    ],
+    "ref": [
+     4.0,
+     3.0,
+     4.0
+    ],
+    "size": [
+     2.1526,
+     1.8985,
+     2.2311
+    ],
+    "tris": 80,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     150,
+     120,
+     220
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Bubbles",
+    "offset": [
+     0.1972,
+     0.1823,
+     -0.0116
+    ],
+    "ref": [
+     4.0,
+     3.0,
+     4.0
+    ],
+    "size": [
+     1.2729,
+     1.0673,
+     2.1457
+    ],
+    "tris": 120,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     190,
+     170,
+     240
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Shine",
+    "offset": [
+     -0.2897,
+     0.857,
+     -1.2274
+    ],
+    "ref": [
+     4.0,
+     3.0,
+     4.0
+    ],
+    "size": [
+     1.7511,
+     0.806,
+     0.9999
+    ],
+    "tris": 140,
+    "variant": null
+   },
+   {
+    "bone": "Root",
+    "collide": "None",
+    "color": [
+     200,
+     150,
+     255
+    ],
+    "light": null,
+    "material": "Neon",
+    "name": "Eyes",
+    "offset": [
+     0.005,
+     0.42,
+     -1.4955
+    ],
+    "ref": [
+     4.0,
+     3.0,
+     4.0
+    ],
+    "size": [
+     2.0756,
+     0.4908,
+     0.24
+    ],
+    "tris": 160,
     "variant": null
    }
   ]
@@ -7647,6 +16353,1305 @@
      0.5104
     ],
     "tris": 28,
+    "variant": null
+   }
+  ]
+ },
+ "WardenBoots_LeftFoot": {
+  "pieces": [
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     98,
+     70,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Leather",
+    "offset": [
+     0.0,
+     0.105,
+     -0.055
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.18,
+     0.55,
+     1.21
+    ],
+    "tris": 158,
+    "variant": null
+   },
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     54,
+     40,
+     30
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Sole",
+    "offset": [
+     0.0,
+     -0.19,
+     -0.0
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.2,
+     0.08,
+     1.2
+    ],
+    "tris": 76,
+    "variant": null
+   },
+   {
+    "bone": "LeftFoot",
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.015,
+     -0.555
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     0.94,
+     0.37,
+     0.27
+    ],
+    "tris": 78,
+    "variant": null
+   }
+  ]
+ },
+ "WardenBoots_LeftLowerLeg": {
+  "pieces": [
+   {
+    "bone": "LeftLowerLeg",
+    "collide": "None",
+    "color": [
+     98,
+     70,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Leather",
+    "offset": [
+     0.0,
+     -0.15,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.22,
+     1.02,
+     1.22
+    ],
+    "tris": 248,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerLeg",
+    "collide": "None",
+    "color": [
+     70,
+     112,
+     64
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Cuff",
+    "offset": [
+     0.0,
+     0.0251,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.42,
+     1.0698,
+     1.42
+    ],
+    "tris": 180,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerLeg",
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     -0.6378,
+     0.06,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     0.0336,
+     0.118,
+     0.158
+    ],
+    "tris": 60,
+    "variant": null
+   }
+  ]
+ },
+ "WardenBoots_RightFoot": {
+  "pieces": [
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     98,
+     70,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Leather",
+    "offset": [
+     0.0,
+     0.105,
+     -0.055
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.18,
+     0.55,
+     1.21
+    ],
+    "tris": 158,
+    "variant": null
+   },
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     54,
+     40,
+     30
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Sole",
+    "offset": [
+     0.0,
+     -0.19,
+     -0.0
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     1.2,
+     0.08,
+     1.2
+    ],
+    "tris": 76,
+    "variant": null
+   },
+   {
+    "bone": "RightFoot",
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.015,
+     -0.555
+    ],
+    "ref": [
+     1.009,
+     0.312,
+     1.001
+    ],
+    "size": [
+     0.94,
+     0.37,
+     0.27
+    ],
+    "tris": 78,
+    "variant": null
+   }
+  ]
+ },
+ "WardenBoots_RightLowerLeg": {
+  "pieces": [
+   {
+    "bone": "RightLowerLeg",
+    "collide": "None",
+    "color": [
+     98,
+     70,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Leather",
+    "offset": [
+     0.0,
+     -0.15,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.22,
+     1.02,
+     1.22
+    ],
+    "tris": 248,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerLeg",
+    "collide": "None",
+    "color": [
+     70,
+     112,
+     64
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Cuff",
+    "offset": [
+     0.0,
+     0.0251,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     1.42,
+     1.0698,
+     1.42
+    ],
+    "tris": 180,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerLeg",
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.6378,
+     0.06,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.301,
+     0.973
+    ],
+    "size": [
+     0.0336,
+     0.118,
+     0.158
+    ],
+    "tris": 60,
+    "variant": null
+   }
+  ]
+ },
+ "WardenHood_Head": {
+  "pieces": [
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     70,
+     112,
+     64
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Hood",
+    "offset": [
+     0.0005,
+     0.034,
+     0.0292
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     1.8172,
+     1.63,
+     1.7
+    ],
+    "tris": 1624,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     46,
+     74,
+     44
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     -0.0781,
+     0.04
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     2.1,
+     1.5237,
+     1.94
+    ],
+    "tris": 236,
+    "variant": null
+   },
+   {
+    "bone": "Head",
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.66,
+     -0.9
+    ],
+    "ref": [
+     1.159,
+     1.182,
+     1.161
+    ],
+    "size": [
+     0.4825,
+     0.208,
+     0.2533
+    ],
+    "tris": 180,
+    "variant": null
+   }
+  ]
+ },
+ "WardenJerkin_LeftLowerArm": {
+  "pieces": [
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     98,
+     70,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Leather",
+    "offset": [
+     0.0,
+     -0.02,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     1.24,
+     0.96,
+     1.24
+    ],
+    "tris": 356,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     46,
+     74,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Plate",
+    "offset": [
+     -0.6247,
+     -0.01,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.1806,
+     0.7,
+     1.1371
+    ],
+    "tris": 124,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     214,
+     200,
+     150
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Laces",
+    "offset": [
+     0.605,
+     0.02,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.032,
+     0.7886,
+     0.1743
+    ],
+    "tris": 60,
+    "variant": null
+   },
+   {
+    "bone": "LeftLowerArm",
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     -0.7,
+     -0.01,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.0537,
+     0.44,
+     0.451
+    ],
+    "tris": 80,
+    "variant": null
+   }
+  ]
+ },
+ "WardenJerkin_LeftUpperArm": {
+  "pieces": [
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     70,
+     112,
+     64
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Leather",
+    "offset": [
+     0.0,
+     -0.24,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.18,
+     0.76,
+     1.18
+    ],
+    "tris": 92,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     98,
+     70,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Pad",
+    "offset": [
+     -0.05,
+     0.1,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.52,
+     1.48,
+     1.46
+    ],
+    "tris": 530,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperArm",
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     -0.0931,
+     0.32,
+     -0.0274
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.4996,
+     0.07,
+     1.5111
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "WardenJerkin_RightLowerArm": {
+  "pieces": [
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     98,
+     70,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Leather",
+    "offset": [
+     0.0,
+     -0.02,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     1.24,
+     0.96,
+     1.24
+    ],
+    "tris": 356,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     46,
+     74,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Plate",
+    "offset": [
+     0.6247,
+     -0.01,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.1806,
+     0.7,
+     1.1371
+    ],
+    "tris": 124,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     214,
+     200,
+     150
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Laces",
+    "offset": [
+     -0.605,
+     0.02,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.032,
+     0.7886,
+     0.1743
+    ],
+    "tris": 60,
+    "variant": null
+   },
+   {
+    "bone": "RightLowerArm",
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.7,
+     -0.01,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.118,
+     1.002
+    ],
+    "size": [
+     0.0537,
+     0.44,
+     0.451
+    ],
+    "tris": 80,
+    "variant": null
+   }
+  ]
+ },
+ "WardenJerkin_RightUpperArm": {
+  "pieces": [
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     70,
+     112,
+     64
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Leather",
+    "offset": [
+     0.0,
+     -0.24,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.18,
+     0.76,
+     1.18
+    ],
+    "tris": 92,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     98,
+     70,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Pad",
+    "offset": [
+     0.05,
+     0.1,
+     -0.0
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.52,
+     1.48,
+     1.46
+    ],
+    "tris": 530,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperArm",
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0931,
+     0.32,
+     -0.0274
+    ],
+    "ref": [
+     1.001,
+     1.242,
+     1.002
+    ],
+    "size": [
+     1.4996,
+     0.07,
+     1.5111
+    ],
+    "tris": 120,
+    "variant": null
+   }
+  ]
+ },
+ "WardenJerkin_UpperTorso": {
+  "pieces": [
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     70,
+     112,
+     64
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Leather",
+    "offset": [
+     0.0,
+     0.07,
+     -0.057
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     2.18,
+     1.86,
+     1.274
+    ],
+    "tris": 388,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     46,
+     74,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     0.075,
+     -0.02
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     2.2,
+     1.99,
+     1.3199
+    ],
+    "tris": 264,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     46,
+     74,
+     44
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Cape",
+    "offset": [
+     0.0009,
+     0.7017,
+     0.154
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     2.4695,
+     0.6363,
+     1.2521
+    ],
+    "tris": 624,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     98,
+     70,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Strap",
+    "offset": [
+     -0.1229,
+     0.0727,
+     -0.02
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     1.7878,
+     1.7657,
+     1.4899
+    ],
+    "tris": 88,
+    "variant": null
+   },
+   {
+    "bone": "UpperTorso",
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     -0.2022,
+     0.28,
+     -0.69
+    ],
+    "ref": [
+     1.943,
+     1.698,
+     1.004
+    ],
+    "size": [
+     0.9793,
+     0.94,
+     0.1775
+    ],
+    "tris": 252,
+    "variant": null
+   }
+  ]
+ },
+ "WardenLeggings_LeftUpperLeg": {
+  "pieces": [
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     46,
+     74,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Leather",
+    "offset": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.19,
+     1.32,
+     1.19
+    ],
+    "tris": 140,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     98,
+     70,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Guard",
+    "offset": [
+     0.0,
+     -0.6,
+     -0.0742
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.22,
+     0.64,
+     1.3484
+    ],
+    "tris": 296,
+    "variant": null
+   },
+   {
+    "bone": "LeftUpperLeg",
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.6,
+     -0.76
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     0.1252,
+     0.14,
+     0.0715
+    ],
+    "tris": 20,
+    "variant": null
+   }
+  ]
+ },
+ "WardenLeggings_LowerTorso": {
+  "pieces": [
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     98,
+     70,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Belt",
+    "offset": [
+     0.0,
+     -0.06,
+     -0.065
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     2.16,
+     0.46,
+     1.33
+    ],
+    "tris": 120,
+    "variant": null
+   },
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     46,
+     74,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Flaps",
+    "offset": [
+     -0.075,
+     -0.31,
+     -0.64
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     1.79,
+     0.82,
+     0.24
+    ],
+    "tris": 36,
+    "variant": null
+   },
+   {
+    "bone": "LowerTorso",
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     0.0,
+     -0.673
+    ],
+    "ref": [
+     1.991,
+     0.401,
+     1.004
+    ],
+    "size": [
+     0.5136,
+     0.324,
+     0.134
+    ],
+    "tris": 92,
+    "variant": null
+   }
+  ]
+ },
+ "WardenLeggings_RightUpperLeg": {
+  "pieces": [
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     46,
+     74,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Leather",
+    "offset": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.19,
+     1.32,
+     1.19
+    ],
+    "tris": 140,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     98,
+     70,
+     44
+    ],
+    "light": null,
+    "material": "Leather",
+    "name": "Guard",
+    "offset": [
+     0.0,
+     -0.6,
+     -0.0742
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     1.22,
+     0.64,
+     1.3484
+    ],
+    "tris": 296,
+    "variant": null
+   },
+   {
+    "bone": "RightUpperLeg",
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Accent",
+    "offset": [
+     0.0,
+     -0.6,
+     -0.76
+    ],
+    "ref": [
+     0.993,
+     1.363,
+     0.973
+    ],
+    "size": [
+     0.1252,
+     0.14,
+     0.0715
+    ],
+    "tris": 20,
     "variant": null
    }
   ]

@@ -73,8 +73,18 @@ def collect() -> list[dict]:
     manifest = load(MANIFEST, {})
     cats = blender_categories()
     armor: dict[str, dict] = {}
+    chunked: dict[str, dict] = {}
     for name, entry in sorted(manifest.items()):
         pieces = entry["pieces"]
+        if m := re.fullmatch(r"(HubTerrain)_(\d+)_(\d+)", name):
+            # big ground models are cut into chunks (HubTerrain_3_4): one catalog entry for all of them
+            c = chunked.setdefault(m[1], {"name": m[1], "kind": "blender", "category": "Terrain", "chunks": 0, "pieces": 0, "tris": 0, "materials": [], "uploadedFor": owners_with(name)})
+            c["chunks"] += 1
+            c["pieces"] += len(pieces)
+            c["tris"] += sum(p.get("tris", 0) for p in pieces)
+            c["materials"] = sorted(set(c["materials"]) | {p["material"] for p in pieces})
+            c.setdefault("_pieces", []).extend(pieces)
+            continue
         if any(p.get("bone") for p in pieces):
             # armor is one model per body part (IronHelm_Head, IronChestplate_UpperTorso, ...)
             item_name, _, part = name.partition("_")
@@ -98,6 +108,9 @@ def collect() -> list[dict]:
             }
         )
     items += list(armor.values())
+    for c in chunked.values():
+        c["size"] = bounds(c.pop("_pieces"))
+    items += list(chunked.values())
     for name, pick in sorted(load(STORE, {}).items()):
         items.append({"name": name, "kind": "store", **pick, "url": f"https://create.roblox.com/store/asset/{pick['assetId']}"})
     for link in load(LINKS, []):

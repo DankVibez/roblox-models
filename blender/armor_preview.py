@@ -16,6 +16,7 @@ from mathutils import Vector
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import armor  # noqa: E402
+import armor_tiers  # noqa: E402
 import lowpoly  # noqa: E402
 
 # R15 part centres relative to the root (Roblox axes), from a default rig
@@ -40,7 +41,9 @@ HAND = (0.984, 1.028, 0.316)
 SETS = {
     "Iron": ["IronHelm", "IronChestplate", "IronGreaves", "IronBoots"],
     "Leather": ["LeatherCap", "LeatherTunic", "LeatherPants", "LeatherBoots"],
+    **armor_tiers.SETS,
 }
+MODELS = {**armor.MODELS, **armor_tiers.MODELS}
 
 
 def material(name, rgb):
@@ -69,9 +72,9 @@ def mannequin(origin, rot, scale, items):
         group = [body]
         for item in items:
             name = f"{item}_{bone}"
-            if name not in armor.MODELS:
+            if name not in MODELS:
                 continue
-            for piece in armor.MODELS[name]():
+            for piece in MODELS[name]():
                 obj = piece.build()
                 obj.scale = (sx, sz, sy)
                 obj.location = centre
@@ -94,7 +97,9 @@ def main():
     front = Matrix.Rotation(math.radians(-25), 3, "Z")
     back = Matrix.Rotation(math.radians(180 - 25), 3, "Z")
     x = 0
-    for set_name in ("Leather", "Iron"):
+    # PREVIEW_SETS picks the sets (comma-separated), e.g. "Warden,Gelsteel"; the default is the first two
+    names = [s for s in os.environ.get("PREVIEW_SETS", "Leather,Iron").split(",") if s in SETS]
+    for set_name in names:
         mannequin(Vector((x, 0, 0)), front, scale, SETS[set_name])
         mannequin(Vector((x + 4.2, 0, 0)), back, scale, SETS[set_name])
         x += 9.5
@@ -106,11 +111,11 @@ def main():
     shading.light = "STUDIO"
     shading.color_type = "MATERIAL"
     shading.show_cavity = True
-    scene.render.resolution_x = 2000
+    scene.render.resolution_x = 2000 if x <= 20 else 3600
     scene.render.resolution_y = 900 if not zoom else 1000
     cam_data = bpy.data.cameras.new("cam")
     cam_data.type = "ORTHO"
-    cam_data.ortho_scale = 11 if zoom else 25
+    cam_data.ortho_scale = 11 if zoom else max(25, (x + 4) * 1.12)
     cam = bpy.data.objects.new("cam", cam_data)
     scene.collection.objects.link(cam)
     target = Vector((x / 2, 0, 2.6)) if not zoom else Vector((4.75, 0, 4.4))

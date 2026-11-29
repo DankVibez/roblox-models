@@ -11,7 +11,14 @@ from lowpoly import Piece, rng_for
 TAU = math.tau
 
 # the root part sizes from Config.Enemies, Roblox axes (X, Y height, Z depth)
-ROOT = {"Slime": (4.0, 3.0, 4.0), "KingSlime": (11.0, 8.0, 11.0)}
+ROOT = {
+    "Slime": (4.0, 3.0, 4.0),
+    "KingSlime": (11.0, 8.0, 11.0),
+    "BrambleSlime": (4.4, 3.2, 4.4),
+    "GelsteelSlime": (4.6, 3.4, 4.6),
+    "ShadeSlime": (4.0, 3.0, 4.0),
+    "GoldenSlime": (3.2, 2.4, 3.2),
+}
 
 
 def _gumdrop(piece, w, h, rng, drips=8):
@@ -134,6 +141,83 @@ def king_slime():
     return pieces + [gold, gems, gems_blue]
 
 
+def _without(pieces, *names):
+    return [p for p in pieces if p.name not in names]
+
+
+def bramble_slime():
+    """Hard's slime: mossy green, its back full of thorns (they bristle when it winds up)."""
+    w, h = ROOT["BrambleSlime"][0], ROOT["BrambleSlime"][1]
+    rng = rng_for("BrambleSlimeThorns")
+    pieces = _slime("BrambleSlime", (128, 176, 72), (70, 112, 44), (214, 240, 170), w, h)
+    thorns = Piece("Thorns", "Wood", (96, 66, 42), collide="None")
+    leaves = Piece("Leaves", "Grass", (70, 132, 52), collide="None")
+    # thorns over the back and top (the face is at +Y, so they stay on -Y and up)
+    for i in range(18):
+        a = rng.uniform(math.pi * 0.95, math.pi * 2.05)  # round the back
+        up = rng.uniform(0.15, 0.85)
+        r = w / 2 * math.cos(up * math.pi / 2) * 0.92
+        z = h / 2 * (0.1 + 0.8 * math.sin(up * math.pi / 2)) - h * 0.1
+        x, y = math.cos(a) * r, math.sin(a) * r
+        n = (x / (w / 2), y / (w / 2), z / (h / 2))
+        length = rng.uniform(0.35, 0.6)
+        tilt = (math.degrees(math.atan2(-n[1], n[2])), math.degrees(math.atan2(n[0], n[2])), 0)
+        thorns.cyl(0.11, 0.0, length, at=(x, y, z), rot=tilt, segments=5)
+    for k in range(4):
+        a = math.pi * (1.1 + k * 0.25)
+        leaves.ball(0.22, at=(math.cos(a) * w * 0.3, math.sin(a) * w * 0.3, h * 0.42), squash=(1.5, 0.7, 0.3), rot=(0, 0, math.degrees(a)), subdiv=1)
+    return pieces + [thorns, leaves]
+
+
+def gelsteel_slime():
+    """Nightmare's slime: murky gel with a lump of steel inside. It splits in two when it dies."""
+    w, h = ROOT["GelsteelSlime"][0], ROOT["GelsteelSlime"][1]
+    rng = rng_for("GelsteelSlimeNugget")
+    pieces = _without(_slime("GelsteelSlime", (104, 166, 94), (60, 110, 60), (210, 250, 200), w, h), "Core")
+    nugget = Piece("Nugget", "Metal", (150, 156, 162), collide="None")
+    v = nugget.ball(w * 0.24, at=(0, -w * 0.02, -h * 0.1), subdiv=1)
+    nugget.jitter(v, w * 0.04, rng)
+    for k in range(3):
+        a = k * 2.1
+        nugget.box((w * 0.1, w * 0.1, w * 0.08), at=(math.cos(a) * w * 0.2, math.sin(a) * w * 0.2 - w * 0.02, -h * 0.1 + (k - 1) * h * 0.08), rot=(30 * k, 20, 45))
+    return pieces + [nugget]
+
+
+def shade_slime():
+    """Abyss's slime: dark and half see-through, with glowing eyes. It fades out and reappears beside you."""
+    w, h = ROOT["ShadeSlime"][0], ROOT["ShadeSlime"][1]
+    pieces = _without(_slime("ShadeSlime", (70, 46, 128), (36, 22, 70), (150, 120, 220), w, h), "Face", "Blush")
+    for p in pieces:
+        if p.name == "Gel":
+            p.transparency = 0.35
+        if p.name == "Shine":
+            p.color = (190, 170, 240)
+    eyes = Piece("Eyes", "Neon", (200, 150, 255), collide="None")
+    ez = h * 0.14
+    for side in (-1, 1):
+        x = side * w * 0.17
+        y = _surface_y(w, h, ez, x)
+        eyes.ball(w * 0.075, at=(x, y - w * 0.008, ez), squash=(1.3, 0.4, 0.75), rot=(0, side * 18, 0), subdiv=2)
+    return pieces + [eyes]
+
+
+def golden_slime():
+    """Transcendent's treasure: a small, shiny gold slime that runs away. Catch it for gold and an item."""
+    w, h = ROOT["GoldenSlime"][0], ROOT["GoldenSlime"][1]
+    pieces = _slime("GoldenSlime", (255, 200, 70), (230, 150, 40), (255, 250, 210), w, h)
+    for p in pieces:
+        if p.name == "Gel":
+            p.material = "Foil"
+            p.transparency = 0.0
+    sparkle = Piece("Sparkle", "Neon", (255, 246, 200), collide="None")
+    for k, (x, z) in enumerate(((-0.28, 0.32), (0.3, 0.2), (0.05, 0.42))):
+        s = w * (0.05 if k < 2 else 0.04)
+        y = _surface_y(w, h, h * z, w * x) + w * 0.02
+        sparkle.box((s * 0.3, s * 0.3, s * 2.2), at=(w * x, y, h * z))
+        sparkle.box((s * 2.2, s * 0.3, s * 0.3), at=(w * x, y, h * z))
+    return pieces + [sparkle]
+
+
 def _fit(pieces, kind):
     for p in pieces:
         p.bone = "Root"
@@ -141,7 +225,12 @@ def _fit(pieces, kind):
     return pieces
 
 
+
 MODELS = {
     "Slime_Body": lambda: _fit(slime(), "Slime"),
     "KingSlime_Body": lambda: _fit(king_slime(), "KingSlime"),
+    "BrambleSlime_Body": lambda: _fit(bramble_slime(), "BrambleSlime"),
+    "GelsteelSlime_Body": lambda: _fit(gelsteel_slime(), "GelsteelSlime"),
+    "ShadeSlime_Body": lambda: _fit(shade_slime(), "ShadeSlime"),
+    "GoldenSlime_Body": lambda: _fit(golden_slime(), "GoldenSlime"),
 }

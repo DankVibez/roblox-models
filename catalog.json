@@ -301,6 +301,48 @@
   ]
  },
  {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Foil",
+   "Leather",
+   "Metal",
+   "SmoothPlastic"
+  ],
+  "name": "GloopScepter",
+  "pieces": 7,
+  "size": [
+   1.0,
+   1.0,
+   5.3
+  ],
+  "tris": 2351,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Foil",
+   "Leather",
+   "Metal",
+   "SmoothPlastic"
+  ],
+  "name": "Gloopcaliber",
+  "pieces": 7,
+  "size": [
+   0.5,
+   2.1,
+   6.1
+  ],
+  "tris": 1402,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Nature",
   "kind": "blender",
   "materials": [
@@ -925,6 +967,168 @@
  {
   "category": "Armor",
   "kind": "blender",
+  "name": "BrambleSlime",
+  "parts": [
+   "Body"
+  ],
+  "tris": 2110,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "GelsteelCuirass",
+  "parts": [
+   "LeftLowerArm",
+   "LeftUpperArm",
+   "RightLowerArm",
+   "RightUpperArm",
+   "UpperTorso"
+  ],
+  "tris": 6752,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "GelsteelGreaves",
+  "parts": [
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightUpperLeg"
+  ],
+  "tris": 2124,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "GelsteelHelm",
+  "parts": [
+   "Head"
+  ],
+  "tris": 2042,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "GelsteelSabatons",
+  "parts": [
+   "LeftFoot",
+   "LeftLowerLeg",
+   "RightFoot",
+   "RightLowerLeg"
+  ],
+  "tris": 2588,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "GelsteelSlime",
+  "parts": [
+   "Body"
+  ],
+  "tris": 1862,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "GloopCrown",
+  "parts": [
+   "Head"
+  ],
+  "tris": 1238,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "GoldenSlime",
+  "parts": [
+   "Body"
+  ],
+  "tris": 1958,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "GuardBarbute",
+  "parts": [
+   "Head"
+  ],
+  "tris": 5038,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "GuardBreastplate",
+  "parts": [
+   "LeftLowerArm",
+   "LeftUpperArm",
+   "RightLowerArm",
+   "RightUpperArm",
+   "UpperTorso"
+  ],
+  "tris": 6380,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "GuardSabatons",
+  "parts": [
+   "LeftFoot",
+   "LeftLowerLeg",
+   "RightFoot",
+   "RightLowerLeg"
+  ],
+  "tris": 2368,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "GuardTassets",
+  "parts": [
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightUpperLeg"
+  ],
+  "tris": 2988,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
   "name": "IronBoots",
   "parts": [
    "LeftFoot",
@@ -1051,11 +1255,158 @@
  {
   "category": "Armor",
   "kind": "blender",
+  "name": "RegalBoots",
+  "parts": [
+   "LeftFoot",
+   "LeftLowerLeg",
+   "RightFoot",
+   "RightLowerLeg"
+  ],
+  "tris": 3584,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "RegalGreaves",
+  "parts": [
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightUpperLeg"
+  ],
+  "tris": 3322,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "RegalHelm",
+  "parts": [
+   "Head"
+  ],
+  "tris": 3262,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "RegalMantle",
+  "parts": [
+   "LeftLowerArm",
+   "LeftUpperArm",
+   "RightLowerArm",
+   "RightUpperArm",
+   "UpperTorso"
+  ],
+  "tris": 8902,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "ShadeSlime",
+  "parts": [
+   "Body"
+  ],
+  "tris": 1790,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
   "name": "Slime",
   "parts": [
    "Body"
   ],
   "tris": 1886,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "WardenBoots",
+  "parts": [
+   "LeftFoot",
+   "LeftLowerLeg",
+   "RightFoot",
+   "RightLowerLeg"
+  ],
+  "tris": 1600,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "WardenHood",
+  "parts": [
+   "Head"
+  ],
+  "tris": 2040,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "WardenJerkin",
+  "parts": [
+   "LeftLowerArm",
+   "LeftUpperArm",
+   "RightLowerArm",
+   "RightUpperArm",
+   "UpperTorso"
+  ],
+  "tris": 4340,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "WardenLeggings",
+  "parts": [
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightUpperLeg"
+  ],
+  "tris": 1160,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Terrain",
+  "chunks": 64,
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Sand",
+   "Slate"
+  ],
+  "name": "HubTerrain",
+  "pieces": 102,
+  "size": [
+   2048.0,
+   307.7,
+   2048.0
+  ],
+  "tris": 50636,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
