@@ -9,7 +9,7 @@ Every Roblox model we've made or picked, in one place, so any of our games can u
 | `blender/` | Our own models, written as code (trees, rocks, village buildings, swords, armor that fits any avatar, enemies, bedroom props). Blender builds them. |
 | `store/store.json` | Creator Store models we use, by asset id, with how to clean each one up. |
 | `links/links.json` | Models of ours that are already on Roblox, by asset id (from any of our games). |
-| `studio/<Game>/` | Models saved straight out of Studio as `.rbxm` / `.rbxmx` files. |
+| `studio/<Game>/` | Models saved straight out of Studio as `.rbxm` / `.rbxmx` files. The first is [Build a Mob Farm](studio/Build%20a%20Mob%20Farm/README.md), with 458 models in 15 sets (pets, eggs, mobs, weapons, blocks, machines, village buildings, nature, props, effects). |
 | `packs/<Game>/` | A game's own Blender models, copied whole with their scripts, `.blend` / `.fbx` files and setup code. The first is [Glaze Creations](packs/Glaze%20Creations/README.md), with 254 models (enemies, weapons, village, town and city buildings, decor). |
 | `uploads/` | The Roblox mesh ids for the Blender models, one file per owner (see [Who can use what](#who-can-use-what)). |
 | `luau/Art.luau` | The code a game uses to build Blender models (`Art.build`) and fit armor to a character (`Art.attach`). |
@@ -33,6 +33,8 @@ That one updates the catalog itself. To get a link for a model in Studio: right-
 ```json
 { "category": "Machines", "tags": ["mining"], "notes": "Tier 3 drill with animated bit", "credit": "Idrees" }
 ```
+
+A file can also hold a whole set (one Model with many inside, like `studio/Build a Mob Farm/Pets.rbxm`): add `"count"` to its json. A `<ModelName>.png` or `.jpg` next to the file is its picture in the catalog.
 
 **A Creator Store model**: add an entry to `store/store.json` (copy one that's there). `front` is the direction the model faces when inserted, `scale` its default size, and `fixes` any clean-up touch-ups `tools/store.py` knows about.
 
@@ -103,7 +105,7 @@ For Creator Store picks, run `py -3.13 -I lib/roblox-models/tools/store.py` from
 
 Roblox only lets a game load meshes and models that belong to the game's owner (a person or a group), apart from models shared publicly on the Creator Store.
 
-- **Same owner, nothing to do.** Everything uploaded for Glaze Creations Limited works in every game the group owns. Its mesh ids are in `uploads/glaze-creations-limited.json`.
+- **Same owner, nothing to do.** Everything uploaded for Glaze Creations Limited works in every game the group owns. Its mesh ids are in `uploads/glaze-creations-limited.json`. The files in `studio/Build a Mob Farm/` use meshes and images uploaded for the group too.
 - **A game with a different owner** needs its own copy of the Blender meshes. Upload them from that game's Studio (below) with a new `owner` name in its `models.json`. That makes a new file in `uploads/`.
 - **Linked models** work in games with the same owner. For anything else, open the model in that owner's Studio and re-publish it, or save it as a `.rbxm`.
 

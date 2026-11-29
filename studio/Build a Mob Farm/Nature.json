@@ -1,0 +1,38 @@
+{
+ "category": "Nature",
+ "tags": [
+  "plants",
+  "rocks",
+  "farm"
+ ],
+ "notes": "Bushes, ferns, reeds, lily pads, mushrooms, a fallen log, stumps, rocks and cliffs, grass clumps, crop rows, a wheat patch and the waterfall.",
+ "owner": "Glaze Creations Limited",
+ "count": 25,
+ "models": [
+  "BushA",
+  "BushB",
+  "BushBerry",
+  "BushFlower",
+  "CliffMid",
+  "CliffTall",
+  "CliffWide",
+  "CropRows",
+  "DuneGrass",
+  "FallenLog",
+  "Fern",
+  "GrassClumpA",
+  "GrassClumpB",
+  "GrassClumpC",
+  "Hedge",
+  "LilyPads",
+  "Mushrooms",
+  "Reeds",
+  "RockLarge",
+  "RockMedium",
+  "RockMossy",
+  "RockSmall",
+  "Stump",
+  "Waterfall",
+  "WheatPatch"
+ ]
+}

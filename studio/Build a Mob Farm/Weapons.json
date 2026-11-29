@@ -1,0 +1,34 @@
+{
+ "category": "Weapons",
+ "tags": [
+  "swords",
+  "axes",
+  "spears",
+  "tools"
+ ],
+ "notes": "All 20 weapons, from the Training Sword to the Eternity Edge, lying flat. Attributes: Name, Kind, Tier, Quote.",
+ "owner": "Glaze Creations Limited",
+ "count": 20,
+ "models": [
+  "WoodenSword",
+  "RustySword",
+  "IronSword",
+  "WoodcutterAxe",
+  "SteelLongsword",
+  "HuntersSpear",
+  "SpikedMace",
+  "KnightBroadsword",
+  "Warhammer",
+  "TwilightKatana",
+  "Battleaxe",
+  "ViperFang",
+  "Frostbrand",
+  "EmberCleaver",
+  "StormGlaive",
+  "MoonScythe",
+  "DragonboneGreatsword",
+  "CelestialBlade",
+  "VoidReaver",
+  "EternityEdge"
+ ]
+}

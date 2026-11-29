@@ -1,0 +1,18 @@
+{
+ "category": "Village",
+ "tags": [
+  "npc",
+  "characters"
+ ],
+ "notes": "6 blocky villagers (baker, farmer, fisher, merchant, mystic, smith). Static models, not rigs.",
+ "owner": "Glaze Creations Limited",
+ "count": 6,
+ "models": [
+  "VillagerBaker",
+  "VillagerFarmer",
+  "VillagerFisher",
+  "VillagerMerchant",
+  "VillagerMystic",
+  "VillagerSmith"
+ ]
+}

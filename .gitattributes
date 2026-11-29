@@ -2,3 +2,5 @@
 *.blend binary
 *.fbx binary
 *.png binary
+*.jpg binary
+*.rbxm binary

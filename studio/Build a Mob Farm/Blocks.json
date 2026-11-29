@@ -1,0 +1,33 @@
+{
+ "category": "Building blocks",
+ "tags": [
+  "blocks",
+  "building"
+ ],
+ "notes": "21 textured 4x4x4 building blocks: stone, cobblestone, bricks, sandstone, obsidian, planks, logs, hay, dirt, grass, sand, glass, lantern, clay in four colours, and gold. One MeshPart each.",
+ "owner": "Glaze Creations Limited",
+ "count": 21,
+ "models": [
+  "StoneBlock",
+  "Cobblestone",
+  "MossyCobblestone",
+  "StoneBricks",
+  "Bricks",
+  "Sandstone",
+  "Obsidian",
+  "OakPlanks",
+  "SprucePlanks",
+  "OakLog",
+  "HayBlock",
+  "Dirt",
+  "GrassBlock",
+  "Sand",
+  "Glass",
+  "LanternBlock",
+  "ClayRed",
+  "ClayBlue",
+  "ClayYellow",
+  "ClayGreen",
+  "GoldBlock"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "category": "Nature",
+ "tags": [
+  "trees",
+  "forest"
+ ],
+ "notes": "16 trees: oaks, birches, pines (one snowy), palms, and apple, orange, blossom and autumn trees. Invisible Collider parts round the trunks.",
+ "owner": "Glaze Creations Limited",
+ "count": 16,
+ "models": [
+  "AppleTree",
+  "AutumnOak",
+  "Birch",
+  "BirchTall",
+  "BlossomTree",
+  "OakA",
+  "OakB",
+  "OakSmall",
+  "OrangeTree",
+  "PalmA",
+  "PalmB",
+  "PalmC",
+  "PineMid",
+  "PineSmall",
+  "PineSnow",
+  "PineTall"
+ ]
+}

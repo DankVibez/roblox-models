@@ -1,0 +1,28 @@
+{
+ "category": "Machines",
+ "tags": [
+  "conveyor",
+  "tycoon",
+  "factory"
+ ],
+ "notes": "The farm machines: 3 conveyor belts, 10 damage blocks (lava up to oblivion), the Collection Orb and a mob spawner cage, built as the game places them on its 4-stud grid.",
+ "owner": "Glaze Creations Limited",
+ "count": 15,
+ "models": [
+  "Belt",
+  "FastBelt",
+  "HyperBelt",
+  "CollectionOrb",
+  "LavaBlock",
+  "SpikeBlock",
+  "SoulfireBlock",
+  "StormBlock",
+  "PlasmaBlock",
+  "VoidBlock",
+  "FrostbiteBlock",
+  "SunforgeBlock",
+  "StarfallBlock",
+  "OblivionBlock",
+  "Spawner_Chicken"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "category": "Nature",
+ "tags": [
+  "low poly",
+  "trees",
+  "rocks",
+  "gate"
+ ],
+ "notes": "The game's first low-poly kit: round and tall trees, pines, a bush, flowers, rocks, hills, a snowy mountain and a cloud, plus the farm's entrance gate with its sign board.",
+ "owner": "Glaze Creations Limited",
+ "count": 16,
+ "models": [
+  "TreeRound",
+  "TreeTall",
+  "Pine",
+  "PineSmall",
+  "Bush",
+  "FlowerRed",
+  "FlowerBlue",
+  "FlowerWhite",
+  "RockSmall",
+  "RockMedium",
+  "RockLarge",
+  "Hill",
+  "HillTall",
+  "Mountain",
+  "Cloud",
+  "FarmGate"
+ ]
+}

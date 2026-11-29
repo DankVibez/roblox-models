@@ -1,0 +1,21 @@
+{
+ "category": "Pets",
+ "tags": [
+  "eggs",
+  "hatchery"
+ ],
+ "notes": "The 8 hatchery eggs (Meadow, Grove, Crystal, Magma, Celestial, Void, Primal, Royal) at in-game size, and the stone pedestal they stand on (its EggPedestal Note attribute says how high the egg sits).",
+ "owner": "Glaze Creations Limited",
+ "count": 9,
+ "models": [
+  "MeadowEgg",
+  "GroveEgg",
+  "CrystalEgg",
+  "MagmaEgg",
+  "CelestialEgg",
+  "VoidEgg",
+  "PrimalEgg",
+  "RoyalEgg",
+  "EggPedestal"
+ ]
+}

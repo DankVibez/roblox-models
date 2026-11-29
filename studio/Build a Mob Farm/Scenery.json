@@ -1,0 +1,16 @@
+{
+ "category": "Scenery",
+ "tags": [
+  "sky",
+  "backdrop"
+ ],
+ "notes": "3 low-poly clouds and a small distant island, for backdrops.",
+ "owner": "Glaze Creations Limited",
+ "count": 4,
+ "models": [
+  "Cloud1",
+  "Cloud2",
+  "Cloud3",
+  "IslandSmall"
+ ]
+}

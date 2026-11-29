@@ -1,0 +1,43 @@
+{
+ "category": "Village",
+ "tags": [
+  "houses",
+  "village",
+  "landmarks"
+ ],
+ "notes": "23 buildings and 5 landmarks of the Brightmeadow village (cottages, huts, barn, silo, tavern, market hall and stalls, blacksmith, windmill, watermill, lighthouse, bridge, fountain, Sky Shrine and more). The windmill sails and water wheel are separate pieces. Invisible Collider parts carry the game's collision.",
+ "owner": "Glaze Creations Limited",
+ "count": 30,
+ "models": [
+  "Barn",
+  "Blacksmith",
+  "Bridge",
+  "CottageA",
+  "CottageB",
+  "CottageC",
+  "CottageThatch",
+  "CrateWagon",
+  "CrystalCluster",
+  "Fountain",
+  "HouseTallA",
+  "HouseTallB",
+  "HutBlue",
+  "HutMint",
+  "HutPink",
+  "HutYellow",
+  "LifeguardTower",
+  "Lighthouse",
+  "MarketHall",
+  "MarketStallA",
+  "MarketStallB",
+  "ShrineCrystal",
+  "Silo",
+  "SkyShrine",
+  "Tavern",
+  "TradingPost",
+  "WaterWheel",
+  "Watermill",
+  "Windmill",
+  "WindmillSails"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "category": "Scenery",
+ "tags": [
+  "map",
+  "terrain",
+  "island"
+ ],
+ "notes": "The Brightmeadow island's ground and paths (3600 x 3600 studs), lined up as in game. Scenery only: no collision (the game walks on invisible floors), and the sea is Roblox terrain water, not included.",
+ "owner": "Glaze Creations Limited",
+ "count": 2,
+ "models": [
+  "Landscape",
+  "Paths"
+ ]
+}
