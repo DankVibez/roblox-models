@@ -1,7 +1,7 @@
 """Every Blender model in the library, as code. Each function returns a list of lowpoly.Piece.
 
 Nature lives in nature.py, weapons in weapons.py, armor in armor.py, enemies in enemies.py and
-bedroom props in bedroom.py, the dungeon kit in dungeon.py; the village buildings are here. MODELS is the registry (name ->
+bedroom props in bedroom.py, the dungeon kit in dungeon.py, the port kit in port.py; the village buildings are here. MODELS is the registry (name ->
 function), CATEGORIES (at the bottom) sorts them for the catalog.
 
 Blender axes: +Y is the model's front (Roblox -Z), +Z is up. 1 unit = 1 stud. Props stand on
@@ -18,6 +18,7 @@ import armor
 import enemies
 import bedroom
 import dungeon
+import port
 
 # --------------------------------------------------------------------------------- hub
 
@@ -209,6 +210,7 @@ MODELS.update(armor.MODELS)
 MODELS.update(enemies.MODELS)
 MODELS.update(bedroom.MODELS)
 MODELS.update(dungeon.MODELS)
+MODELS.update(port.MODELS)
 
 # Where each model shows up in the catalog and the previews/ sheets. Armor sets are listed by
 # themselves (their pieces carry a body-part bone). Add every new model to one of these.
@@ -219,5 +221,6 @@ CATEGORIES = {
     "Enemies": ["Slime_Body", "KingSlime_Body"],
     "Bedroom": ["GamingDesk", "BedroomWindow", "Phone"],
     "Dungeon": ["RuinWall1", "RuinWall2", "RuinPillar", "RuinPillarBroken", "GateArch", "GateDoor", "WallTorch", "TreasureChest", "TreasureChestLid", "ExitPortal", "FlagstonePath", "SpawnCircle"],
+    "Port": ["PierSection", "Bollard", "CargoCrane", "NetRack", "SailingShip", "RowBoat", "Buoy", "Lighthouse", "Telescope"],
     "Hidden": ["PipelineTest"],
 }

@@ -43,6 +43,45 @@
   ]
  },
  {
+  "category": "Port",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal"
+  ],
+  "name": "Bollard",
+  "pieces": 2,
+  "size": [
+   2.5,
+   2.0,
+   2.3
+  ],
+  "tris": 280,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Port",
+  "kind": "blender",
+  "materials": [
+   "Metal",
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "Buoy",
+  "pieces": 4,
+  "size": [
+   2.9,
+   5.2,
+   3.0
+  ],
+  "tris": 140,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Nature",
   "kind": "blender",
   "materials": [
@@ -76,6 +115,27 @@
    4.5
   ],
   "tris": 1288,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Port",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "CargoCrane",
+  "pieces": 6,
+  "size": [
+   5.8,
+   18.0,
+   19.0
+  ],
+  "tris": 336,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -297,6 +357,28 @@
   ]
  },
  {
+  "category": "Port",
+  "kind": "blender",
+  "materials": [
+   "Glass",
+   "Metal",
+   "Neon",
+   "Slate",
+   "Wood"
+  ],
+  "name": "Lighthouse",
+  "pieces": 8,
+  "size": [
+   12.0,
+   40.8,
+   12.0
+  ],
+  "tris": 896,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Weapons",
   "kind": "blender",
   "materials": [
@@ -311,6 +393,26 @@
    4.9
   ],
   "tris": 916,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Port",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "NetRack",
+  "pieces": 4,
+  "size": [
+   8.4,
+   5.0,
+   1.9
+  ],
+  "tris": 528,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -348,6 +450,25 @@
    0.7
   ],
   "tris": 88,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Port",
+  "kind": "blender",
+  "materials": [
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "PierSection",
+  "pieces": 2,
+  "size": [
+   9.4,
+   14.9,
+   16.0
+  ],
+  "tris": 384,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -429,6 +550,25 @@
   ]
  },
  {
+  "category": "Port",
+  "kind": "blender",
+  "materials": [
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "RowBoat",
+  "pieces": 4,
+  "size": [
+   4.1,
+   2.3,
+   9.5
+  ],
+  "tris": 302,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Dungeon",
   "kind": "blender",
   "materials": [
@@ -505,6 +645,29 @@
   ]
  },
  {
+  "category": "Port",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Foil",
+   "Metal",
+   "Neon",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "SailingShip",
+  "pieces": 10,
+  "size": [
+   15.5,
+   36.6,
+   53.7
+  ],
+  "tris": 1372,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Village",
   "kind": "blender",
   "materials": [
@@ -559,6 +722,26 @@
    11.7
   ],
   "tris": 412,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Port",
+  "kind": "blender",
+  "materials": [
+   "Foil",
+   "Metal",
+   "Wood"
+  ],
+  "name": "Telescope",
+  "pieces": 3,
+  "size": [
+   1.9,
+   4.7,
+   3.8
+  ],
+  "tris": 156,
   "uploadedFor": [
    "glaze-creations-limited"
   ]

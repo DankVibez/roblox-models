@@ -21,6 +21,24 @@
    "Rod": "rbxassetid://76471823552184"
   }
  },
+ "Bollard": {
+  "assetId": "studio-import",
+  "hash": "a703827e871bae46",
+  "meshes": {
+   "Iron": "rbxassetid://120863226292207",
+   "Rope": "rbxassetid://113246634370707"
+  }
+ },
+ "Buoy": {
+  "assetId": "studio-import",
+  "hash": "910e33770c70a1f7",
+  "meshes": {
+   "Iron": "rbxassetid://80522033790349",
+   "Lamp": "rbxassetid://89139845921105",
+   "Red": "rbxassetid://71628290023952",
+   "White": "rbxassetid://104101605283968"
+  }
+ },
  "Bush1": {
   "assetId": "studio-import",
   "hash": "fd34dc6148a47880",
@@ -38,6 +56,18 @@
    "Berries": "rbxassetid://74930855268037",
    "Leaves": "rbxassetid://76677005395243",
    "LeavesLight": "rbxassetid://110336886308022"
+  }
+ },
+ "CargoCrane": {
+  "assetId": "studio-import",
+  "hash": "f659f2a02a754416",
+  "meshes": {
+   "Crates": "rbxassetid://122947435894033",
+   "Iron": "rbxassetid://83779254539177",
+   "Net": "rbxassetid://111516356544110",
+   "Post": "rbxassetid://72260878335352",
+   "Rope": "rbxassetid://99779055047863",
+   "Timber": "rbxassetid://98944112012377"
   }
  },
  "ExitPortal": {
@@ -415,6 +445,20 @@
    "Trim": "rbxassetid://127918458511595"
   }
  },
+ "Lighthouse": {
+  "assetId": "studio-import",
+  "hash": "cbfd2c1a1e6af433",
+  "meshes": {
+   "Dark": "rbxassetid://138678476173304",
+   "Door": "rbxassetid://74628564712648",
+   "Glass": "rbxassetid://105266329509160",
+   "Iron": "rbxassetid://87171814633352",
+   "Lamp": "rbxassetid://118954202728004",
+   "Red": "rbxassetid://96053636167246",
+   "Roof": "rbxassetid://135343514564035",
+   "White": "rbxassetid://87423085694709"
+  }
+ },
  "MeadowCleaver": {
   "assetId": "studio-import",
   "hash": "2143ead7dc41d252",
@@ -424,6 +468,16 @@
    "Handle": "rbxassetid://104490856070850",
    "Rivets": "rbxassetid://97596818042789",
    "Spine": "rbxassetid://112334021966070"
+  }
+ },
+ "NetRack": {
+  "assetId": "studio-import",
+  "hash": "5ac9ecac366178ac",
+  "meshes": {
+   "Floats": "rbxassetid://139014200798831",
+   "Net": "rbxassetid://84449647994804",
+   "Rope": "rbxassetid://123080268926870",
+   "Wood": "rbxassetid://120397259291298"
   }
  },
  "Pebbles": {
@@ -439,6 +493,14 @@
   "meshes": {
    "Body": "rbxassetid://120915894889726",
    "Screen": "rbxassetid://119846633341051"
+  }
+ },
+ "PierSection": {
+  "assetId": "studio-import",
+  "hash": "8627fe0c260c92bb",
+  "meshes": {
+   "Beams": "rbxassetid://122722613171155",
+   "Deck": "rbxassetid://90437737018285"
   }
  },
  "PipelineTest": {
@@ -482,6 +544,16 @@
    "Rock": "rbxassetid://114454461893938"
   }
  },
+ "RowBoat": {
+  "assetId": "studio-import",
+  "hash": "f4cd3e4b2883d15b",
+  "meshes": {
+   "Hull": "rbxassetid://86734988898324",
+   "Inside": "rbxassetid://76408027712419",
+   "Oars": "rbxassetid://108834565655288",
+   "Paint": "rbxassetid://70388127262946"
+  }
+ },
  "RuinPillar": {
   "assetId": "studio-import",
   "hash": "f18ba844418b4adf",
@@ -519,6 +591,22 @@
    "Moss": "rbxassetid://104944843652271",
    "Stone": "rbxassetid://71164654645802",
    "StoneDark": "rbxassetid://90069717789271"
+  }
+ },
+ "SailingShip": {
+  "assetId": "studio-import",
+  "hash": "635d7cd4a2a46d34",
+  "meshes": {
+   "Band": "rbxassetid://138116233868262",
+   "Deck": "rbxassetid://135374280236935",
+   "Flag": "rbxassetid://95794929005760",
+   "Hull": "rbxassetid://97177221285198",
+   "Iron": "rbxassetid://95089234632955",
+   "Lamp": "rbxassetid://86143200788459",
+   "Rigging": "rbxassetid://116572754309609",
+   "Sails": "rbxassetid://98032386247324",
+   "Trim": "rbxassetid://110262216641887",
+   "Wood": "rbxassetid://78815180770726"
   }
  },
  "ShopStall": {
@@ -562,6 +650,15 @@
    "Runes": "rbxassetid://115903239558078",
    "Stone": "rbxassetid://78905781149308",
    "StoneDark": "rbxassetid://108432951213932"
+  }
+ },
+ "Telescope": {
+  "assetId": "studio-import",
+  "hash": "e5cc60f17ed6e12c",
+  "meshes": {
+   "Brass": "rbxassetid://95644133067436",
+   "Iron": "rbxassetid://80962074698752",
+   "Wood": "rbxassetid://108284628349561"
   }
  },
  "TreasureChest": {

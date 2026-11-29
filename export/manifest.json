@@ -241,6 +241,152 @@
    }
   ]
  },
+ "Bollard": {
+  "pieces": [
+   {
+    "collide": "Box",
+    "color": [
+     52,
+     54,
+     60
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Iron",
+    "offset": [
+     0.0,
+     0.995,
+     -0.0
+    ],
+    "size": [
+     1.5217,
+     1.99,
+     1.6
+    ],
+    "tris": 128,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     176,
+     146,
+     98
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Rope",
+    "offset": [
+     0.533,
+     0.5612,
+     -0.4136
+    ],
+    "size": [
+     2.3235,
+     1.0868,
+     2.0862
+    ],
+    "tris": 152,
+    "variant": null
+   }
+  ]
+ },
+ "Buoy": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     196,
+     56,
+     48
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Red",
+    "offset": [
+     0.0,
+     0.65,
+     -0.0
+    ],
+    "size": [
+     2.8532,
+     3.9,
+     3.0
+    ],
+    "tris": 72,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     236,
+     232,
+     222
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "White",
+    "offset": [
+     0.0,
+     0.65,
+     -0.0
+    ],
+    "size": [
+     2.3776,
+     0.7,
+     2.5
+    ],
+    "tris": 36,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     52,
+     54,
+     60
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Iron",
+    "offset": [
+     0.0,
+     3.0,
+     -0.0
+    ],
+    "size": [
+     0.18,
+     0.9,
+     0.18
+    ],
+    "tris": 12,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     255,
+     120,
+     90
+    ],
+    "light": null,
+    "material": "Neon",
+    "name": "Lamp",
+    "offset": [
+     0.0,
+     3.6,
+     -0.0
+    ],
+    "size": [
+     0.5367,
+     0.6,
+     0.5104
+    ],
+    "tris": 20,
+    "variant": null
+   }
+  ]
+ },
  "Bush1": {
   "pieces": [
    {
@@ -406,6 +552,148 @@
      3.2637
     ],
     "tris": 280,
+    "variant": null
+   }
+  ]
+ },
+ "CargoCrane": {
+  "pieces": [
+   {
+    "collide": "Box",
+    "color": [
+     118,
+     84,
+     52
+    ],
+    "light": null,
+    "material": "Wood",
+    "name": "Post",
+    "offset": [
+     0.0,
+     7.75,
+     -0.0
+    ],
+    "size": [
+     4.6,
+     15.5,
+     4.6
+    ],
+    "tris": 24,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     92,
+     66,
+     44
+    ],
+    "light": null,
+    "material": "Wood",
+    "name": "Timber",
+    "offset": [
+     0.0,
+     9.3495,
+     -5.7933
+    ],
+    "size": [
+     5.7796,
+     17.3737,
+     17.3661
+    ],
+    "tris": 72,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     52,
+     54,
+     60
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Iron",
+    "offset": [
+     -0.005,
+     12.8461,
+     -14.3078
+    ],
+    "size": [
+     0.35,
+     10.1922,
+     1.1
+    ],
+    "tris": 48,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     176,
+     146,
+     98
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Rope",
+    "offset": [
+     0.0,
+     13.0492,
+     -7.1933
+    ],
+    "size": [
+     0.18,
+     9.2983,
+     14.4089
+    ],
+    "tris": 24,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     164,
+     124,
+     80
+    ],
+    "light": null,
+    "material": "WoodPlanks",
+    "name": "Crates",
+    "offset": [
+     0.1541,
+     6.5,
+     -14.3618
+    ],
+    "size": [
+     3.1082,
+     2.8,
+     2.5082
+    ],
+    "tris": 36,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     74,
+     92,
+     70
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Net",
+    "offset": [
+     -0.002,
+     6.5765,
+     -7.092
+    ],
+    "size": [
+     4.0561,
+     3.1129,
+     18.0453
+    ],
+    "tris": 132,
     "variant": null
    }
   ]
@@ -4570,6 +4858,198 @@
    }
   ]
  },
+ "Lighthouse": {
+  "pieces": [
+   {
+    "collide": "Hull",
+    "color": [
+     232,
+     228,
+     218
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "White",
+    "offset": [
+     0.0,
+     14.5,
+     -0.0
+    ],
+    "size": [
+     9.6,
+     25.0,
+     9.6
+    ],
+    "tris": 132,
+    "variant": null
+   },
+   {
+    "collide": "Hull",
+    "color": [
+     178,
+     58,
+     50
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Red",
+    "offset": [
+     0.0,
+     19.5,
+     -0.0
+    ],
+    "size": [
+     9.1333,
+     25.0,
+     9.1333
+    ],
+    "tris": 132,
+    "variant": null
+   },
+   {
+    "collide": "Box",
+    "color": [
+     98,
+     94,
+     92
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Dark",
+    "offset": [
+     0.0,
+     16.25,
+     -0.0
+    ],
+    "size": [
+     12.0,
+     32.5,
+     12.0
+    ],
+    "tris": 108,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     52,
+     54,
+     60
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Iron",
+    "offset": [
+     -0.001,
+     26.035,
+     -0.0
+    ],
+    "size": [
+     9.058,
+     29.57,
+     9.05
+    ],
+    "tris": 412,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     200,
+     230,
+     240
+    ],
+    "light": null,
+    "material": "Glass",
+    "name": "Glass",
+    "offset": [
+     0.0,
+     34.7,
+     -0.0
+    ],
+    "size": [
+     4.9455,
+     4.4,
+     5.2
+    ],
+    "transparency": 0.55,
+    "tris": 36,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     255,
+     222,
+     150
+    ],
+    "light": {
+     "brightness": 0.8,
+     "range": 30
+    },
+    "material": "Neon",
+    "name": "Lamp",
+    "offset": [
+     0.0,
+     34.7,
+     -0.0
+    ],
+    "size": [
+     2.4,
+     2.4,
+     2.4
+    ],
+    "tris": 28,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     150,
+     52,
+     46
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Roof",
+    "offset": [
+     0.0,
+     38.5,
+     -0.0
+    ],
+    "size": [
+     6.277,
+     3.2,
+     6.6
+    ],
+    "tris": 36,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     96,
+     64,
+     40
+    ],
+    "light": null,
+    "material": "Wood",
+    "name": "Door",
+    "offset": [
+     0.0,
+     3.7,
+     -4.6707
+    ],
+    "size": [
+     2.2,
+     3.4,
+     0.6
+    ],
+    "tris": 12,
+    "variant": null
+   }
+  ]
+ },
  "MeadowCleaver": {
   "pieces": [
    {
@@ -4689,6 +5169,102 @@
    }
   ]
  },
+ "NetRack": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     118,
+     84,
+     52
+    ],
+    "light": null,
+    "material": "Wood",
+    "name": "Wood",
+    "offset": [
+     0.0,
+     2.5,
+     -0.0
+    ],
+    "size": [
+     8.4,
+     5.0,
+     1.6
+    ],
+    "tris": 68,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     70,
+     88,
+     74
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Net",
+    "offset": [
+     -0.0009,
+     2.9083,
+     0.005
+    ],
+    "size": [
+     7.7947,
+     3.8791,
+     0.3567
+    ],
+    "tris": 108,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     232,
+     120,
+     52
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Floats",
+    "offset": [
+     0.0,
+     4.5,
+     -0.12
+    ],
+    "size": [
+     6.5009,
+     0.56,
+     0.4764
+    ],
+    "tris": 100,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     176,
+     146,
+     98
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Rope",
+    "offset": [
+     -0.0024,
+     0.25,
+     -0.0
+    ],
+    "size": [
+     1.9951,
+     0.46,
+     1.9021
+    ],
+    "tris": 252,
+    "variant": null
+   }
+  ]
+ },
  "Pebbles": {
   "pieces": [
    {
@@ -4765,6 +5341,56 @@
      0.64
     ],
     "tris": 12,
+    "variant": null
+   }
+  ]
+ },
+ "PierSection": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     138,
+     100,
+     64
+    ],
+    "light": null,
+    "material": "WoodPlanks",
+    "name": "Deck",
+    "offset": [
+     -0.0019,
+     -0.1504,
+     -8.0043
+    ],
+    "size": [
+     8.3386,
+     0.3591,
+     15.905
+    ],
+    "tris": 192,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     92,
+     66,
+     44
+    ],
+    "light": null,
+    "material": "Wood",
+    "name": "Beams",
+    "offset": [
+     0.0,
+     -6.85,
+     -8.0
+    ],
+    "size": [
+     9.3774,
+     14.9,
+     16.0
+    ],
+    "tris": 192,
     "variant": null
    }
   ]
@@ -5038,6 +5664,102 @@
      3.8655
     ],
     "tris": 24,
+    "variant": null
+   }
+  ]
+ },
+ "RowBoat": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     124,
+     86,
+     54
+    ],
+    "light": null,
+    "material": "WoodPlanks",
+    "name": "Hull",
+    "offset": [
+     0.0,
+     0.2,
+     -0.5
+    ],
+    "size": [
+     3.8,
+     2.2,
+     9.4
+    ],
+    "tris": 82,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     164,
+     124,
+     80
+    ],
+    "light": null,
+    "material": "WoodPlanks",
+    "name": "Inside",
+    "offset": [
+     0.0,
+     0.83,
+     0.1
+    ],
+    "size": [
+     3.23,
+     0.06,
+     5.8
+    ],
+    "tris": 28,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     60,
+     112,
+     150
+    ],
+    "light": null,
+    "material": "WoodPlanks",
+    "name": "Paint",
+    "offset": [
+     0.0,
+     1.0625,
+     -0.005
+    ],
+    "size": [
+     4.1123,
+     0.675,
+     8.6963
+    ],
+    "tris": 120,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     178,
+     142,
+     94
+    ],
+    "light": null,
+    "material": "Wood",
+    "name": "Oars",
+    "offset": [
+     0.0,
+     1.145,
+     -0.4594
+    ],
+    "size": [
+     3.4,
+     0.33,
+     7.0768
+    ],
+    "tris": 72,
     "variant": null
    }
   ]
@@ -5399,6 +6121,243 @@
      5.1705
     ],
     "tris": 60,
+    "variant": null
+   }
+  ]
+ },
+ "SailingShip": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     88,
+     60,
+     40
+    ],
+    "light": null,
+    "material": "WoodPlanks",
+    "name": "Hull",
+    "offset": [
+     0.0,
+     0.95,
+     -2.4
+    ],
+    "size": [
+     13.4,
+     8.3,
+     46.8
+    ],
+    "tris": 160,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     50,
+     84,
+     128
+    ],
+    "light": null,
+    "material": "WoodPlanks",
+    "name": "Band",
+    "offset": [
+     0.0,
+     3.325,
+     -0.5099
+    ],
+    "size": [
+     13.9031,
+     2.25,
+     43.3455
+    ],
+    "tris": 192,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     158,
+     120,
+     78
+    ],
+    "light": null,
+    "material": "WoodPlanks",
+    "name": "Deck",
+    "offset": [
+     0.0,
+     3.275,
+     -1.5
+    ],
+    "size": [
+     12.462,
+     0.15,
+     27.0
+    ],
+    "tris": 36,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     118,
+     84,
+     52
+    ],
+    "light": null,
+    "material": "Wood",
+    "name": "Wood",
+    "offset": [
+     0.0,
+     18.2,
+     -5.4163
+    ],
+    "size": [
+     15.5,
+     30.0,
+     53.1583
+    ],
+    "tris": 384,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     238,
+     228,
+     204
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Sails",
+    "offset": [
+     -0.042,
+     14.6092,
+     -16.9167
+    ],
+    "size": [
+     14.1331,
+     21.7817,
+     28.8208
+    ],
+    "tris": 104,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     72,
+     60,
+     46
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Rigging",
+    "offset": [
+     0.0,
+     18.9234,
+     -5.713
+    ],
+    "size": [
+     12.7367,
+     28.6823,
+     52.5307
+    ],
+    "tris": 132,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     226,
+     180,
+     72
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Trim",
+    "offset": [
+     0.0,
+     5.8775,
+     -0.513
+    ],
+    "size": [
+     14.0031,
+     2.795,
+     43.3689
+    ],
+    "tris": 204,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     190,
+     52,
+     48
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Flag",
+    "offset": [
+     0.0,
+     32.8,
+     -0.4
+    ],
+    "size": [
+     0.08,
+     1.2,
+     3.0
+    ],
+    "tris": 12,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     255,
+     208,
+     140
+    ],
+    "light": {
+     "brightness": 1.2,
+     "range": 12
+    },
+    "material": "Neon",
+    "name": "Lamp",
+    "offset": [
+     0.0,
+     7.525,
+     21.1301
+    ],
+    "size": [
+     7.4,
+     4.15,
+     1.2203
+    ],
+    "tris": 56,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     52,
+     54,
+     60
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Iron",
+    "offset": [
+     2.235,
+     1.81,
+     -9.61
+    ],
+    "size": [
+     5.33,
+     3.78,
+     20.08
+    ],
+    "tris": 92,
     "variant": null
    }
   ]
@@ -5889,6 +6848,79 @@
      6.82
     ],
     "tris": 216,
+    "variant": null
+   }
+  ]
+ },
+ "Telescope": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     206,
+     164,
+     82
+    ],
+    "light": null,
+    "material": "Foil",
+    "name": "Brass",
+    "offset": [
+     0.0,
+     3.9313,
+     -0.3008
+    ],
+    "size": [
+     0.6087,
+     1.2713,
+     3.5097
+    ],
+    "tris": 72,
+    "variant": null
+   },
+   {
+    "collide": "Box",
+    "color": [
+     92,
+     66,
+     44
+    ],
+    "light": null,
+    "material": "Wood",
+    "name": "Wood",
+    "offset": [
+     0.0,
+     1.7,
+     -0.2471
+    ],
+    "size": [
+     1.9402,
+     3.5839,
+     1.7094
+    ],
+    "tris": 36,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     52,
+     54,
+     60
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Iron",
+    "offset": [
+     0.0,
+     3.5351,
+     0.7296
+    ],
+    "size": [
+     0.64,
+     0.3701,
+     2.0991
+    ],
+    "tris": 48,
     "variant": null
    }
   ]

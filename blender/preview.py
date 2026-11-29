@@ -28,7 +28,7 @@ def main():
         oy = -(i // cols) * spacing
         pieces = models.MODELS[name]()
         weapon = name.startswith(("Wooden", "Iron", "Meadow"))
-        small = name in ("GrassTuft", "Flowers", "Pebbles", "WallTorch")
+        small = name in ("GrassTuft", "Flowers", "Pebbles", "WallTorch", "Bollard", "Buoy", "Telescope")
         for piece in pieces:
             obj = piece.build()
             obj.location = (ox, oy, 0)
