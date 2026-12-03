@@ -934,19 +934,31 @@ def room_nightstands():
     with put(T(6.82, -9.78, F), wood, dark, brass, page, red, navy, mustard, glass, black, white, digits, pink):
         stand(1.5)
         # his: an alarm clock he ignores, comics, a mug, a game cartridge
-        soft(black, (0.82, 0.4, 0.46), at=(0.2, -0.1, top + 0.23), rot=(0, 0, -10), c=0.08)
-        with put(T(0.2, -0.1, top + 0.25, rot=(0, 0, -10)), digits):
-            for dz in (-0.06, 0.06):
-                digits.box((0.035, 0.04, 0.035), at=(0.1, 0.2, dz))
-            for k, segs in enumerate(("abcdg", "abcdef", "abc")):  # 3:07, and he's still up
-                cxk = (0.22, -0.02, -0.19)[k]
-                for sname in segs:
-                    (sx, sz), (dx, dz) = {"a": ((0, 0.11), (0.1, 0.03)), "g": ((0, 0), (0.1, 0.03)), "d": ((0, -0.11), (0.1, 0.03)), "b": ((-0.045, 0.06), (0.03, 0.08)), "c": ((-0.045, -0.06), (0.03, 0.08)), "e": ((0.045, -0.06), (0.03, 0.08)), "f": ((0.045, 0.06), (0.03, 0.08))}[sname]
-                    digits.box((dx, 0.04, dz), at=(cxk + sx, 0.2, sz))
-        book(navy, page, 0.8, 1.0, 0.12, T(-0.16, 0.2, top, rot=(0, 0, 16)))
-        book(red, page, 0.75, 0.95, 0.1, T(-0.2, 0.22, top + 0.12, rot=(0, 0, 4)))
-        lathe(white, [(0.17, 0), (0.19, 0.06), (0.19, 0.36), (0.15, 0.36), (0.14, 0.2)], at=(-0.24, 0.3, top + 0.22), seg=10)
-        torus(white, 0.11, 0.035, at=(-0.44, 0.34, top + 0.41), rot=(90, 0, 20), seg=8, sides=4)
+        soft(black, (0.86, 0.4, 0.5), at=(0.36, -0.02, top + 0.25), rot=(0, 0, -6), c=0.07)
+        with put(T(0.36, -0.02, top + 0.25, rot=(0, 0, -6)), digits):
+            # 11:47, and he's still up. Seven segments, on the clock's face (y = 0.2); seen from in front,
+            # +X is on the left
+            h, w, t = 0.138, 0.068, 0.02  # half a digit's height and width, half a segment's thickness
+
+            def seg(x, z, length, upright):
+                e = t * 0.9
+                pts = [(-length, 0), (-length + e, t), (length - e, t), (length, 0), (length - e, -t), (-length + e, -t)]
+                slab(digits, [(x + (b if upright else a), z + (a if upright else b)) for a, b in pts], 0.16, 0.228)
+
+            for cx, segs in ((0.288, "bc"), (0.176, "bc"), (-0.07, "fgbc"), (-0.264, "abc")):
+                narrow = segs == "bc"  # (a 1 is one stroke wide, so it stands in the middle of its own space)
+                for name in segs:
+                    side = 0 if narrow else w if name in "ef" else -w
+                    if name in "adg":
+                        seg(cx, {"a": h - 0.004, "g": 0, "d": -h + 0.004}[name], w - 0.008, False)
+                    else:
+                        seg(cx + side, (h / 2 + 0.002) * (1 if name in "bf" else -1), h / 2 - 0.006, True)
+            for dz in (-0.055, 0.055):
+                slab(digits, ngon(0.024, 6, 0.082, dz), 0.16, 0.228)
+        book(navy, page, 0.66, 0.9, 0.12, T(-0.47, -0.2, top, rot=(0, 0, 5)))
+        book(red, page, 0.62, 0.84, 0.1, T(-0.47, -0.2, top + 0.12, rot=(0, 0, -5)))
+        lathe(white, [(0.17, 0), (0.19, 0.06), (0.19, 0.36), (0.15, 0.36), (0.14, 0.2)], at=(-0.47, -0.14, top + 0.215), seg=10)
+        torus(white, 0.11, 0.035, at=(-0.66, -0.06, top + 0.405), rot=(90, 0, -20), seg=8, sides=4)
         for i, (p, h) in enumerate(((mustard, 0.72), (red, 0.8), (navy, 0.66), (mustard, 0.78), (navy, 0.74), (red, 0.7))):
             p.box((0.15, 0.85, h), at=(-0.45 + i * 0.165, 0.06, 0.85 + h / 2), rot=(0, 0, 0))
             page.box((0.11, 0.88, 0.12), at=(-0.45 + i * 0.165, 0.1, 0.85 + h * 0.75))
@@ -2025,7 +2037,7 @@ def room_wall_art():
             r = 0.6
             with put(T(math.sin(a) * r, 0, math.cos(a) * r, rot=(0, math.degrees(a), 0)), black):
                 slab(black, rect(-0.03, 0.03, -0.08 if k % 3 else -0.12, 0.06), 0.0, 0.095)
-        for a, l, p, y in ((48, 0.36, black, 0.13), (222, 0.54, black, 0.165)):
+        for a, l, p, y in ((6.5, 0.36, black, 0.13), (78, 0.54, black, 0.165)):
             with put(T(rot=(0, a, 0)), p):
                 slab(p, [(-0.06, -0.08), (0.06, -0.08), (0.03, l), (-0.03, l)], 0.0, y)
         lathe(red, [(0.07, 0.1), (0.07, 0.2)], rot=(-90, 0, 0), seg=8)

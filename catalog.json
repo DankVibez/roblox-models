@@ -43,6 +43,109 @@
   ]
  },
  {
+  "category": "BackGear",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Leather",
+   "Metal"
+  ],
+  "name": "BackHook",
+  "pieces": 5,
+  "size": [
+   0.7,
+   0.9,
+   1.1
+  ],
+  "tris": 1264,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BackGear",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "SmoothPlastic"
+  ],
+  "name": "BackScabbardKatana",
+  "pieces": 5,
+  "size": [
+   0.5,
+   0.7,
+   4.0
+  ],
+  "tris": 1396,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BackGear",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Glass",
+   "Leather",
+   "Metal",
+   "SmoothPlastic"
+  ],
+  "name": "BackScabbardRapier",
+  "pieces": 6,
+  "size": [
+   0.3,
+   0.5,
+   4.1
+  ],
+  "tris": 1390,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BackGear",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Leather",
+   "Metal",
+   "SmoothPlastic"
+  ],
+  "name": "BackScabbardSword",
+  "pieces": 6,
+  "size": [
+   0.6,
+   1.1,
+   4.3
+  ],
+  "tris": 1400,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BackGear",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Leather",
+   "Metal"
+  ],
+  "name": "BackShieldStrap",
+  "pieces": 5,
+  "size": [
+   0.1,
+   0.9,
+   0.9
+  ],
+  "tris": 672,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Bedroom",
   "kind": "blender",
   "materials": [
@@ -1638,11 +1741,11 @@
   "name": "HarbourSteps",
   "pieces": 17,
   "size": [
-   16.9,
-   36.2,
+   16.6,
+   36.1,
    77.2
   ],
-  "tris": 16441,
+  "tris": 17135,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -4032,7 +4135,7 @@
    4.9,
    1.9
   ],
-  "tris": 2718,
+  "tris": 2786,
   "uploadedFor": [
    "glaze-creations-limited"
   ]

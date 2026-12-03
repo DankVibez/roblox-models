@@ -27,7 +27,10 @@ TAU = math.tau
 
 EDGE = 86  # the overlook's edge
 HALF = 7.0  # half the steps' width
-CHEEK = 8.2  # the cheeks' outer faces, where the terraces and the quay's sides begin
+CHEEK = 8.2  # where the terraces and the quay's sides begin
+FACE = 7.86  # the cheeks' outer faces: clear of the houses' doorsteps and what stands by them (a gutter
+# lies between them and the terraces). Nothing of the steps stands further out than 7.9.
+NEWEL = 7.3  # the middle of the newels
 RUN = 1.6  # each step is 1 down and RUN deep
 FLIGHTS = [(86, 0), (116, -10), (146, -20)]  # where each flight starts and its height
 LANDINGS = [(-10, 102, 116), (-20, 132, 146)]
@@ -462,16 +465,22 @@ def urn(k, at, rng, s=1.0, flower="pink", seg=6):
     blooms(getattr(k, flower), (x, y, z + 1.14 * s), 0.46 * s, rng, n=4, r=0.21 * s, z=(0.36 * s, 0.6 * s))
 
 
-def newel(k, x, y, z0, top, w=0.63, faces=4):
-    """A stone pier centred on (x, y) from z0 up to `top` (the cap's top)."""
-    cbox(k.dark, (2 * w + 0.24, 2 * w + 0.24, 0.62), at=(x, y, z0 + 0.25), c=0.09)
-    k.stone.loft([sq(x, y, w, z0 + 0.3), sq(x, y, w, top - 0.3)])
-    k.shade.loft([sq(x, y, w + 0.02, top - 0.62), sq(x, y, w + 0.12, top - 0.46), sq(x, y, w + 0.12, top - 0.36), sq(x, y, w + 0.02, top - 0.3)])
-    k.stone.loft([sq(x, y, w + 0.02, top - 0.32), sq(x, y, w + 0.22, top - 0.22), sq(x, y, w + 0.22, top - 0.08), sq(x, y, w + 0.06, top)])
+def newel(k, x, y, z0, top, wx=0.44, wy=0.63):
+    """A stone pier centred on (x, y) from z0 up to `top` (the cap's top), wx and wy half its width
+    along X and Y; its cap reaches 0.14 further out in X."""
+
+    def at(dx, dy, z):
+        return sq(x, y, wx + dx, z, wy + dy)
+
+    cbox(k.dark, (2 * wx + 0.18, 2 * wy + 0.24, 0.62), at=(x, y, z0 + 0.25), c=0.08)
+    k.stone.loft([at(0, 0, z0 + 0.3), at(0, 0, top - 0.3)])
+    k.shade.loft([at(0.02, 0.02, top - 0.62), at(0.08, 0.12, top - 0.46), at(0.08, 0.12, top - 0.36), at(0.02, 0.02, top - 0.3)])
+    k.stone.loft([at(0.02, 0.02, top - 0.32), at(0.14, 0.22, top - 0.22), at(0.14, 0.22, top - 0.08), at(0.02, 0.06, top)])
     mid = (z0 + 0.6 + top - 0.6) / 2
     for i in range(4):
         a = i * math.pi / 2
-        lathe(k.shade, [(0.36, 0.0)], at=(x + math.cos(a) * (w - 0.02), y + math.sin(a) * (w - 0.02), mid), rot=(0, 90, math.degrees(a)), seg=4, tip=0.2)
+        d = (wy if i % 2 else wx) - 0.02
+        lathe(k.shade, [(0.28 if i % 2 else 0.36, 0.0)], at=(x + math.cos(a) * d, y + math.sin(a) * d, mid), rot=(0, 90, math.degrees(a)), seg=4, tip=0.1 if i == 0 or i == 2 else 0.2)
 
 
 # =============================================================================== the Harbour Steps
@@ -486,6 +495,29 @@ def _tread(rng, piece, x0, x1, back, nose, top, thick=0.3, round_=0.1):
         return [(x, back, top - thick), (x, f - 0.1, top - thick), (x, f, top - thick + 0.09), (x, f, top - round_ - w * 0.4), (x, f - round_ - w * 0.5, top), (x, back, top)]
 
     piece.loft([ring(x0, w0), ring(x1, w1)])
+
+
+def gutter(k, f, z0, y0, line):
+    """The stone gutter between a cheek (at +X) and the terrace beside it: sunk a little below the
+    paving, and stepping down with the coping where the terrace's wall stands over the steps."""
+    x0, x1 = FACE - 0.14, CHEEK + 0.02
+    if f == 0:  # the first flight runs beside the retaining wall's end, then down on the terrace
+        cbox(k.dark, (x1 - x0, 0.9, 10.1), at=((x0 + x1) / 2, z0 + 0.55, y0 - 5.2), c=0.04)
+        cbox(k.stone, (x1 - x0 + 0.06, 0.96, 0.32), at=((x0 + x1) / 2 + 0.03, z0 + 0.55, y0 - 0.02), c=0.06)
+        flats = [(z0 + 1.0, z0 + 16.0, y0 - 10)]
+    else:
+        steep = z0 + 2.55  # (from here on the paving would stand above the coping)
+        flats = [(z0 - 0.02, steep, y0), (z0 + 8.15, z0 + 16.0, y0 - 10)]
+        end = z0 + 8.1
+        for i in range(3):
+            a, b = steep + (end - steep) * i / 3 + 0.02, steep + (end - steep) * (i + 1) / 3 - 0.02
+            prism(k.dark, [(a, y0 - 11), (b, y0 - 11), (b, line(b) - 0.3), (a, line(a) - 0.3)], x0, x1 + 0.1)
+    for a, b, h in flats:
+        k.mortar.box((x1 - x0 + 0.06, b - a - 0.06, 0.8), at=((x0 + x1) / 2 - 0.05, (a + b) / 2, h - 0.56))
+        n = max(1, round((b - a) / 2.2))
+        for i in range(n):
+            p, q = a + (b - a) * i / n, a + (b - a) * (i + 1) / n
+            flag(k.dark, rect(x0, x1, p + 0.03, q - 0.03), h - 0.4, h - 0.08, 0.03)
 
 
 def harbour_steps():
@@ -552,7 +584,7 @@ def harbour_steps():
                     x = (d - 2) * 0.84
                     block(k.cream if d % 2 else k.brass, [(x - 0.26, top + 0.37), (x, top + 0.17), (x + 0.26, top + 0.37), (x, top + 0.57)], face, face + 0.1, 0.06)
     # the cheeks
-    prof = [(6.88, -0.4), (6.88, -0.14), (6.98, 0.0), (8.22, 0.0), (8.32, -0.14), (8.32, -0.4)]
+    prof = [(6.88, -0.4), (6.88, -0.14), (6.98, 0.0), (FACE - 0.06, 0.0), (FACE + 0.04, -0.14), (FACE + 0.04, -0.4)]
     for f, (z0, y0) in enumerate(FLIGHTS):
 
         def line(s, z0=z0, y0=y0):
@@ -560,7 +592,7 @@ def harbour_steps():
 
         for side in (-1, 1):
             with k.put(MX(side)):
-                prism(k.mortar, [(z0 + 0.4, y0 - 11), (z0 + 15.6, y0 - 11), (z0 + 15.6, line(z0 + 15.6) - 0.3), (z0 + 0.4, line(z0 + 0.4) - 0.3)], HALF + 0.07, CHEEK - 0.09)
+                prism(k.mortar, [(z0 + 0.15, y0 - 11), (z0 + 15.6, y0 - 11), (z0 + 15.6, line(z0 + 15.6) - 0.3), (z0 + 0.15, line(z0 + 0.15) - 0.3)], HALF + 0.07, FACE - 0.14)
                 # the inner face: one row of big sloping stones over the steps
                 ss = cuts(rng, z0 + 1.3, z0 + 14.7, 2.3, 0.18)
                 for a, b in zip(ss, ss[1:]):
@@ -568,17 +600,19 @@ def harbour_steps():
                     pts = [(a, line(a) - 3.3), (b, line(b) - 3.3), (b, line(b) - 0.3), (a, line(a) - 0.3)]
                     pick(rng, (k.dark, k.shade), (3, 1)).loft([[(HALF + 0.14, y, z) for y, z in pts], [(HALF - 0.0, y, z) for y, z in inset(pts, 0.07)]])
                 # the outer face, where it shows above the terrace
-                with k.put(T(CHEEK, 0, 0, rot=(0, 0, -90)) @ MX(-1)):
+                with k.put(T(FACE, 0, 0, rot=(0, 0, -90)) @ MX(-1)):
                     base = y0 - 10.1
                     hidden = [(z0 + 3.4, z0 + 7.9, base - 1, y0 + 2), (z0, z0 + 3.4, base - 1, y0 - 0.2)] if f else []
+                    hidden += [(z0, z0 + 1.5, y0 + (-0.02 if f else 0.18), y0 + 3), (z0 + 14.53, z0 + 16, base - 1, y0)]  # the newels
                     courses(rng, (k.dark, k.shade), (3, 1), z0 + 0.1, z0 + 15.9, base, y0 + 1.6, row=1.7, ln=3.2, y0=-0.16, y1=-0.03, proud=0.03, top=lambda s: line(s) - 0.34, holes=hidden)
                 ss = cuts(rng, z0 + 1.3, z0 + 14.7, 2.7, 0.12)
                 for a, b in zip(ss, ss[1:]):
                     sloped(k.stone, (a, line(a)), (b, line(b)), prof)
-                newel(k, 7.6, z0 + 0.72, y0 + (0.2 if f == 0 else 0), y0 + 3.0)
-                newel(k, 7.6, z0 + 15.3, y0 - 10, y0 - 6.5)
-                lantern(k.iron, (k.lamp_a, k.lamp_b, k.lamp_c)[f], (7.6, z0 + 0.72, y0 + 2.98), 1.0, spin=0.26)
-                urn(k, (7.6, z0 + 15.3, y0 - 6.52), rng, 0.78, ("pink", "yellow")[(f + (side > 0)) % 2])
+                gutter(k, f, z0, y0, line)
+                newel(k, NEWEL, z0 + 0.72, y0 + (0.2 if f == 0 else 0), y0 + 3.0)
+                newel(k, NEWEL, z0 + 15.3, y0 - 10, y0 - 6.5)
+                lantern(k.iron, (k.lamp_a, k.lamp_b, k.lamp_c)[f], (NEWEL, z0 + 0.72, y0 + 2.98), 0.92, spin=0.26)
+                urn(k, (NEWEL, z0 + 15.3, y0 - 6.52), rng, 0.74, ("pink", "yellow")[(f + (side > 0)) % 2])
                 # moss and little flowers where the cheeks meet the steps
                 for i in rng.sample(range(2, 10), 2):
                     s, h = z0 + (i - 1) * RUN, y0 - i
@@ -2842,8 +2876,10 @@ def _steps_boxes():
     out = []
     for z0, y0 in FLIGHTS:
         for s in (-1, 1):
-            out.append(_box(s * 7.6, -(z0 + 0.72), y0 + 0.5, 1.45, 1.45, 5.0))
-            out.append(_box(s * 7.6, -(z0 + 15.3), y0 - 8.3, 1.45, 1.45, 3.8))
+            # the newels (their outer side a little short, so they clear the doorsteps at |x| > 7.6; the
+            # game's own cheek parts are there anyway)
+            out.append(_box(s * 7.18, -(z0 + 0.72), y0 + 0.5, 0.8, 1.45, 5.0))
+            out.append(_box(s * 7.18, -(z0 + 15.3), y0 - 8.3, 0.8, 1.45, 3.8))
     return out
 
 

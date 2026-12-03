@@ -32,6 +32,7 @@ import hub_plaza
 import hub_town
 import intro_meadow
 import intro_room
+import back_gear
 
 # --------------------------------------------------------------------------------- hub
 
@@ -232,7 +233,7 @@ MODELS.update(dungeon_crypt.MODELS)
 MODELS.update(enemies_crypt.MODELS)
 MODELS.update(port.MODELS)
 MODELS.update(hub_terrain.MODELS)
-for kit in (hub_town, hub_plaza, hub_harbour, hub_nature, intro_meadow, intro_room):
+for kit in (hub_town, hub_plaza, hub_harbour, hub_nature, intro_meadow, intro_room, back_gear):
     MODELS.update(kit.MODELS)
 # (the five oldest weapons' remakes take over their names)
 MODELS.update({name.removesuffix("New"): fn for name, fn in weapons_new.MODELS.items()})
@@ -258,5 +259,6 @@ CATEGORIES = {
     "Wild": ["WildOak1", "WildOak2", "WildOak3", "WildPine1", "WildPine2", "WildBirch1", "WildBirch2", "WildBlossom1", "WildBlossom2", "WildWillow1", "WildShrub1", "WildShrub2", "WildShrub3", "WildWildflowers1", "WildWildflowers2", "WildWildflowers3", "WildWildflowers4", "WildGrass1", "WildGrass2", "WildGrass3", "WildFern", "WildReeds", "WildMushrooms", "WildPebbles", "WildBoulder1", "WildBoulder2", "WildBoulder3", "WildLog", "WildStump", "WildIvy", "WildForest1", "WildForest2", "WildForest3", "WildOutcrop1", "WildOutcrop2", "WildOutcrop3", "WildWindmill", "WildFarm", "WildRuin", "WildTower"],
     "Tutorial": ["TutorialGround", "TutorialFence", "TutorialPost", "TutorialGate", "TutorialSign", "TutorialRack", "TutorialTarget", "TutorialHay", "TutorialCart", "TutorialCampfire", "TutorialTent", "TutorialBanner", "TutorialScarecrow", "TutorialPond", "TutorialBeehive", "TutorialWell", "TutorialHill1", "TutorialHill2", "TutorialCloud1", "TutorialCloud2"],
     "BedroomNight": ["RoomShell", "RoomWindow", "RoomDoor", "RoomBed", "RoomNightstands", "RoomDesk", "RoomChair", "RoomRug", "RoomDresser", "RoomChairReading", "RoomMirror", "RoomChest", "RoomShelves", "RoomPlants", "RoomLaundry", "RoomWallArt", "RoomFairyLights", "RoomCeilingLamp", "RoomClutter", "RoomPhone", "RoomGarden", "RoomHouseA", "RoomHouseB", "RoomStreetLamp", "RoomMoon", "RoomCloudNight"],
+    "BackGear": ["BackScabbardSword", "BackScabbardKatana", "BackScabbardRapier", "BackHook", "BackShieldStrap"],
     "Hidden": ["PipelineTest"],
 }

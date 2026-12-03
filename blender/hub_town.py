@@ -2580,7 +2580,7 @@ H_DOOR = 5.9  # the middle of the front door
 
 HOUSE_COLLIDERS = [
     solid_box(-10.0, 10.0, -20.8, 0.3, 0, 20.0),
-    solid_box(H_DOOR - 2.5, H_DOOR + 2.5, 0.3, 1.9, 0, 0.45),  # doorstep
+    solid_box(H_DOOR - 2.5, H_DOOR + 2.5, 0.3, 1.55, 0, 0.45),  # doorstep
     solid_box(-8.9, 2.5, 0.3, 0.9, 0, 2.5),  # the window's sill
 ]
 
@@ -2733,7 +2733,7 @@ def _house(kind):
             bx(k.Shutters, -1.3, 1.3, -0.6, -0.47, 6.97, 7.13)
             k.Brass.ball(0.22, at=(-1.4, -0.36, 4.6))
             bx(k.Brass, -0.5, 0.5, -0.5, -0.36, 4.5, 4.8)
-            tbox(k.Limestone, -2.5, 2.5, -0.9, 1.9, -0.25, 0.45, 0.1)
+            tbox(k.Limestone, -2.5, 2.5, -0.9, 1.55, -0.25, 0.45, 0.1)
             # a slated hood on two brackets
             for s in (-1, 1):
                 k.Oak.poly_yz([(-0.2, 8.0), (0.15, 8.0), (0.5, 9.0), (1.9, 9.6), (1.9, 10.0), (-0.2, 10.0)], 0.5, x=s * 2.2)
@@ -2845,19 +2845,19 @@ def _house(kind):
             wall_lantern(k, glow, 9.0, 8.9, 0.72, 1.2)
         # ---- the street: pots by the step and the shop's own clutter
         if kind == "Baker":
-            pot_plant(k, (8.9, 1.4, 0), rng, 0.8, kind="topiary")
+            pot_plant(k, (9.0, 0.72, 0), rng, 0.7, kind="topiary")
             sack(k, (2.6, 1.5, 0), 0.65, 1.3, 15, cloth="Cream")
-            barrel(k, (-9.2, 1.3, 0), 0.85, 2.2, lid=False)
+            barrel(k, (-9.62, 0.75, 0), 0.62, 2.0, lid=False)
             for i in range(4):
-                k.Bread.ball(0.22, at=(-9.4 + 0.18 * i, 1.2 + 0.14 * (i % 2), 2.5), squash=(0.8, 0.8, 4.2), rot=(5 * i - 8, 10 * (i - 1.5), 0))
+                k.Bread.ball(0.22, at=(-9.86 + 0.15 * i, 0.68 + 0.12 * (i % 2), 2.3), squash=(0.8, 0.8, 4.2), rot=(5 * i - 8, 10 * (i - 1.5), 0))
         elif kind == "Cobbler":
-            pot_plant(k, (8.9, 1.4, 0), rng, 0.8, flowers=("Yellow", "Cream"))
-            with k.at(-9.2, 1.4, 0):  # a cobbler's bench with a giant boot on it
-                cbox(k.Oak, (1.7, 1.5, 1.0), at=(0, 0, 0.5), c=0.08)
-                _boot(k, (-0.1, 0, 1.1), "Leather", 0.95)
+            pot_plant(k, (9.0, 0.72, 0), rng, 0.7, flowers=("Yellow", "Cream"))
+            with k.at(-9.6, 0.75, 0):  # a cobbler's bench with a giant boot on it
+                cbox(k.Oak, (1.2, 1.2, 1.0), at=(0, 0, 0.5), c=0.08)
+                _boot(k, (-0.05, 0, 1.1), "Leather", 0.7)
             crate(k, (2.4, 1.7, 0), 1.3, 12)
         else:
-            for i, (x, y, s, f) in enumerate(((8.9, 1.4, 0.85, ("Pink", "Cream")), (2.5, 1.5, 0.7, ("Violet", "Yellow")), (-9.2, 1.4, 0.8, ("Red", "Yellow")))):
+            for i, (x, y, s, f) in enumerate(((9.0, 0.72, 0.7, ("Pink", "Cream")), (2.5, 1.5, 0.7, ("Violet", "Yellow")), (-9.62, 0.75, 0.62, ("Red", "Yellow")))):
                 pot_plant(k, (x, y, 0), rng, s, flowers=f)
             # a rose climbing round the door
             for path in ([(9.5, 0.5, 0.2), (9.4, 0.5, 4.0), (9.5, 0.5, 8.0)],):
