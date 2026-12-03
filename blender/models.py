@@ -25,6 +25,13 @@ import enemies_crypt  # noqa: E402
 import enemies_hollow  # noqa: E402
 import port
 import hub_terrain
+import weapons_new
+import hub_harbour
+import hub_nature
+import hub_plaza
+import hub_town
+import intro_meadow
+import intro_room
 
 # --------------------------------------------------------------------------------- hub
 
@@ -225,13 +232,18 @@ MODELS.update(dungeon_crypt.MODELS)
 MODELS.update(enemies_crypt.MODELS)
 MODELS.update(port.MODELS)
 MODELS.update(hub_terrain.MODELS)
+for kit in (hub_town, hub_plaza, hub_harbour, hub_nature, intro_meadow, intro_room):
+    MODELS.update(kit.MODELS)
+# (the five oldest weapons' remakes take over their names)
+MODELS.update({name.removesuffix("New"): fn for name, fn in weapons_new.MODELS.items()})
 
 # Where each model shows up in the catalog and the previews/ sheets. Armor sets are listed by
 # themselves (their pieces carry a body-part bone). Add every new model to one of these.
 CATEGORIES = {
     "Nature": ["TreeRound1", "TreeRound2", "TreeRound3", "TreePine1", "TreePine2", "Rock1", "Rock2", "Rock3", "Bush1", "Bush2", "GrassTuft", "Flowers", "Pebbles"],
     "Village": ["LampPost", "PortalArch", "ShopStall", "Forge", "Appraiser", "Fence", "Signpost"],
-    "Weapons": ["WoodenSword", "IronSword", "MeadowCleaver", "Gloopcaliber", "GloopScepter"],
+    "Weapons": ["WoodenSword", "IronSword", "MeadowCleaver", "Gloopcaliber", "GloopScepter", "MeadowSplitter", "Rootcutter", "Anchorfall", "MeadowguardSword", "SporewallSword", "ReefwardenSword", "GelTwins", "GloomTwins", "TidalTwins"],
+    "Shields": ["MeadowguardShield", "SporewallShield", "ReefwardenShield"],
     "Enemies": ["Slime_Body", "KingSlime_Body", "BrambleSlime_Body", "GelsteelSlime_Body", "ShadeSlime_Body", "GoldenSlime_Body"],
     "Bedroom": ["GamingDesk", "BedroomWindow", "Phone"],
     "Dungeon": ["RuinWall1", "RuinWall2", "RuinPillar", "RuinPillarBroken", "GateArch", "GateDoor", "WallTorch", "TreasureChest", "TreasureChestLid", "ExitPortal", "FlagstonePath", "SpawnCircle"],
@@ -240,5 +252,11 @@ CATEGORIES = {
     "HollowEnemies": ["Sporeling_Body", "Puffcap_Body", "Mendcap_Body", "Gloomcap_Body", "GoldenTruffle_Body", "DonPortobello_Body", "DonsFedora_Head"],
     "Crypt": ["CryptWall1", "CryptWall2", "CryptPillar", "CryptPillarBroken", "CryptArch", "CryptDoor", "CryptSconce", "CryptPath", "CryptSpawn", "CryptPortal", "CryptRock1", "CryptRock2", "CryptRock3", "CryptKelp", "CryptCoral1", "CryptCoral2", "CryptBones", "CryptUrn", "CryptShells", "CryptChains", "CryptWeeds", "CryptBanner", "CryptCandles", "CryptCandelabra", "CryptTombstone1", "CryptTombstone2", "CryptTreasure", "CryptSarcophagus", "CryptStatue", "CryptAnchor", "CryptTower", "CryptMast", "CryptWreck"],
     "CryptEnemies": ["DrownedBones_Body", "BarnacleCrab_Body", "Tidecaller_Body", "DrownedWisp_Body", "GildedMimic_Body", "AdmiralBarnacle_Body", "AdmiralTricorne_Head"],
+    "Town": ["HubShop", "HubForge", "HubAppraiser", "HubHouseBaker", "HubHouseCobbler", "HubHouseFlorist", "HubWarehouse", "HubPortal"],
+    "Plaza": ["PlazaCentre", "PlazaQuarter", "PlazaRoadQuarter", "PlazaWalkQuarter", "PlazaOverlook", "PlazaBedA", "PlazaBedB", "PlazaBalustrade", "PlazaPier", "PlazaLamp", "PlazaLampSmall", "PlazaBench", "PlazaSignpost", "PlazaBannerPole", "PlazaNoticeBoard", "PlazaStallFish", "PlazaStallFruit", "PlazaStallPotion", "PlazaBarrels", "PlazaCrates", "PlazaSacks", "PlazaHandCart", "PlazaHayCart", "PlazaHedge", "PlazaPlanter", "PlazaTelescope", "PlazaPennant", "PlazaLaundry1", "PlazaLaundry2", "PlazaLaundry3", "PlazaWell", "PlazaYard", "PlazaDummySlime", "PlazaDummyMushroom", "PlazaDummyPirate"],
+    "Harbour": ["HarbourSteps", "HarbourTerraceWest", "HarbourTerraceEast", "HarbourQuayWest", "HarbourQuayEast", "HarbourQuayMid", "HarbourBreakwater", "HarbourLighthouse", "HarbourPier", "HarbourPierEnd", "HarbourShip", "HarbourSloop", "HarbourRowBoat", "HarbourBuoy", "HarbourBollard", "HarbourCrane", "HarbourNetRack", "HarbourLobsterPots", "HarbourFishCrates", "HarbourRopeCoil", "HarbourAnchor", "HarbourLamp", "HarbourCargo", "HarbourFishTable", "HarbourSign"],
+    "Wild": ["WildOak1", "WildOak2", "WildOak3", "WildPine1", "WildPine2", "WildBirch1", "WildBirch2", "WildBlossom1", "WildBlossom2", "WildWillow1", "WildShrub1", "WildShrub2", "WildShrub3", "WildWildflowers1", "WildWildflowers2", "WildWildflowers3", "WildWildflowers4", "WildGrass1", "WildGrass2", "WildGrass3", "WildFern", "WildReeds", "WildMushrooms", "WildPebbles", "WildBoulder1", "WildBoulder2", "WildBoulder3", "WildLog", "WildStump", "WildIvy", "WildForest1", "WildForest2", "WildForest3", "WildOutcrop1", "WildOutcrop2", "WildOutcrop3", "WildWindmill", "WildFarm", "WildRuin", "WildTower"],
+    "Tutorial": ["TutorialGround", "TutorialFence", "TutorialPost", "TutorialGate", "TutorialSign", "TutorialRack", "TutorialTarget", "TutorialHay", "TutorialCart", "TutorialCampfire", "TutorialTent", "TutorialBanner", "TutorialScarecrow", "TutorialPond", "TutorialBeehive", "TutorialWell", "TutorialHill1", "TutorialHill2", "TutorialCloud1", "TutorialCloud2"],
+    "BedroomNight": ["RoomShell", "RoomWindow", "RoomDoor", "RoomBed", "RoomNightstands", "RoomDesk", "RoomChair", "RoomRug", "RoomDresser", "RoomChairReading", "RoomMirror", "RoomChest", "RoomShelves", "RoomPlants", "RoomLaundry", "RoomWallArt", "RoomFairyLights", "RoomCeilingLamp", "RoomClutter", "RoomPhone", "RoomGarden", "RoomHouseA", "RoomHouseB", "RoomStreetLamp", "RoomMoon", "RoomCloudNight"],
     "Hidden": ["PipelineTest"],
 }

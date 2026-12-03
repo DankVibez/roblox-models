@@ -1,5 +1,26 @@
 [
  {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Limestone",
+   "Metal",
+   "Neon"
+  ],
+  "name": "Anchorfall",
+  "pieces": 7,
+  "size": [
+   0.7,
+   3.3,
+   7.2
+  ],
+  "tris": 1764,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Village",
   "kind": "blender",
   "materials": [
@@ -997,19 +1018,19 @@
   "category": "Weapons",
   "kind": "blender",
   "materials": [
-   "Foil",
+   "Glass",
    "Leather",
    "Metal",
    "SmoothPlastic"
   ],
-  "name": "GloopScepter",
-  "pieces": 7,
+  "name": "GelTwins",
+  "pieces": 6,
   "size": [
-   1.0,
-   1.0,
-   5.3
+   0.5,
+   1.4,
+   3.9
   ],
-  "tris": 2351,
+  "tris": 986,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -1018,7 +1039,50 @@
   "category": "Weapons",
   "kind": "blender",
   "materials": [
-   "Foil",
+   "Fabric",
+   "Leather",
+   "Metal",
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "GloomTwins",
+  "pieces": 7,
+  "size": [
+   0.6,
+   2.2,
+   4.0
+  ],
+  "tris": 1772,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Glass",
+   "Leather",
+   "Metal",
+   "SmoothPlastic"
+  ],
+  "name": "GloopScepter",
+  "pieces": 7,
+  "size": [
+   1.5,
+   1.4,
+   5.5
+  ],
+  "tris": 1810,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Glass",
    "Leather",
    "Metal",
    "SmoothPlastic"
@@ -1026,11 +1090,11 @@
   "name": "Gloopcaliber",
   "pieces": 7,
   "size": [
-   0.5,
-   2.1,
-   6.1
+   0.7,
+   2.6,
+   6.3
   ],
-  "tris": 1402,
+  "tris": 1782,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -1049,6 +1113,594 @@
    2.0
   ],
   "tris": 256,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "LeafyGrass",
+   "Limestone",
+   "Wood"
+  ],
+  "name": "HarbourAnchor",
+  "pieces": 6,
+  "size": [
+   5.3,
+   6.4,
+   4.0
+  ],
+  "tris": 1226,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "Slate"
+  ],
+  "name": "HarbourBollard",
+  "pieces": 3,
+  "size": [
+   3.1,
+   2.2,
+   2.3
+  ],
+  "tris": 642,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Granite",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Slate"
+  ],
+  "name": "HarbourBreakwater",
+  "pieces": 13,
+  "size": [
+   28.5,
+   21.6,
+   116.2
+  ],
+  "tris": 11023,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "HarbourBuoy",
+  "pieces": 11,
+  "size": [
+   3.9,
+   7.7,
+   4.0
+  ],
+  "tris": 1072,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HarbourCargo",
+  "pieces": 7,
+  "size": [
+   7.3,
+   5.1,
+   6.8
+  ],
+  "tris": 2026,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "Neon",
+   "RoofShingles",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HarbourCrane",
+  "pieces": 11,
+  "size": [
+   9.4,
+   18.7,
+   20.4
+  ],
+  "tris": 3878,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Metal",
+   "SmoothPlastic",
+   "WoodPlanks"
+  ],
+  "name": "HarbourFishCrates",
+  "pieces": 7,
+  "size": [
+   4.8,
+   2.5,
+   4.0
+  ],
+  "tris": 1316,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Metal",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HarbourFishTable",
+  "pieces": 11,
+  "size": [
+   6.6,
+   4.6,
+   5.5
+  ],
+  "tris": 1348,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Limestone",
+   "Metal",
+   "Neon"
+  ],
+  "name": "HarbourLamp",
+  "pieces": 6,
+  "size": [
+   1.7,
+   9.7,
+   4.1
+  ],
+  "tris": 704,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Brick",
+   "Fabric",
+   "Glass",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Plaster",
+   "RoofShingles",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HarbourLighthouse",
+  "pieces": 23,
+  "size": [
+   14.0,
+   46.2,
+   13.7
+  ],
+  "tris": 7221,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Slate",
+   "SmoothPlastic",
+   "WoodPlanks"
+  ],
+  "name": "HarbourLobsterPots",
+  "pieces": 7,
+  "size": [
+   5.7,
+   3.1,
+   6.8
+  ],
+  "tris": 1394,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HarbourNetRack",
+  "pieces": 7,
+  "size": [
+   9.4,
+   5.4,
+   3.0
+  ],
+  "tris": 1090,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HarbourPier",
+  "pieces": 11,
+  "size": [
+   10.0,
+   20.7,
+   15.9
+  ],
+  "tris": 1998,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HarbourPierEnd",
+  "pieces": 15,
+  "size": [
+   17.7,
+   23.1,
+   19.1
+  ],
+  "tris": 5020,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "Fabric",
+   "Granite",
+   "Grass",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Slate",
+   "SmoothPlastic",
+   "WoodPlanks"
+  ],
+  "name": "HarbourQuayEast",
+  "pieces": 21,
+  "size": [
+   141.9,
+   26.7,
+   70.2
+  ],
+  "tris": 16058,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "CeramicTiles",
+   "CorrodedMetal",
+   "Fabric",
+   "Granite",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Slate"
+  ],
+  "name": "HarbourQuayMid",
+  "pieces": 17,
+  "size": [
+   16.4,
+   11.5,
+   33.8
+  ],
+  "tris": 3096,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "Fabric",
+   "Granite",
+   "Grass",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Slate",
+   "SmoothPlastic",
+   "WoodPlanks"
+  ],
+  "name": "HarbourQuayWest",
+  "pieces": 21,
+  "size": [
+   141.9,
+   26.7,
+   70.2
+  ],
+  "tris": 16232,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric"
+  ],
+  "name": "HarbourRopeCoil",
+  "pieces": 2,
+  "size": [
+   3.5,
+   1.2,
+   3.6
+  ],
+  "tris": 864,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HarbourRowBoat",
+  "pieces": 10,
+  "size": [
+   4.7,
+   2.9,
+   10.1
+  ],
+  "tris": 1188,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "Neon",
+   "Slate",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HarbourShip",
+  "pieces": 17,
+  "size": [
+   17.2,
+   43.5,
+   63.6
+  ],
+  "tris": 11696,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HarbourSign",
+  "pieces": 10,
+  "size": [
+   8.0,
+   9.8,
+   2.3
+  ],
+  "tris": 1776,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HarbourSloop",
+  "pieces": 19,
+  "size": [
+   10.2,
+   24.4,
+   30.9
+  ],
+  "tris": 3512,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "CeramicTiles",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Slate",
+   "SmoothPlastic"
+  ],
+  "name": "HarbourSteps",
+  "pieces": 17,
+  "size": [
+   16.9,
+   36.2,
+   77.2
+  ],
+  "tris": 16441,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Ground",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Sandstone",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HarbourTerraceEast",
+  "pieces": 21,
+  "size": [
+   37.2,
+   34.2,
+   78.2
+  ],
+  "tris": 18545,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Harbour",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Ground",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Sandstone",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HarbourTerraceWest",
+  "pieces": 21,
+  "size": [
+   37.2,
+   34.2,
+   78.2
+  ],
+  "tris": 19328,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -1659,6 +2311,241 @@
   ]
  },
  {
+  "category": "Town",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Glass",
+   "LeafyGrass",
+   "Limestone",
+   "Marble",
+   "Metal",
+   "Neon",
+   "Plaster",
+   "RoofShingles",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HubAppraiser",
+  "pieces": 23,
+  "size": [
+   29.7,
+   36.4,
+   33.2
+  ],
+  "tris": 24312,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Town",
+  "kind": "blender",
+  "materials": [
+   "Brick",
+   "ClayRoofTiles",
+   "Fabric",
+   "Glass",
+   "LeafyGrass",
+   "Leather",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Plaster",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HubForge",
+  "pieces": 26,
+  "size": [
+   42.1,
+   40.8,
+   39.8
+  ],
+  "tris": 22060,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Town",
+  "kind": "blender",
+  "materials": [
+   "Brick",
+   "ClayRoofTiles",
+   "Fabric",
+   "Glass",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Plaster",
+   "RoofShingles",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HubHouseBaker",
+  "pieces": 24,
+  "size": [
+   23.7,
+   37.5,
+   28.6
+  ],
+  "tris": 10910,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Town",
+  "kind": "blender",
+  "materials": [
+   "Brick",
+   "ClayRoofTiles",
+   "Fabric",
+   "Glass",
+   "LeafyGrass",
+   "Leather",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Plaster",
+   "RoofShingles",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HubHouseCobbler",
+  "pieces": 25,
+  "size": [
+   23.8,
+   37.4,
+   28.6
+  ],
+  "tris": 10413,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Town",
+  "kind": "blender",
+  "materials": [
+   "Brick",
+   "ClayRoofTiles",
+   "Fabric",
+   "Glass",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Plaster",
+   "RoofShingles",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HubHouseFlorist",
+  "pieces": 26,
+  "size": [
+   23.7,
+   37.5,
+   28.6
+  ],
+  "tris": 11420,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Town",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HubPortal",
+  "pieces": 20,
+  "size": [
+   38.0,
+   29.1,
+   38.0
+  ],
+  "tris": 15890,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Town",
+  "kind": "blender",
+  "materials": [
+   "Brick",
+   "ClayRoofTiles",
+   "Fabric",
+   "Glass",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Plaster",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HubShop",
+  "pieces": 27,
+  "size": [
+   41.7,
+   50.7,
+   40.2
+  ],
+  "tris": 30381,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Town",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Glass",
+   "Metal",
+   "Neon",
+   "RoofShingles",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HubWarehouse",
+  "pieces": 22,
+  "size": [
+   33.2,
+   31.2,
+   41.0
+  ],
+  "tris": 10268,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Weapons",
   "kind": "blender",
   "materials": [
@@ -1666,13 +2553,13 @@
    "Metal"
   ],
   "name": "IronSword",
-  "pieces": 3,
+  "pieces": 5,
   "size": [
-   0.3,
+   0.5,
    2.0,
-   5.6
+   5.9
   ],
-  "tris": 1220,
+  "tris": 1170,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -1722,17 +2609,83 @@
   "category": "Weapons",
   "kind": "blender",
   "materials": [
+   "Glass",
    "Metal",
+   "SmoothPlastic",
    "Wood"
   ],
   "name": "MeadowCleaver",
-  "pieces": 5,
+  "pieces": 6,
   "size": [
    0.4,
-   1.4,
-   4.9
+   1.7,
+   5.4
   ],
-  "tris": 916,
+  "tris": 1396,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Glass",
+   "Leather",
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "MeadowSplitter",
+  "pieces": 7,
+  "size": [
+   0.7,
+   2.6,
+   7.1
+  ],
+  "tris": 1782,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Shields",
+  "kind": "blender",
+  "materials": [
+   "Glass",
+   "Leather",
+   "Metal",
+   "SmoothPlastic"
+  ],
+  "name": "MeadowguardShield",
+  "pieces": 7,
+  "size": [
+   1.0,
+   3.5,
+   2.5
+  ],
+  "tris": 1564,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Glass",
+   "Leather",
+   "Metal",
+   "SmoothPlastic"
+  ],
+  "name": "MeadowguardSword",
+  "pieces": 6,
+  "size": [
+   0.6,
+   2.0,
+   4.4
+  ],
+  "tris": 1106,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -1814,6 +2767,767 @@
   ]
  },
  {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Ground",
+   "LeafyGrass",
+   "Limestone",
+   "SmoothPlastic"
+  ],
+  "name": "PlazaBalustrade",
+  "pieces": 6,
+  "size": [
+   8.1,
+   4.1,
+   1.9
+  ],
+  "tris": 1554,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Limestone",
+   "Metal"
+  ],
+  "name": "PlazaBannerPole",
+  "pieces": 6,
+  "size": [
+   4.6,
+   16.1,
+   2.0
+  ],
+  "tris": 1656,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "PlazaBarrels",
+  "pieces": 6,
+  "size": [
+   5.9,
+   2.9,
+   5.2
+  ],
+  "tris": 1838,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Ground",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "PlazaBedA",
+  "pieces": 14,
+  "size": [
+   40.2,
+   9.5,
+   12.0
+  ],
+  "tris": 13152,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Glass",
+   "Grass",
+   "Ground",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "PlazaBedB",
+  "pieces": 15,
+  "size": [
+   40.2,
+   7.8,
+   12.0
+  ],
+  "tris": 13382,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Metal",
+   "Wood"
+  ],
+  "name": "PlazaBench",
+  "pieces": 3,
+  "size": [
+   6.0,
+   4.0,
+   2.6
+  ],
+  "tris": 1264,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Limestone",
+   "Marble",
+   "Metal",
+   "Neon",
+   "Slate"
+  ],
+  "name": "PlazaCentre",
+  "pieces": 10,
+  "size": [
+   34.0,
+   1.1,
+   34.0
+  ],
+  "tris": 8056,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Glass",
+   "Grass",
+   "Metal",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "PlazaCrates",
+  "pieces": 7,
+  "size": [
+   5.4,
+   4.3,
+   4.5
+  ],
+  "tris": 1666,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "PlazaDummyMushroom",
+  "pieces": 13,
+  "size": [
+   4.7,
+   6.1,
+   4.2
+  ],
+  "tris": 2828,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "PlazaDummyPirate",
+  "pieces": 13,
+  "size": [
+   5.5,
+   5.6,
+   2.8
+  ],
+  "tris": 3280,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "PlazaDummySlime",
+  "pieces": 12,
+  "size": [
+   4.3,
+   5.8,
+   5.5
+  ],
+  "tris": 1802,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Brick",
+   "LeafyGrass",
+   "Metal",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "PlazaHandCart",
+  "pieces": 8,
+  "size": [
+   6.9,
+   3.7,
+   4.2
+  ],
+  "tris": 2232,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Metal",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "PlazaHayCart",
+  "pieces": 5,
+  "size": [
+   5.9,
+   7.7,
+   9.2
+  ],
+  "tris": 2308,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Limestone",
+   "SmoothPlastic"
+  ],
+  "name": "PlazaHedge",
+  "pieces": 5,
+  "size": [
+   7.9,
+   4.3,
+   3.1
+  ],
+  "tris": 1658,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Limestone",
+   "Metal",
+   "Neon"
+  ],
+  "name": "PlazaLamp",
+  "pieces": 5,
+  "size": [
+   5.5,
+   12.6,
+   2.0
+  ],
+  "tris": 1766,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "PlazaLampSmall",
+  "pieces": 7,
+  "size": [
+   1.8,
+   9.6,
+   4.6
+  ],
+  "tris": 1454,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Wood"
+  ],
+  "name": "PlazaLaundry1",
+  "pieces": 3,
+  "size": [
+   2.9,
+   2.7,
+   0.3
+  ],
+  "tris": 244,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Wood"
+  ],
+  "name": "PlazaLaundry2",
+  "pieces": 4,
+  "size": [
+   3.4,
+   2.7,
+   0.3
+  ],
+  "tris": 268,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Wood"
+  ],
+  "name": "PlazaLaundry3",
+  "pieces": 3,
+  "size": [
+   3.1,
+   2.9,
+   0.5
+  ],
+  "tris": 228,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Limestone",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "PlazaNoticeBoard",
+  "pieces": 13,
+  "size": [
+   8.0,
+   9.5,
+   3.6
+  ],
+  "tris": 2942,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Limestone",
+   "Marble",
+   "Metal",
+   "Slate"
+  ],
+  "name": "PlazaOverlook",
+  "pieces": 9,
+  "size": [
+   120.0,
+   0.5,
+   41.9
+  ],
+  "tris": 8247,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Fabric"
+  ],
+  "name": "PlazaPennant",
+  "pieces": 2,
+  "size": [
+   1.1,
+   1.4,
+   0.2
+  ],
+  "tris": 42,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Limestone",
+   "Metal",
+   "Neon"
+  ],
+  "name": "PlazaPier",
+  "pieces": 5,
+  "size": [
+   2.1,
+   7.0,
+   2.1
+  ],
+  "tris": 1050,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Ground",
+   "LeafyGrass",
+   "Limestone",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "PlazaPlanter",
+  "pieces": 8,
+  "size": [
+   6.8,
+   2.3,
+   6.8
+  ],
+  "tris": 2172,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Limestone",
+   "Marble",
+   "Metal",
+   "Slate"
+  ],
+  "name": "PlazaQuarter",
+  "pieces": 8,
+  "size": [
+   52.3,
+   0.8,
+   25.0
+  ],
+  "tris": 4098,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Ground",
+   "Limestone",
+   "Mud",
+   "Slate"
+  ],
+  "name": "PlazaRoadQuarter",
+  "pieces": 7,
+  "size": [
+   88.2,
+   1.4,
+   36.2
+  ],
+  "tris": 6370,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Sand",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "PlazaSacks",
+  "pieces": 6,
+  "size": [
+   5.4,
+   3.0,
+   4.1
+  ],
+  "tris": 1188,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "PlazaSignpost",
+  "pieces": 8,
+  "size": [
+   4.7,
+   9.4,
+   3.7
+  ],
+  "tris": 1804,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Ice",
+   "Metal",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "PlazaStallFish",
+  "pieces": 13,
+  "size": [
+   8.7,
+   8.7,
+   6.5
+  ],
+  "tris": 3746,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Metal",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "PlazaStallFruit",
+  "pieces": 12,
+  "size": [
+   8.7,
+   8.7,
+   6.2
+  ],
+  "tris": 4016,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Glass",
+   "Grass",
+   "Leather",
+   "Metal",
+   "Neon",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "PlazaStallPotion",
+  "pieces": 13,
+  "size": [
+   8.7,
+   8.7,
+   6.1
+  ],
+  "tris": 3784,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Glass",
+   "Limestone",
+   "Metal",
+   "Wood"
+  ],
+  "name": "PlazaTelescope",
+  "pieces": 5,
+  "size": [
+   3.4,
+   5.1,
+   4.9
+  ],
+  "tris": 926,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Limestone",
+   "Metal",
+   "Slate"
+  ],
+  "name": "PlazaWalkQuarter",
+  "pieces": 7,
+  "size": [
+   118.8,
+   0.5,
+   39.9
+  ],
+  "tris": 8319,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "ClayRoofTiles",
+   "Fabric",
+   "Glass",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Wood"
+  ],
+  "name": "PlazaWell",
+  "pieces": 11,
+  "size": [
+   6.6,
+   9.3,
+   5.9
+  ],
+  "tris": 3628,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Plaza",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "RoofShingles",
+   "Sand",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "PlazaYard",
+  "pieces": 17,
+  "size": [
+   28.4,
+   11.6,
+   24.4
+  ],
+  "tris": 14410,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Village",
   "kind": "blender",
   "materials": [
@@ -1828,6 +3542,48 @@
    10.6
   ],
   "tris": 276,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Shields",
+  "kind": "blender",
+  "materials": [
+   "Leather",
+   "Metal",
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "ReefwardenShield",
+  "pieces": 6,
+  "size": [
+   1.1,
+   3.3,
+   2.8
+  ],
+  "tris": 1794,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Leather",
+   "Metal",
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "ReefwardenSword",
+  "pieces": 6,
+  "size": [
+   0.5,
+   1.9,
+   4.5
+  ],
+  "tris": 1320,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -1885,6 +3641,588 @@
    5.3
   ],
   "tris": 158,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "RoomBed",
+  "pieces": 17,
+  "size": [
+   10.8,
+   6.5,
+   10.6
+  ],
+  "tris": 11096,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "RoomCeilingLamp",
+  "pieces": 4,
+  "size": [
+   2.6,
+   2.6,
+   2.6
+  ],
+  "tris": 1516,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Leather",
+   "Metal",
+   "SmoothPlastic"
+  ],
+  "name": "RoomChair",
+  "pieces": 7,
+  "size": [
+   3.7,
+   5.8,
+   3.7
+  ],
+  "tris": 3110,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "RoomChairReading",
+  "pieces": 9,
+  "size": [
+   3.3,
+   4.0,
+   3.5
+  ],
+  "tris": 1350,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "RoomChest",
+  "pieces": 12,
+  "size": [
+   4.6,
+   3.6,
+   2.2
+  ],
+  "tris": 3126,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "SmoothPlastic"
+  ],
+  "name": "RoomCloudNight",
+  "pieces": 3,
+  "size": [
+   27.5,
+   9.6,
+   7.1
+  ],
+  "tris": 1520,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Cardboard",
+   "Fabric",
+   "Metal",
+   "SmoothPlastic"
+  ],
+  "name": "RoomClutter",
+  "pieces": 18,
+  "size": [
+   21.2,
+   2.3,
+   11.2
+  ],
+  "tris": 5770,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Glass",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "RoomDesk",
+  "pieces": 19,
+  "size": [
+   8.4,
+   9.7,
+   4.1
+  ],
+  "tris": 9258,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Carpet",
+   "Fabric",
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "RoomDoor",
+  "pieces": 9,
+  "size": [
+   5.0,
+   8.4,
+   2.4
+  ],
+  "tris": 2276,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Glass",
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "RoomDresser",
+  "pieces": 13,
+  "size": [
+   3.4,
+   7.5,
+   4.4
+  ],
+  "tris": 3906,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Metal",
+   "Neon",
+   "Rubber"
+  ],
+  "name": "RoomFairyLights",
+  "pieces": 3,
+  "size": [
+   27.8,
+   3.7,
+   17.4
+  ],
+  "tris": 4328,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Ground",
+   "LeafyGrass",
+   "Metal",
+   "Neon",
+   "RoofShingles",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "RoomGarden",
+  "pieces": 19,
+  "size": [
+   120.2,
+   9.6,
+   23.7
+  ],
+  "tris": 10774,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Brick",
+   "Cobblestone",
+   "LeafyGrass",
+   "Metal",
+   "Neon",
+   "RoofShingles",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "RoomHouseA",
+  "pieces": 15,
+  "size": [
+   29.0,
+   24.1,
+   22.0
+  ],
+  "tris": 4412,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Brick",
+   "ClayRoofTiles",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Plaster",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "RoomHouseB",
+  "pieces": 13,
+  "size": [
+   29.6,
+   19.4,
+   19.7
+  ],
+  "tris": 3044,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Wood"
+  ],
+  "name": "RoomLaundry",
+  "pieces": 8,
+  "size": [
+   3.8,
+   2.3,
+   2.8
+  ],
+  "tris": 2788,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Glass",
+   "Metal",
+   "Wood"
+  ],
+  "name": "RoomMirror",
+  "pieces": 6,
+  "size": [
+   2.3,
+   5.6,
+   3.2
+  ],
+  "tris": 1324,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Neon"
+  ],
+  "name": "RoomMoon",
+  "pieces": 4,
+  "size": [
+   18.1,
+   18.1,
+   1.8
+  ],
+  "tris": 2764,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "CeramicTiles",
+   "Fabric",
+   "Glass",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "RoomNightstands",
+  "pieces": 16,
+  "size": [
+   13.6,
+   4.9,
+   1.9
+  ],
+  "tris": 2718,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "RoomPhone",
+  "pieces": 4,
+  "size": [
+   0.5,
+   0.9,
+   0.1
+  ],
+  "tris": 356,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Ground",
+   "Metal",
+   "Sandstone",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "RoomPlants",
+  "pieces": 11,
+  "size": [
+   27.2,
+   14.1,
+   22.0
+  ],
+  "tris": 7364,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Carpet"
+  ],
+  "name": "RoomRug",
+  "pieces": 5,
+  "size": [
+   7.6,
+   0.2,
+   9.2
+  ],
+  "tris": 2496,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Metal",
+   "Plaster",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "RoomShell",
+  "pieces": 12,
+  "size": [
+   28.8,
+   15.2,
+   23.5
+  ],
+  "tris": 8676,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Ground",
+   "Metal",
+   "Sandstone",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "RoomShelves",
+  "pieces": 17,
+  "size": [
+   1.5,
+   5.7,
+   7.8
+  ],
+  "tris": 3642,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Limestone",
+   "Metal",
+   "Neon"
+  ],
+  "name": "RoomStreetLamp",
+  "pieces": 4,
+  "size": [
+   2.0,
+   11.8,
+   4.8
+  ],
+  "tris": 818,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "Sand",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "RoomWallArt",
+  "pieces": 15,
+  "size": [
+   27.9,
+   6.5,
+   22.6
+  ],
+  "tris": 3112,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "BedroomNight",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Glass",
+   "Ground",
+   "Metal",
+   "Sandstone",
+   "SmoothPlastic"
+  ],
+  "name": "RoomWindow",
+  "pieces": 13,
+  "size": [
+   11.0,
+   10.8,
+   1.6
+  ],
+  "tris": 5150,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Leather",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "Rootcutter",
+  "pieces": 7,
+  "size": [
+   0.9,
+   2.7,
+   7.1
+  ],
+  "tris": 1798,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -2067,6 +4405,50 @@
   ]
  },
  {
+  "category": "Shields",
+  "kind": "blender",
+  "materials": [
+   "Leather",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "SporewallShield",
+  "pieces": 6,
+  "size": [
+   0.9,
+   3.1,
+   2.8
+  ],
+  "tris": 1798,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Leather",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "SporewallSword",
+  "pieces": 7,
+  "size": [
+   0.9,
+   1.5,
+   4.6
+  ],
+  "tris": 1730,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Port",
   "kind": "blender",
   "materials": [
@@ -2082,6 +4464,26 @@
    3.8
   ],
   "tris": 156,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Weapons",
+  "kind": "blender",
+  "materials": [
+   "Leather",
+   "Metal",
+   "SmoothPlastic"
+  ],
+  "name": "TidalTwins",
+  "pieces": 7,
+  "size": [
+   0.6,
+   1.8,
+   3.9
+  ],
+  "tris": 1438,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -2220,6 +4622,456 @@
   ]
  },
  {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Metal",
+   "Slate",
+   "Wood"
+  ],
+  "name": "TutorialBanner",
+  "pieces": 10,
+  "size": [
+   5.1,
+   13.3,
+   2.0
+  ],
+  "tris": 1104,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Glass",
+   "Grass",
+   "RoofShingles",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "TutorialBeehive",
+  "pieces": 12,
+  "size": [
+   4.3,
+   6.3,
+   4.1
+  ],
+  "tris": 1872,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Ground",
+   "Metal",
+   "Neon",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "TutorialCampfire",
+  "pieces": 10,
+  "size": [
+   4.5,
+   5.1,
+   6.8
+  ],
+  "tris": 1560,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Metal",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "TutorialCart",
+  "pieces": 10,
+  "size": [
+   6.4,
+   4.3,
+   10.2
+  ],
+  "tris": 2692,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "SmoothPlastic"
+  ],
+  "name": "TutorialCloud1",
+  "pieces": 2,
+  "size": [
+   29.4,
+   7.2,
+   11.0
+  ],
+  "tris": 600,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "SmoothPlastic"
+  ],
+  "name": "TutorialCloud2",
+  "pieces": 2,
+  "size": [
+   30.3,
+   6.2,
+   10.1
+  ],
+  "tris": 600,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "TutorialFence",
+  "pieces": 9,
+  "size": [
+   11.1,
+   5.8,
+   1.8
+  ],
+  "tris": 1114,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Cobblestone",
+   "Fabric",
+   "Grass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "TutorialGate",
+  "pieces": 16,
+  "size": [
+   15.7,
+   13.8,
+   4.1
+  ],
+  "tris": 4280,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Ground",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "TutorialGround",
+  "pieces": 16,
+  "size": [
+   92.4,
+   3.1,
+   91.6
+  ],
+  "tris": 8214,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "TutorialHay",
+  "pieces": 9,
+  "size": [
+   6.7,
+   4.8,
+   3.7
+  ],
+  "tris": 1012,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Ground",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "TutorialHill1",
+  "pieces": 10,
+  "size": [
+   104.9,
+   33.3,
+   39.5
+  ],
+  "tris": 3262,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Ground",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "TutorialHill2",
+  "pieces": 10,
+  "size": [
+   102.8,
+   29.1,
+   35.4
+  ],
+  "tris": 3162,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Glass",
+   "Grass",
+   "Slate",
+   "SmoothPlastic"
+  ],
+  "name": "TutorialPond",
+  "pieces": 12,
+  "size": [
+   9.5,
+   3.5,
+   6.2
+  ],
+  "tris": 2230,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "TutorialPost",
+  "pieces": 6,
+  "size": [
+   1.1,
+   5.8,
+   1.8
+  ],
+  "tris": 616,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Leather",
+   "Metal",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "TutorialRack",
+  "pieces": 9,
+  "size": [
+   6.9,
+   6.8,
+   4.0
+  ],
+  "tris": 1834,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Leather",
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "TutorialScarecrow",
+  "pieces": 10,
+  "size": [
+   5.7,
+   5.6,
+   4.3
+  ],
+  "tris": 1572,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Leather",
+   "Metal",
+   "Neon",
+   "RoofShingles",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "TutorialSign",
+  "pieces": 11,
+  "size": [
+   8.3,
+   8.0,
+   3.4
+  ],
+  "tris": 2026,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Wood"
+  ],
+  "name": "TutorialTarget",
+  "pieces": 8,
+  "size": [
+   4.5,
+   6.1,
+   5.6
+  ],
+  "tris": 1082,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Carpet",
+   "Fabric",
+   "Metal",
+   "Neon",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "TutorialTent",
+  "pieces": 13,
+  "size": [
+   12.5,
+   11.1,
+   13.2
+  ],
+  "tris": 2002,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Tutorial",
+  "kind": "blender",
+  "materials": [
+   "Cobblestone",
+   "Fabric",
+   "Glass",
+   "Grass",
+   "Limestone",
+   "Metal",
+   "RoofShingles",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "TutorialWell",
+  "pieces": 11,
+  "size": [
+   6.1,
+   8.6,
+   5.2
+  ],
+  "tris": 2850,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Dungeon",
   "kind": "blender",
   "materials": [
@@ -2241,21 +5093,823 @@
   ]
  },
  {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "Wood"
+  ],
+  "name": "WildBirch1",
+  "pieces": 6,
+  "size": [
+   8.7,
+   17.1,
+   8.6
+  ],
+  "tris": 1646,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "Wood"
+  ],
+  "name": "WildBirch2",
+  "pieces": 6,
+  "size": [
+   10.5,
+   14.9,
+   7.9
+  ],
+  "tris": 1908,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "WildBlossom1",
+  "pieces": 6,
+  "size": [
+   14.2,
+   15.4,
+   13.6
+  ],
+  "tris": 2148,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "WildBlossom2",
+  "pieces": 6,
+  "size": [
+   13.3,
+   13.4,
+   11.8
+  ],
+  "tris": 2124,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate"
+  ],
+  "name": "WildBoulder1",
+  "pieces": 4,
+  "size": [
+   2.9,
+   1.8,
+   2.5
+  ],
+  "tris": 268,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate"
+  ],
+  "name": "WildBoulder2",
+  "pieces": 4,
+  "size": [
+   5.7,
+   3.1,
+   4.2
+  ],
+  "tris": 542,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate"
+  ],
+  "name": "WildBoulder3",
+  "pieces": 4,
+  "size": [
+   7.3,
+   4.6,
+   4.5
+  ],
+  "tris": 660,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Cobblestone",
+   "Grass",
+   "Ground",
+   "Metal",
+   "Neon",
+   "Plaster",
+   "RoofShingles",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "WildFarm",
+  "pieces": 17,
+  "size": [
+   67.0,
+   24.1,
+   56.2
+  ],
+  "tris": 3912,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass"
+  ],
+  "name": "WildFern",
+  "pieces": 2,
+  "size": [
+   4.0,
+   1.8,
+   4.1
+  ],
+  "tris": 432,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Wood"
+  ],
+  "name": "WildForest1",
+  "pieces": 5,
+  "size": [
+   32.7,
+   17.4,
+   27.1
+  ],
+  "tris": 1432,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Wood"
+  ],
+  "name": "WildForest2",
+  "pieces": 5,
+  "size": [
+   35.5,
+   24.3,
+   26.9
+  ],
+  "tris": 1280,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Wood"
+  ],
+  "name": "WildForest3",
+  "pieces": 5,
+  "size": [
+   37.1,
+   18.8,
+   28.1
+  ],
+  "tris": 1254,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass"
+  ],
+  "name": "WildGrass1",
+  "pieces": 2,
+  "size": [
+   2.0,
+   1.7,
+   2.1
+  ],
+  "tris": 200,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass"
+  ],
+  "name": "WildGrass2",
+  "pieces": 2,
+  "size": [
+   2.5,
+   0.9,
+   2.3
+  ],
+  "tris": 200,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass"
+  ],
+  "name": "WildGrass3",
+  "pieces": 3,
+  "size": [
+   2.2,
+   3.0,
+   2.0
+  ],
+  "tris": 310,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "Wood"
+  ],
+  "name": "WildIvy",
+  "pieces": 4,
+  "size": [
+   4.6,
+   6.6,
+   0.6
+  ],
+  "tris": 942,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "WildLog",
+  "pieces": 6,
+  "size": [
+   6.1,
+   2.4,
+   2.7
+  ],
+  "tris": 840,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "SmoothPlastic"
+  ],
+  "name": "WildMushrooms",
+  "pieces": 4,
+  "size": [
+   2.8,
+   1.9,
+   2.2
+  ],
+  "tris": 736,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "WildOak1",
+  "pieces": 6,
+  "size": [
+   16.1,
+   17.0,
+   16.0
+  ],
+  "tris": 2488,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "Wood"
+  ],
+  "name": "WildOak2",
+  "pieces": 6,
+  "size": [
+   13.0,
+   18.7,
+   12.8
+  ],
+  "tris": 2316,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "WildOak3",
+  "pieces": 6,
+  "size": [
+   15.0,
+   14.8,
+   13.0
+  ],
+  "tris": 2476,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate",
+   "Wood"
+  ],
+  "name": "WildOutcrop1",
+  "pieces": 6,
+  "size": [
+   36.9,
+   25.7,
+   15.3
+  ],
+  "tris": 1764,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate",
+   "Wood"
+  ],
+  "name": "WildOutcrop2",
+  "pieces": 6,
+  "size": [
+   24.8,
+   26.5,
+   18.8
+  ],
+  "tris": 1392,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate",
+   "Wood"
+  ],
+  "name": "WildOutcrop3",
+  "pieces": 6,
+  "size": [
+   42.0,
+   30.0,
+   14.4
+  ],
+  "tris": 1712,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Slate"
+  ],
+  "name": "WildPebbles",
+  "pieces": 2,
+  "size": [
+   2.4,
+   0.3,
+   2.6
+  ],
+  "tris": 162,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "Wood"
+  ],
+  "name": "WildPine1",
+  "pieces": 5,
+  "size": [
+   11.3,
+   21.5,
+   10.3
+  ],
+  "tris": 1574,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "Wood"
+  ],
+  "name": "WildPine2",
+  "pieces": 5,
+  "size": [
+   13.2,
+   19.0,
+   13.4
+  ],
+  "tris": 1392,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass"
+  ],
+  "name": "WildReeds",
+  "pieces": 3,
+  "size": [
+   3.8,
+   6.3,
+   3.3
+  ],
+  "tris": 420,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Limestone",
+   "Slate",
+   "Wood"
+  ],
+  "name": "WildRuin",
+  "pieces": 9,
+  "size": [
+   34.9,
+   41.6,
+   35.9
+  ],
+  "tris": 3884,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "SmoothPlastic"
+  ],
+  "name": "WildShrub1",
+  "pieces": 4,
+  "size": [
+   4.6,
+   2.9,
+   3.7
+  ],
+  "tris": 682,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "SmoothPlastic"
+  ],
+  "name": "WildShrub2",
+  "pieces": 4,
+  "size": [
+   4.4,
+   2.9,
+   3.7
+  ],
+  "tris": 782,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass"
+  ],
+  "name": "WildShrub3",
+  "pieces": 3,
+  "size": [
+   4.4,
+   3.0,
+   3.6
+  ],
+  "tris": 446,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "WildStump",
+  "pieces": 7,
+  "size": [
+   5.7,
+   3.6,
+   5.6
+  ],
+  "tris": 868,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Grass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "RoofShingles",
+   "Slate"
+  ],
+  "name": "WildTower",
+  "pieces": 12,
+  "size": [
+   176.6,
+   316.3,
+   169.1
+  ],
+  "tris": 6204,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "SmoothPlastic"
+  ],
+  "name": "WildWildflowers1",
+  "pieces": 3,
+  "size": [
+   3.0,
+   1.4,
+   3.1
+  ],
+  "tris": 648,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "SmoothPlastic"
+  ],
+  "name": "WildWildflowers2",
+  "pieces": 3,
+  "size": [
+   2.5,
+   2.4,
+   3.1
+  ],
+  "tris": 564,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "SmoothPlastic"
+  ],
+  "name": "WildWildflowers3",
+  "pieces": 4,
+  "size": [
+   2.8,
+   2.0,
+   3.1
+  ],
+  "tris": 520,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "SmoothPlastic"
+  ],
+  "name": "WildWildflowers4",
+  "pieces": 4,
+  "size": [
+   2.8,
+   2.3,
+   2.5
+  ],
+  "tris": 640,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "Wood"
+  ],
+  "name": "WildWillow1",
+  "pieces": 5,
+  "size": [
+   14.5,
+   16.9,
+   14.8
+  ],
+  "tris": 2818,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Cobblestone",
+   "Fabric",
+   "Glass",
+   "Grass",
+   "Limestone",
+   "Metal",
+   "Plaster",
+   "RoofShingles",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "WildWindmill",
+  "pieces": 13,
+  "size": [
+   30.2,
+   44.5,
+   29.0
+  ],
+  "tris": 3144,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Weapons",
   "kind": "blender",
   "materials": [
    "Fabric",
+   "Metal",
    "Wood",
    "WoodPlanks"
   ],
   "name": "WoodenSword",
-  "pieces": 3,
+  "pieces": 6,
   "size": [
-   0.4,
-   1.6,
+   0.7,
+   1.5,
    5.1
   ],
-  "tris": 688,
+  "tris": 1340,
   "uploadedFor": [
    "glaze-creations-limited"
   ]

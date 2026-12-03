@@ -30,6 +30,19 @@
    "Kelp": "rbxassetid://99207781830137"
   }
  },
+ "Anchorfall": {
+  "assetId": "studio-import",
+  "hash": "09e745e62d24eeb0",
+  "meshes": {
+   "Accent": "rbxassetid://90934910398541",
+   "Barnacles": "rbxassetid://127437104497597",
+   "Blade": "rbxassetid://104858013010700",
+   "Ghost": "rbxassetid://98031734508825",
+   "Grip": "rbxassetid://107230751724704",
+   "Haft": "rbxassetid://122983907370559",
+   "HonedEdge": "rbxassetid://106280087630413"
+  }
+ },
  "Appraiser": {
   "assetId": "studio-import",
   "hash": "835e2f439cc85c6e",
@@ -673,6 +686,18 @@
    "PlanksDark": "rbxassetid://115555602004829"
   }
  },
+ "GelTwins": {
+  "assetId": "studio-import",
+  "hash": "18f30f24f78371bd",
+  "meshes": {
+   "Accent": "rbxassetid://74948321085757",
+   "Blade": "rbxassetid://138816523650758",
+   "Bubbles": "rbxassetid://120877157298945",
+   "Gelsteel": "rbxassetid://96422850460306",
+   "Grip": "rbxassetid://122093247617181",
+   "HonedEdge": "rbxassetid://90670728903126"
+  }
+ },
  "GelsteelCuirass_LeftLowerArm": {
   "assetId": "studio-import",
   "hash": "d60676d8bcc4b750",
@@ -841,6 +866,19 @@
    "Trim": "rbxassetid://130115170496987"
   }
  },
+ "GloomTwins": {
+  "assetId": "studio-import",
+  "hash": "6e83735f324baf70",
+  "meshes": {
+   "Accent": "rbxassetid://119707822713910",
+   "Blade": "rbxassetid://117816595015039",
+   "Fluff": "rbxassetid://129734046378064",
+   "Glow": "rbxassetid://74763564529999",
+   "Grip": "rbxassetid://111548746742499",
+   "HonedEdge": "rbxassetid://84059225710210",
+   "Wings": "rbxassetid://83215271919784"
+  }
+ },
  "Gloomcap_Body": {
   "assetId": "studio-import",
   "hash": "7d852e5928226012",
@@ -872,28 +910,28 @@
  },
  "GloopScepter": {
   "assetId": "studio-import",
-  "hash": "7d683e93cffaeb41",
+  "hash": "110092fcfb118688",
   "meshes": {
-   "Accent": "rbxassetid://99532334099277",
-   "Blade": "rbxassetid://128778719964547",
-   "Bubbles": "rbxassetid://106352818893223",
-   "Core": "rbxassetid://126197537990375",
-   "Flanges": "rbxassetid://125575368103433",
-   "Gel": "rbxassetid://84020339911854",
-   "Grip": "rbxassetid://103171216104514"
+   "Accent": "rbxassetid://89226900739268",
+   "Blade": "rbxassetid://80032351518648",
+   "Core": "rbxassetid://72023799463033",
+   "Enamel": "rbxassetid://131450542379251",
+   "Gel": "rbxassetid://106365911555290",
+   "Grip": "rbxassetid://140029336869843",
+   "Shine": "rbxassetid://134012575860059"
   }
  },
  "Gloopcaliber": {
   "assetId": "studio-import",
-  "hash": "15c3af854e5682f9",
+  "hash": "8ff29b5826fad3ed",
   "meshes": {
-   "Accent": "rbxassetid://86800377441860",
-   "Blade": "rbxassetid://90052625032925",
-   "Bubbles": "rbxassetid://116401861200826",
-   "Gel": "rbxassetid://122023160471783",
-   "Grip": "rbxassetid://117954245819837",
-   "Guard": "rbxassetid://73189155548856",
-   "SlimeGem": "rbxassetid://89870047194648"
+   "Accent": "rbxassetid://133416646376689",
+   "Blade": "rbxassetid://110320237424990",
+   "Bubbles": "rbxassetid://106245865382225",
+   "Enamel": "rbxassetid://94988801008556",
+   "Gel": "rbxassetid://83453269077832",
+   "Grip": "rbxassetid://104225648763677",
+   "Hilt": "rbxassetid://105617739153548"
   }
  },
  "GoldenSlime_Body": {
@@ -1054,6 +1092,470 @@
    "Accent": "rbxassetid://110065154738304",
    "Steel": "rbxassetid://87304252300121",
    "Trim": "rbxassetid://125210795603292"
+  }
+ },
+ "HarbourAnchor": {
+  "assetId": "studio-import",
+  "hash": "03011e2f22584a14",
+  "meshes": {
+   "Barnacles": "rbxassetid://105803895028757",
+   "Chain": "rbxassetid://83612693531548",
+   "Iron": "rbxassetid://84795590302781",
+   "Leaves": "rbxassetid://128700460752475",
+   "Oak": "rbxassetid://112085863768847",
+   "StoneShade": "rbxassetid://94524342788164"
+  }
+ },
+ "HarbourBollard": {
+  "assetId": "studio-import",
+  "hash": "ffd9f8c0c8be3cad",
+  "meshes": {
+   "Iron": "rbxassetid://97204976970622",
+   "Rope": "rbxassetid://116671973021869",
+   "StoneDark": "rbxassetid://106917199701594"
+  }
+ },
+ "HarbourBreakwater": {
+  "assetId": "studio-import",
+  "hash": "12ed28aea2259c75",
+  "meshes": {
+   "FlagsMid": "rbxassetid://140469182467482",
+   "Granite": "rbxassetid://88588250372032",
+   "Iron": "rbxassetid://76521174428885",
+   "Lamp204": "rbxassetid://140584626445095",
+   "Lamp228": "rbxassetid://109252068053083",
+   "Lamp252": "rbxassetid://134951608035937",
+   "Lamp276": "rbxassetid://124801835407347",
+   "Mortar": "rbxassetid://122060637218043",
+   "Seaweed": "rbxassetid://71710826139120",
+   "Stone": "rbxassetid://99395708648983",
+   "StoneDark": "rbxassetid://139488810704925",
+   "StoneShade": "rbxassetid://138129939419189",
+   "StoneWet": "rbxassetid://72191769210833"
+  }
+ },
+ "HarbourBuoy": {
+  "assetId": "studio-import",
+  "hash": "beff7ba52ef4aa2a",
+  "meshes": {
+   "Barnacles": "rbxassetid://134044253824899",
+   "Brass": "rbxassetid://119809846328953",
+   "BuoyRed": "rbxassetid://79971826948727",
+   "BuoyWhite": "rbxassetid://125704743135710",
+   "GullGrey": "rbxassetid://125555175033158",
+   "Iron": "rbxassetid://130019758336362",
+   "Lamp": "rbxassetid://96945530268257",
+   "Orange": "rbxassetid://83546797386982",
+   "Rope": "rbxassetid://117446288335953",
+   "Seaweed": "rbxassetid://74173368436830",
+   "White": "rbxassetid://113173007548806"
+  }
+ },
+ "HarbourCargo": {
+  "assetId": "studio-import",
+  "hash": "2a44f18a43a25165",
+  "meshes": {
+   "Canvas": "rbxassetid://86471877137409",
+   "Honey": "rbxassetid://113697121288278",
+   "Iron": "rbxassetid://83554799063139",
+   "Oak": "rbxassetid://126292668798103",
+   "Planks": "rbxassetid://129237806066454",
+   "Red": "rbxassetid://84619683992550",
+   "Rope": "rbxassetid://104266870539937"
+  }
+ },
+ "HarbourCrane": {
+  "assetId": "studio-import",
+  "hash": "1f1057c3d0677ec8",
+  "meshes": {
+   "Brass": "rbxassetid://77264743313748",
+   "Canvas": "rbxassetid://115083482636782",
+   "Honey": "rbxassetid://136866826863140",
+   "Iron": "rbxassetid://80859830285603",
+   "Lamp": "rbxassetid://117822315371408",
+   "Navy": "rbxassetid://130410723159968",
+   "Oak": "rbxassetid://84699848706472",
+   "Planks": "rbxassetid://85135648508057",
+   "Red": "rbxassetid://136501281506222",
+   "Rope": "rbxassetid://125936779522367",
+   "Spars": "rbxassetid://93668696305660"
+  }
+ },
+ "HarbourFishCrates": {
+  "assetId": "studio-import",
+  "hash": "8bdbf070c13deff7",
+  "meshes": {
+   "Fish": "rbxassetid://126544277580348",
+   "GullGrey": "rbxassetid://135206507546146",
+   "Honey": "rbxassetid://85671460233358",
+   "Iron": "rbxassetid://76677107352990",
+   "Orange": "rbxassetid://120931176529860",
+   "Planks": "rbxassetid://95551669233823",
+   "White": "rbxassetid://95523874039158"
+  }
+ },
+ "HarbourFishTable": {
+  "assetId": "studio-import",
+  "hash": "37417dc3368f6954",
+  "meshes": {
+   "Brass": "rbxassetid://109605446606218",
+   "Fish": "rbxassetid://125951120466134",
+   "FlowersPink": "rbxassetid://95772239581701",
+   "Hollow": "rbxassetid://125776573085486",
+   "Honey": "rbxassetid://78443927807086",
+   "Iron": "rbxassetid://71937446822857",
+   "Oak": "rbxassetid://97905601025198",
+   "Orange": "rbxassetid://73597666993440",
+   "Planks": "rbxassetid://119657877241155",
+   "Stripes": "rbxassetid://133425254105163",
+   "White": "rbxassetid://130377059346509"
+  }
+ },
+ "HarbourLamp": {
+  "assetId": "studio-import",
+  "hash": "0e8798920b120245",
+  "meshes": {
+   "Brass": "rbxassetid://88038337373352",
+   "Iron": "rbxassetid://90980782202065",
+   "Lamp": "rbxassetid://103973600319021",
+   "Rope": "rbxassetid://110773971846723",
+   "Stone": "rbxassetid://115136396412567",
+   "StoneShade": "rbxassetid://109690564541457"
+  }
+ },
+ "HarbourLighthouse": {
+  "assetId": "studio-import",
+  "hash": "bfcc13c85a81f110",
+  "meshes": {
+   "Brass": "rbxassetid://124151645415514",
+   "Chimney": "rbxassetid://111318039263955",
+   "FlowersPink": "rbxassetid://108039460920352",
+   "Glass": "rbxassetid://105636665739311",
+   "Hollow": "rbxassetid://78436140478194",
+   "Honey": "rbxassetid://116773906909663",
+   "Iron": "rbxassetid://122810166319479",
+   "Lamp": "rbxassetid://120546873555636",
+   "Leaves": "rbxassetid://107712482621633",
+   "LitWindows": "rbxassetid://120490584407956",
+   "Mortar": "rbxassetid://106214415931929",
+   "Navy": "rbxassetid://122252176007549",
+   "Oak": "rbxassetid://118935303605640",
+   "Red": "rbxassetid://86251603303791",
+   "Redwash": "rbxassetid://120374899516087",
+   "Roof": "rbxassetid://90088728887059",
+   "Rope": "rbxassetid://124432394407416",
+   "Stone": "rbxassetid://103772838936020",
+   "StoneDark": "rbxassetid://136700198807168",
+   "StoneShade": "rbxassetid://116907619979999",
+   "Teal": "rbxassetid://78682325550315",
+   "White": "rbxassetid://112953122638982",
+   "Whitewash": "rbxassetid://112036008507603"
+  }
+ },
+ "HarbourLobsterPots": {
+  "assetId": "studio-import",
+  "hash": "1163d7bd44d2fd31",
+  "meshes": {
+   "Hollow": "rbxassetid://135671307130560",
+   "Net": "rbxassetid://89414371942096",
+   "Orange": "rbxassetid://123089132307583",
+   "PlanksDark": "rbxassetid://97483543982658",
+   "Red": "rbxassetid://106466851841104",
+   "Rope": "rbxassetid://119966612280767",
+   "White": "rbxassetid://131948956717778"
+  }
+ },
+ "HarbourNetRack": {
+  "assetId": "studio-import",
+  "hash": "44a1d070987f2db2",
+  "meshes": {
+   "FlowersPink": "rbxassetid://122022126667781",
+   "Net": "rbxassetid://76132310393891",
+   "Oak": "rbxassetid://104301571466637",
+   "Orange": "rbxassetid://93020246569055",
+   "Posts": "rbxassetid://129939085554775",
+   "Rope": "rbxassetid://103311046463684",
+   "White": "rbxassetid://79502106064333"
+  }
+ },
+ "HarbourPier": {
+  "assetId": "studio-import",
+  "hash": "032a7559c0fe17f9",
+  "meshes": {
+   "Barnacles": "rbxassetid://84604607429457",
+   "Honey": "rbxassetid://86505570612659",
+   "Iron": "rbxassetid://85684408423186",
+   "Lamp": "rbxassetid://135191246525667",
+   "Oak": "rbxassetid://118866531976306",
+   "Planks": "rbxassetid://128014411155708",
+   "PlanksDark": "rbxassetid://109114554312913",
+   "Posts": "rbxassetid://99198981372659",
+   "Rope": "rbxassetid://78963207907590",
+   "Seaweed": "rbxassetid://93830261347415",
+   "WetWood": "rbxassetid://110121724711131"
+  }
+ },
+ "HarbourPierEnd": {
+  "assetId": "studio-import",
+  "hash": "0be09f539d53b320",
+  "meshes": {
+   "Barnacles": "rbxassetid://108321046105691",
+   "Honey": "rbxassetid://110593759811847",
+   "Iron": "rbxassetid://108521588703355",
+   "Lamp": "rbxassetid://127697375023170",
+   "Net": "rbxassetid://111039491084870",
+   "Oak": "rbxassetid://122957437413206",
+   "Orange": "rbxassetid://115543763386441",
+   "Planks": "rbxassetid://117446071024470",
+   "PlanksDark": "rbxassetid://125440410325064",
+   "Posts": "rbxassetid://100417327685047",
+   "Red": "rbxassetid://99721878933720",
+   "Rope": "rbxassetid://76926597253414",
+   "Seaweed": "rbxassetid://129889467951242",
+   "WetWood": "rbxassetid://98669109195219",
+   "White": "rbxassetid://93394480150568"
+  }
+ },
+ "HarbourQuayEast": {
+  "assetId": "studio-import",
+  "hash": "901491754bc2e291",
+  "meshes": {
+   "Barnacles": "rbxassetid://82957046368743",
+   "FlagsMid": "rbxassetid://100776162354762",
+   "FlowersPink": "rbxassetid://111164819895655",
+   "FlowersYellow": "rbxassetid://92469404420703",
+   "Granite": "rbxassetid://126745585687567",
+   "Grass": "rbxassetid://70433050838171",
+   "Hollow": "rbxassetid://101304680930876",
+   "Iron": "rbxassetid://79378211810253",
+   "Leaves": "rbxassetid://89600757665733",
+   "LeavesDark": "rbxassetid://78406508144611",
+   "LeavesLight": "rbxassetid://108460965877551",
+   "Mortar": "rbxassetid://122441182983237",
+   "Planks": "rbxassetid://134440816932144",
+   "Rope": "rbxassetid://104836933420085",
+   "Rust": "rbxassetid://127536224090860",
+   "Seaweed": "rbxassetid://111841266051695",
+   "Stone": "rbxassetid://130731319857465",
+   "StoneDark": "rbxassetid://94961610066021",
+   "StoneShade": "rbxassetid://112556456041425",
+   "StoneWet": "rbxassetid://125571294047234",
+   "YardLamps": "rbxassetid://113031153106156"
+  }
+ },
+ "HarbourQuayMid": {
+  "assetId": "studio-import",
+  "hash": "e27746b8db94983a",
+  "meshes": {
+   "Brass": "rbxassetid://117340329755257",
+   "Cream": "rbxassetid://95698421444385",
+   "FlagsMid": "rbxassetid://109091605675632",
+   "Granite": "rbxassetid://138373886278234",
+   "Hollow": "rbxassetid://89883777548182",
+   "Iron": "rbxassetid://72843916407719",
+   "Leaves": "rbxassetid://139628809506778",
+   "LeavesDark": "rbxassetid://73742624428317",
+   "Mortar": "rbxassetid://93377636579731",
+   "Rope": "rbxassetid://131074568212189",
+   "Rust": "rbxassetid://88076406104850",
+   "Seaweed": "rbxassetid://117053567230603",
+   "Stone": "rbxassetid://103068932731906",
+   "StoneDark": "rbxassetid://124599473627690",
+   "StoneShade": "rbxassetid://104184265992501",
+   "StoneWet": "rbxassetid://89305980560430",
+   "Tiles": "rbxassetid://115273025241035"
+  }
+ },
+ "HarbourQuayWest": {
+  "assetId": "studio-import",
+  "hash": "764f78fe76a3debc",
+  "meshes": {
+   "Barnacles": "rbxassetid://84903458430464",
+   "FlagsMid": "rbxassetid://79016093798955",
+   "FlowersPink": "rbxassetid://137701264988243",
+   "FlowersYellow": "rbxassetid://125316078194590",
+   "Granite": "rbxassetid://127664633224282",
+   "Grass": "rbxassetid://127432927238814",
+   "Hollow": "rbxassetid://98125189837197",
+   "Iron": "rbxassetid://123171766054972",
+   "Leaves": "rbxassetid://89281330846017",
+   "LeavesDark": "rbxassetid://71012564386646",
+   "LeavesLight": "rbxassetid://96819269052916",
+   "Mortar": "rbxassetid://83962874837102",
+   "Planks": "rbxassetid://126628350821875",
+   "Rope": "rbxassetid://135169504064588",
+   "Rust": "rbxassetid://124739719633402",
+   "Seaweed": "rbxassetid://117861785330029",
+   "Stone": "rbxassetid://77967468402072",
+   "StoneDark": "rbxassetid://122497020996301",
+   "StoneShade": "rbxassetid://95793179478428",
+   "StoneWet": "rbxassetid://120487024489410",
+   "YardLamps": "rbxassetid://135401395792397"
+  }
+ },
+ "HarbourRopeCoil": {
+  "assetId": "studio-import",
+  "hash": "05c4a26fd2fd2e0c",
+  "meshes": {
+   "Lashings": "rbxassetid://97135688209728",
+   "Rope": "rbxassetid://73791994491569"
+  }
+ },
+ "HarbourRowBoat": {
+  "assetId": "studio-import",
+  "hash": "0287307eb6ba7a17",
+  "meshes": {
+   "Honey": "rbxassetid://105102714248196",
+   "Hull": "rbxassetid://114779079633781",
+   "Iron": "rbxassetid://115648269888577",
+   "Net": "rbxassetid://113750849922580",
+   "Oak": "rbxassetid://105350310684766",
+   "Orange": "rbxassetid://86861763482644",
+   "Planks": "rbxassetid://88339908201801",
+   "Rope": "rbxassetid://92055018163116",
+   "Spars": "rbxassetid://77681926708678",
+   "White": "rbxassetid://137852616958199"
+  }
+ },
+ "HarbourShip": {
+  "assetId": "studio-import",
+  "hash": "63954f980e3f3c1b",
+  "meshes": {
+   "Band": "rbxassetid://74677695780493",
+   "Canvas": "rbxassetid://82919114248571",
+   "Deck": "rbxassetid://128824160254518",
+   "Gold": "rbxassetid://74601638332989",
+   "Hollow": "rbxassetid://138647437521983",
+   "Honey": "rbxassetid://106115562997716",
+   "Hull": "rbxassetid://129207507025062",
+   "Iron": "rbxassetid://129467727886932",
+   "Lanterns": "rbxassetid://110462575815337",
+   "Lids": "rbxassetid://127039144180717",
+   "LitWindows": "rbxassetid://92244731100731",
+   "Oak": "rbxassetid://130740406961613",
+   "Patches": "rbxassetid://105934064694098",
+   "Red": "rbxassetid://89565448398927",
+   "Rigging": "rbxassetid://140009650349897",
+   "Spars": "rbxassetid://85596817315112",
+   "Teal": "rbxassetid://130004055145628"
+  }
+ },
+ "HarbourSign": {
+  "assetId": "studio-import",
+  "hash": "10ce62bbb27b2284",
+  "meshes": {
+   "Board": "rbxassetid://122881250236197",
+   "Brass": "rbxassetid://79149117412348",
+   "Iron": "rbxassetid://75695305995186",
+   "Lamp": "rbxassetid://71093212062150",
+   "Leaves": "rbxassetid://113846978784365",
+   "Oak": "rbxassetid://101678120989744",
+   "Orange": "rbxassetid://125463661073787",
+   "Rope": "rbxassetid://105191792925139",
+   "StoneShade": "rbxassetid://93694395571650",
+   "White": "rbxassetid://96442316389174"
+  }
+ },
+ "HarbourSloop": {
+  "assetId": "studio-import",
+  "hash": "458c79a20d4a6f47",
+  "meshes": {
+   "Deck": "rbxassetid://71528239751745",
+   "Fish": "rbxassetid://80302675739351",
+   "FlowersYellow": "rbxassetid://94372323812548",
+   "Honey": "rbxassetid://105435491612562",
+   "Hull": "rbxassetid://75688826843136",
+   "HullLow": "rbxassetid://91777992937898",
+   "Iron": "rbxassetid://124393584926523",
+   "LitWindows": "rbxassetid://104289530991564",
+   "Net": "rbxassetid://126837746330039",
+   "Oak": "rbxassetid://101517049292754",
+   "Orange": "rbxassetid://93980069972175",
+   "Patch": "rbxassetid://84115424968492",
+   "Planks": "rbxassetid://79843435177238",
+   "Red": "rbxassetid://129596638713039",
+   "Rigging": "rbxassetid://132725180471437",
+   "Rope": "rbxassetid://130486551731591",
+   "Sail": "rbxassetid://107263856254989",
+   "Spars": "rbxassetid://72603082561542",
+   "White": "rbxassetid://90269007221635"
+  }
+ },
+ "HarbourSteps": {
+  "assetId": "studio-import",
+  "hash": "9e58f9b061f3ad31",
+  "meshes": {
+   "Brass": "rbxassetid://117640888977336",
+   "Cream": "rbxassetid://139586295403419",
+   "FlowersPink": "rbxassetid://84893121768721",
+   "FlowersYellow": "rbxassetid://76368010782020",
+   "Iron": "rbxassetid://136842156815500",
+   "LampsLow": "rbxassetid://110503789573693",
+   "LampsMid": "rbxassetid://95801487145999",
+   "LampsTop": "rbxassetid://84909012788176",
+   "Leaves": "rbxassetid://119109060303032",
+   "LeavesDark": "rbxassetid://112598773607314",
+   "LeavesLight": "rbxassetid://104119034146484",
+   "Mortar": "rbxassetid://116297644237215",
+   "Risers": "rbxassetid://120201674527861",
+   "Stone": "rbxassetid://137626919971851",
+   "StoneDark": "rbxassetid://95602751035940",
+   "StoneShade": "rbxassetid://104558028361956",
+   "Tiles": "rbxassetid://119966123151450"
+  }
+ },
+ "HarbourTerraceEast": {
+  "assetId": "studio-import",
+  "hash": "a119fcd5ddbed50c",
+  "meshes": {
+   "FlagsMid": "rbxassetid://92311505847185",
+   "FlowersPink": "rbxassetid://75185884843535",
+   "FlowersYellow": "rbxassetid://108246329847662",
+   "Grass": "rbxassetid://118423283311113",
+   "Hollow": "rbxassetid://102556336080812",
+   "Iron": "rbxassetid://115415556381757",
+   "LampsLower": "rbxassetid://87019421335236",
+   "LampsUpper": "rbxassetid://102724770433454",
+   "Leaves": "rbxassetid://79431849001021",
+   "LeavesDark": "rbxassetid://116749491467516",
+   "LeavesLight": "rbxassetid://78962896186394",
+   "Mortar": "rbxassetid://117177880499540",
+   "Oak": "rbxassetid://137742976018281",
+   "Planks": "rbxassetid://94443361374755",
+   "Pots": "rbxassetid://128489103643593",
+   "Red": "rbxassetid://76888235223994",
+   "Rope": "rbxassetid://126084308107000",
+   "Soil": "rbxassetid://104946990388747",
+   "Stone": "rbxassetid://135309695934020",
+   "StoneDark": "rbxassetid://103213770855451",
+   "StoneShade": "rbxassetid://101812675295757"
+  }
+ },
+ "HarbourTerraceWest": {
+  "assetId": "studio-import",
+  "hash": "ca0bd801073d00a3",
+  "meshes": {
+   "FlagsMid": "rbxassetid://102493901449950",
+   "FlowersPink": "rbxassetid://126725650618150",
+   "FlowersYellow": "rbxassetid://116131820148599",
+   "Grass": "rbxassetid://95791215236010",
+   "Hollow": "rbxassetid://127091686831672",
+   "Iron": "rbxassetid://95937107933546",
+   "LampsLower": "rbxassetid://95670537914693",
+   "LampsUpper": "rbxassetid://93214147117574",
+   "Leaves": "rbxassetid://94289248629214",
+   "LeavesDark": "rbxassetid://118873604289225",
+   "LeavesLight": "rbxassetid://81845583653704",
+   "Mortar": "rbxassetid://114847438695215",
+   "Oak": "rbxassetid://107460373756371",
+   "Planks": "rbxassetid://70676387331375",
+   "Pots": "rbxassetid://109911532799906",
+   "Red": "rbxassetid://118056432717587",
+   "Rope": "rbxassetid://132422679934988",
+   "Soil": "rbxassetid://136323948193451",
+   "Stone": "rbxassetid://122701309127987",
+   "StoneDark": "rbxassetid://80709679767691",
+   "StoneShade": "rbxassetid://127506975279754"
   }
  },
  "HollowArch": {
@@ -1415,6 +1917,219 @@
    "Soil": "rbxassetid://120315508503459",
    "Stone": "rbxassetid://123979628716497",
    "StoneDark": "rbxassetid://110587126051898"
+  }
+ },
+ "HubAppraiser": {
+  "assetId": "studio-import",
+  "hash": "56d07211c22b9d1a",
+  "meshes": {
+   "Brass": "rbxassetid://116081584983171",
+   "Clear": "rbxassetid://81695202431946",
+   "Cream": "rbxassetid://71534792859179",
+   "Crimson": "rbxassetid://126214900501143",
+   "GlowIn": "rbxassetid://120359689447989",
+   "GlowOut": "rbxassetid://94101794780573",
+   "Honey": "rbxassetid://131172561018452",
+   "Iron": "rbxassetid://136097362589682",
+   "Leaf": "rbxassetid://106394738572144",
+   "Limestone": "rbxassetid://78239136256975",
+   "Lit": "rbxassetid://120251123295996",
+   "Marble": "rbxassetid://122778049674640",
+   "MarbleNavy": "rbxassetid://124662758038325",
+   "Navy": "rbxassetid://119056583995421",
+   "NavyDark": "rbxassetid://128725431882548",
+   "Oak": "rbxassetid://115896011478429",
+   "Plaster": "rbxassetid://117076174851816",
+   "Shade": "rbxassetid://100979652599373",
+   "Slate": "rbxassetid://92711194602417",
+   "SlateDark": "rbxassetid://112217689596520",
+   "Teal": "rbxassetid://103948728357905",
+   "Velvet": "rbxassetid://112085616084420",
+   "Violet": "rbxassetid://137699433951601"
+  }
+ },
+ "HubForge": {
+  "assetId": "studio-import",
+  "hash": "1314ecb0ced643d5",
+  "meshes": {
+   "Brass": "rbxassetid://140024575711391",
+   "Brick": "rbxassetid://121991132681895",
+   "BrickDark": "rbxassetid://95918143089623",
+   "Char": "rbxassetid://89219121602504",
+   "Clear": "rbxassetid://136629575003333",
+   "Cream": "rbxassetid://101471216374929",
+   "Dark": "rbxassetid://111763675942391",
+   "DarkStone": "rbxassetid://75859443004814",
+   "Embers": "rbxassetid://130296595675045",
+   "Flags": "rbxassetid://132112490207600",
+   "Glass": "rbxassetid://118871176347718",
+   "GlowOut": "rbxassetid://104250523145054",
+   "Honey": "rbxassetid://127191480103681",
+   "Iron": "rbxassetid://119513591774934",
+   "Leaf": "rbxassetid://135571938554830",
+   "Leather": "rbxassetid://109540920280857",
+   "Limestone": "rbxassetid://130439481851819",
+   "Lit": "rbxassetid://131899459308860",
+   "Oak": "rbxassetid://103871212772887",
+   "Plaster": "rbxassetid://73978656908864",
+   "Red": "rbxassetid://119518112118600",
+   "Roof": "rbxassetid://92454497099583",
+   "RoofDark": "rbxassetid://117735176311635",
+   "RoofLight": "rbxassetid://94874694883092",
+   "Shade": "rbxassetid://139309313132678",
+   "Steel": "rbxassetid://96646006741035"
+  }
+ },
+ "HubHouseBaker": {
+  "assetId": "studio-import",
+  "hash": "41ebb29f0ff99672",
+  "meshes": {
+   "Brass": "rbxassetid://137054693761805",
+   "Bread": "rbxassetid://122618751843438",
+   "Brick": "rbxassetid://103217347362902",
+   "Clear": "rbxassetid://84541449535477",
+   "Cream": "rbxassetid://79446539220678",
+   "Dark": "rbxassetid://106852213668813",
+   "DarkStone": "rbxassetid://107768970094829",
+   "Glass": "rbxassetid://130919049069604",
+   "Glow": "rbxassetid://127103660622640",
+   "Honey": "rbxassetid://87479423638978",
+   "Iron": "rbxassetid://101868175430997",
+   "Leaf": "rbxassetid://132532673073259",
+   "LeafDark": "rbxassetid://119744553275073",
+   "Limestone": "rbxassetid://75711860750154",
+   "Lit": "rbxassetid://103388886813922",
+   "Oak": "rbxassetid://124395508875284",
+   "Pink": "rbxassetid://90272156935447",
+   "Plaster": "rbxassetid://108942663404342",
+   "Red": "rbxassetid://118905708393522",
+   "Roof": "rbxassetid://128079748094996",
+   "Shade": "rbxassetid://77994316202168",
+   "Shutters": "rbxassetid://135412434266532",
+   "Slate": "rbxassetid://105077889363918",
+   "SlateDark": "rbxassetid://70904677244718"
+  }
+ },
+ "HubHouseCobbler": {
+  "assetId": "studio-import",
+  "hash": "524bfde8fd702620",
+  "meshes": {
+   "Brass": "rbxassetid://87475535000066",
+   "Brick": "rbxassetid://119173777011328",
+   "Clear": "rbxassetid://84541449535477",
+   "Cream": "rbxassetid://77459285962751",
+   "Dark": "rbxassetid://98450302839578",
+   "DarkStone": "rbxassetid://112110817397160",
+   "Glass": "rbxassetid://83593329204577",
+   "Glow": "rbxassetid://127103660622640",
+   "Honey": "rbxassetid://93754366175548",
+   "Iron": "rbxassetid://88416193876140",
+   "Leaf": "rbxassetid://124851005635438",
+   "LeafDark": "rbxassetid://89765823354579",
+   "Leather": "rbxassetid://92605151244730",
+   "Limestone": "rbxassetid://102896015994396",
+   "Lit": "rbxassetid://87488267213257",
+   "NavyCloth": "rbxassetid://83331664370894",
+   "Oak": "rbxassetid://86155773576407",
+   "Plaster": "rbxassetid://108942663404342",
+   "Red": "rbxassetid://122689065486954",
+   "Roof": "rbxassetid://130565509309440",
+   "Shade": "rbxassetid://95587334173001",
+   "Shutters": "rbxassetid://70912428111783",
+   "Slate": "rbxassetid://96726108669622",
+   "SlateDark": "rbxassetid://118499678498039",
+   "Yellow": "rbxassetid://109409720859908"
+  }
+ },
+ "HubHouseFlorist": {
+  "assetId": "studio-import",
+  "hash": "68a6caf67b55186d",
+  "meshes": {
+   "Awning": "rbxassetid://95844742098577",
+   "Brass": "rbxassetid://137054693761805",
+   "Brick": "rbxassetid://119173777011328",
+   "Clear": "rbxassetid://84541449535477",
+   "Cream": "rbxassetid://87893342439863",
+   "Dark": "rbxassetid://116806515099802",
+   "DarkStone": "rbxassetid://108935513082244",
+   "Glass": "rbxassetid://102887352713209",
+   "Glow": "rbxassetid://127103660622640",
+   "Honey": "rbxassetid://72571830348056",
+   "Iron": "rbxassetid://119206260987122",
+   "Leaf": "rbxassetid://101102557375263",
+   "LeafDark": "rbxassetid://135867472916728",
+   "Limestone": "rbxassetid://96449784956060",
+   "Lit": "rbxassetid://88337718154482",
+   "Oak": "rbxassetid://135624522729798",
+   "Pink": "rbxassetid://114335208259096",
+   "Plaster": "rbxassetid://108942663404342",
+   "Red": "rbxassetid://87602209622748",
+   "Roof": "rbxassetid://124023561838405",
+   "Shade": "rbxassetid://96779676185555",
+   "Shutters": "rbxassetid://70855993177427",
+   "Slate": "rbxassetid://139243189738364",
+   "SlateDark": "rbxassetid://71928705589611",
+   "Violet": "rbxassetid://122701932636461",
+   "Yellow": "rbxassetid://95088229456826"
+  }
+ },
+ "HubPortal": {
+  "assetId": "studio-import",
+  "hash": "f6ccf4c2caa67cba",
+  "meshes": {
+   "Brass": "rbxassetid://126489636148222",
+   "Cream": "rbxassetid://86486703754075",
+   "Dark": "rbxassetid://90854424849029",
+   "DarkStone": "rbxassetid://72452834996903",
+   "Flags": "rbxassetid://105416805600702",
+   "FlameCore": "rbxassetid://103441725606980",
+   "Flames": "rbxassetid://107333187241126",
+   "Iron": "rbxassetid://77504602467107",
+   "Leaf": "rbxassetid://81016893433873",
+   "LeafDark": "rbxassetid://73272064658183",
+   "Limestone": "rbxassetid://92069166746038",
+   "Oak": "rbxassetid://86061141309932",
+   "Pink": "rbxassetid://97454236444256",
+   "Runes": "rbxassetid://128837733847574",
+   "Shade": "rbxassetid://135050973690053",
+   "Swirl": "rbxassetid://90309076450546",
+   "SwirlArms": "rbxassetid://112565180205401",
+   "Violet": "rbxassetid://80228659367410",
+   "White": "rbxassetid://130657374353903",
+   "Yellow": "rbxassetid://134949447540452"
+  }
+ },
+ "HubShop": {
+  "assetId": "studio-import",
+  "hash": "4eaeec2559a38618",
+  "meshes": {
+   "Brass": "rbxassetid://100341127364694",
+   "Brick": "rbxassetid://137379263803143",
+   "Clear": "rbxassetid://134789299936846",
+   "Cream": "rbxassetid://140639224002443",
+   "Dark": "rbxassetid://97216405933611",
+   "DarkStone": "rbxassetid://132901940112553",
+   "Glass": "rbxassetid://139036263315059",
+   "GlowIn": "rbxassetid://86085069883792",
+   "GlowOut": "rbxassetid://117931663508560",
+   "Honey": "rbxassetid://109246905428455",
+   "Iron": "rbxassetid://82659270388947",
+   "Leaf": "rbxassetid://109215695009798",
+   "LeafDark": "rbxassetid://91904385929578",
+   "Limestone": "rbxassetid://92615545931299",
+   "Lit": "rbxassetid://85129313910392",
+   "Oak": "rbxassetid://98608952196180",
+   "Plaster": "rbxassetid://110101411779292",
+   "Red": "rbxassetid://114266795410856",
+   "Roof": "rbxassetid://128739182532587",
+   "RoofDark": "rbxassetid://116637489694343",
+   "RoofLight": "rbxassetid://127317593159474",
+   "Rope": "rbxassetid://105695936014388",
+   "Shade": "rbxassetid://111442616006902",
+   "Steel": "rbxassetid://97045890265067",
+   "Teal": "rbxassetid://116586442472199",
+   "Violet": "rbxassetid://99153243979636",
+   "Yellow": "rbxassetid://119391293916566"
   }
  },
  "HubTerrain_0_0": {
@@ -1903,6 +2618,34 @@
    "Sand": "rbxassetid://79720394598107"
   }
  },
+ "HubWarehouse": {
+  "assetId": "studio-import",
+  "hash": "e9595b71bc4a7bb5",
+  "meshes": {
+   "Cream": "rbxassetid://106477615288100",
+   "Dark": "rbxassetid://101062172907944",
+   "DarkStone": "rbxassetid://93224443868875",
+   "Flags": "rbxassetid://70957971672152",
+   "Glass": "rbxassetid://86601134961045",
+   "Glow": "rbxassetid://101613270353070",
+   "Honey": "rbxassetid://81029271204875",
+   "Iron": "rbxassetid://79300606321189",
+   "Lit": "rbxassetid://112175477771311",
+   "Net": "rbxassetid://118950678611927",
+   "Oak": "rbxassetid://133545114526306",
+   "Red": "rbxassetid://70856226294198",
+   "Rope": "rbxassetid://108902981595540",
+   "Slate": "rbxassetid://118423710950228",
+   "SlateDark": "rbxassetid://128009528787935",
+   "SlateLight": "rbxassetid://101127543822440",
+   "Tarred": "rbxassetid://89322439186893",
+   "TarredDark": "rbxassetid://102818657616919",
+   "Teal": "rbxassetid://91413196945526",
+   "Weathered": "rbxassetid://108713510186404",
+   "White": "rbxassetid://133547882915831",
+   "Yellow": "rbxassetid://132341364542260"
+  }
+ },
  "IronBoots_LeftFoot": {
   "assetId": "studio-import",
   "hash": "520752a67e5bb6f7",
@@ -2029,11 +2772,13 @@
  },
  "IronSword": {
   "assetId": "studio-import",
-  "hash": "3cc7683c3a77d98b",
+  "hash": "9e3899978057f914",
   "meshes": {
-   "Blade": "rbxassetid://123386840385936",
-   "Grip": "rbxassetid://116968229325599",
-   "Guard": "rbxassetid://94875988351474"
+   "Accent": "rbxassetid://104383473727893",
+   "Blade": "rbxassetid://78412917409298",
+   "Fuller": "rbxassetid://116328877152638",
+   "Grip": "rbxassetid://82318399779470",
+   "Hilt": "rbxassetid://138239706065527"
   }
  },
  "KingSlime_Body": {
@@ -2200,13 +2945,52 @@
  },
  "MeadowCleaver": {
   "assetId": "studio-import",
-  "hash": "2143ead7dc41d252",
+  "hash": "1e4cc8f4739937d9",
   "meshes": {
-   "Blade": "rbxassetid://77723836174828",
-   "Edge": "rbxassetid://74170149787675",
-   "Handle": "rbxassetid://104490856070850",
-   "Rivets": "rbxassetid://97596818042789",
-   "Spine": "rbxassetid://112334021966070"
+   "Accent": "rbxassetid://97525153316493",
+   "Blade": "rbxassetid://127898504138087",
+   "Gel": "rbxassetid://94115718762205",
+   "Grip": "rbxassetid://79633880904323",
+   "HonedEdge": "rbxassetid://86542602159122",
+   "Leaf": "rbxassetid://139384936266228"
+  }
+ },
+ "MeadowSplitter": {
+  "assetId": "studio-import",
+  "hash": "8bcf7235595736cf",
+  "meshes": {
+   "Accent": "rbxassetid://71409656947759",
+   "Blade": "rbxassetid://134701534161464",
+   "Gel": "rbxassetid://133285304768321",
+   "Grip": "rbxassetid://114278792572680",
+   "Haft": "rbxassetid://85177449951895",
+   "HonedEdge": "rbxassetid://77901173283411",
+   "Leaves": "rbxassetid://76530678456648"
+  }
+ },
+ "MeadowguardShield": {
+  "assetId": "studio-import",
+  "hash": "bcacd2a829897517",
+  "meshes": {
+   "Accent": "rbxassetid://116020558208748",
+   "Enamel": "rbxassetid://114956082392516",
+   "Face": "rbxassetid://116664566855792",
+   "Field": "rbxassetid://133840852565447",
+   "Gel": "rbxassetid://109060722936316",
+   "Straps": "rbxassetid://75591930605132",
+   "Trim": "rbxassetid://139114985299690"
+  }
+ },
+ "MeadowguardSword": {
+  "assetId": "studio-import",
+  "hash": "7e5d3f36a8097f27",
+  "meshes": {
+   "Accent": "rbxassetid://114702517644150",
+   "Blade": "rbxassetid://80245988488960",
+   "Enamel": "rbxassetid://89317221748015",
+   "Gel": "rbxassetid://112647224897873",
+   "Grip": "rbxassetid://104906881472506",
+   "Hilt": "rbxassetid://94228804778994"
   }
  },
  "Mendcap_Body": {
@@ -2268,6 +3052,505 @@
    "Cone": "rbxassetid://74773695290218"
   }
  },
+ "PlazaBalustrade": {
+  "assetId": "studio-import",
+  "hash": "27dcd1267900d019",
+  "meshes": {
+   "Flowers": "rbxassetid://139624744126597",
+   "Hearts": "rbxassetid://74710061738502",
+   "Leaf": "rbxassetid://129316734449804",
+   "Soil": "rbxassetid://121420747745400",
+   "Stone": "rbxassetid://103406915892099",
+   "StoneShade": "rbxassetid://110665383079694"
+  }
+ },
+ "PlazaBannerPole": {
+  "assetId": "studio-import",
+  "hash": "77bd78c168f6897c",
+  "meshes": {
+   "Cloth": "rbxassetid://93396856442774",
+   "ClothTrim": "rbxassetid://120061981102756",
+   "Gold": "rbxassetid://88944137634563",
+   "Iron": "rbxassetid://106894606137343",
+   "Stone": "rbxassetid://94207413702375",
+   "StoneShade": "rbxassetid://124346642901635"
+  }
+ },
+ "PlazaBarrels": {
+  "assetId": "studio-import",
+  "hash": "7c55875e0efb7f02",
+  "meshes": {
+   "Apples": "rbxassetid://123117436669301",
+   "Chocks": "rbxassetid://77194942921506",
+   "Hoops": "rbxassetid://93341118729467",
+   "Leaf": "rbxassetid://120342286609142",
+   "Staves": "rbxassetid://130777614655319",
+   "StavesOld": "rbxassetid://127629680167117"
+  }
+ },
+ "PlazaBedA": {
+  "assetId": "studio-import",
+  "hash": "a39741dd7e9ce709",
+  "meshes": {
+   "Bark": "rbxassetid://132272207910190",
+   "Extra": "rbxassetid://74536601461595",
+   "Gold": "rbxassetid://87895804191484",
+   "Leaf": "rbxassetid://102813973253811",
+   "LeafDark": "rbxassetid://89035911245588",
+   "LeafLight": "rbxassetid://112671804489353",
+   "Pale": "rbxassetid://124073167159901",
+   "Pink": "rbxassetid://76526022050700",
+   "Railing": "rbxassetid://124066172091533",
+   "Soil": "rbxassetid://137373161961835",
+   "Trim": "rbxassetid://77317849017342",
+   "Walls": "rbxassetid://103723098689002",
+   "White": "rbxassetid://89451162579348",
+   "Yellow": "rbxassetid://72207369520480"
+  }
+ },
+ "PlazaBedB": {
+  "assetId": "studio-import",
+  "hash": "9f267c04a252f89e",
+  "meshes": {
+   "Bark": "rbxassetid://117690553924579",
+   "Bird": "rbxassetid://99473076869431",
+   "Extra": "rbxassetid://140428599300942",
+   "Gold": "rbxassetid://87895804191484",
+   "Leaf": "rbxassetid://102471740620001",
+   "LeafDark": "rbxassetid://75738812138342",
+   "LeafLight": "rbxassetid://125941236519325",
+   "Pink": "rbxassetid://128256364751819",
+   "Railing": "rbxassetid://124066172091533",
+   "Soil": "rbxassetid://137373161961835",
+   "Trim": "rbxassetid://77893078866167",
+   "Walls": "rbxassetid://126546135587729",
+   "Water": "rbxassetid://83756451357488",
+   "White": "rbxassetid://93583620157918",
+   "Yellow": "rbxassetid://100329159425975"
+  }
+ },
+ "PlazaBench": {
+  "assetId": "studio-import",
+  "hash": "a3f6ec9c04c74023",
+  "meshes": {
+   "Gold": "rbxassetid://73485183227687",
+   "Iron": "rbxassetid://88882341034113",
+   "Slats": "rbxassetid://97834799525120"
+  }
+ },
+ "PlazaCentre": {
+  "assetId": "studio-import",
+  "hash": "4f88505bc9f6b79c",
+  "meshes": {
+   "Dark": "rbxassetid://139390169525657",
+   "Gold": "rbxassetid://112413989599529",
+   "Green": "rbxassetid://108970958632283",
+   "Joints": "rbxassetid://84323337885579",
+   "Lime": "rbxassetid://138279644346611",
+   "Navy": "rbxassetid://75288601888349",
+   "Red": "rbxassetid://108406544173353",
+   "Runes": "rbxassetid://94192692043241",
+   "Shade": "rbxassetid://98327775869483",
+   "Teal": "rbxassetid://83171564851188"
+  }
+ },
+ "PlazaCrates": {
+  "assetId": "studio-import",
+  "hash": "b9c5cf12b7a27c62",
+  "meshes": {
+   "Battens": "rbxassetid://112550499902164",
+   "Boards": "rbxassetid://126063218625851",
+   "Bottles": "rbxassetid://89410454930948",
+   "Corks": "rbxassetid://127947836910363",
+   "Iron": "rbxassetid://131018261059167",
+   "Stencils": "rbxassetid://118544281165701",
+   "Straw": "rbxassetid://102222160377633"
+  }
+ },
+ "PlazaDummyMushroom": {
+  "assetId": "studio-import",
+  "hash": "be1776a8e600635a",
+  "meshes": {
+   "Base": "rbxassetid://74560211644536",
+   "Cap": "rbxassetid://137952348241789",
+   "Dark": "rbxassetid://127254550182601",
+   "Gold": "rbxassetid://111608076655364",
+   "Iron": "rbxassetid://136601384648322",
+   "Patches": "rbxassetid://105811711471004",
+   "Post": "rbxassetid://130567747743007",
+   "Red": "rbxassetid://87103897705217",
+   "Rope": "rbxassetid://111629766310756",
+   "Sacking": "rbxassetid://113592637934340",
+   "Straw": "rbxassetid://136570057432912",
+   "Vest": "rbxassetid://72391146642256",
+   "White": "rbxassetid://74500546503062"
+  }
+ },
+ "PlazaDummyPirate": {
+  "assetId": "studio-import",
+  "hash": "7b4c2c7c33df089e",
+  "meshes": {
+   "Base": "rbxassetid://129362354807303",
+   "Beard": "rbxassetid://82208380334227",
+   "Coat": "rbxassetid://120174981234678",
+   "Dark": "rbxassetid://79395190157037",
+   "Gold": "rbxassetid://119038470674327",
+   "Iron": "rbxassetid://118045264470557",
+   "Post": "rbxassetid://130567747743007",
+   "Red": "rbxassetid://82506321942656",
+   "Rope": "rbxassetid://94528906196271",
+   "Sacking": "rbxassetid://95420894104317",
+   "Straw": "rbxassetid://91753419034351",
+   "Sword": "rbxassetid://113899474605308",
+   "White": "rbxassetid://138195863580523"
+  }
+ },
+ "PlazaDummySlime": {
+  "assetId": "studio-import",
+  "hash": "db886cfd11ed14f9",
+  "meshes": {
+   "Arrows": "rbxassetid://105130446003562",
+   "Base": "rbxassetid://127609129002467",
+   "Cheeks": "rbxassetid://124226946290116",
+   "Cloth": "rbxassetid://87494137988596",
+   "Iron": "rbxassetid://136601384648322",
+   "Patches": "rbxassetid://119666055914816",
+   "Post": "rbxassetid://130567747743007",
+   "Red": "rbxassetid://101522291022081",
+   "Rope": "rbxassetid://112743998605974",
+   "Stitches": "rbxassetid://85910681587474",
+   "Straw": "rbxassetid://107361056939462",
+   "White": "rbxassetid://85032953144897"
+  }
+ },
+ "PlazaHandCart": {
+  "assetId": "studio-import",
+  "hash": "fdbefdc3c7ebefb3",
+  "meshes": {
+   "Boards": "rbxassetid://88484334469956",
+   "Frame": "rbxassetid://126963440639455",
+   "Iron": "rbxassetid://101327072778057",
+   "Leaf": "rbxassetid://129849104364031",
+   "Pink": "rbxassetid://72192558844057",
+   "Pots": "rbxassetid://137727394548233",
+   "Violet": "rbxassetid://132242870305357",
+   "Yellow": "rbxassetid://103158395748473"
+  }
+ },
+ "PlazaHayCart": {
+  "assetId": "studio-import",
+  "hash": "9b66e77c07aebb53",
+  "meshes": {
+   "Boards": "rbxassetid://137122284618761",
+   "Frame": "rbxassetid://101082724029524",
+   "Hay": "rbxassetid://83896834294169",
+   "HayDark": "rbxassetid://136057127567861",
+   "Iron": "rbxassetid://72329801563752"
+  }
+ },
+ "PlazaHedge": {
+  "assetId": "studio-import",
+  "hash": "735bfea3b630d7d5",
+  "meshes": {
+   "Flowers": "rbxassetid://82363245527182",
+   "Leaf": "rbxassetid://100942999622801",
+   "LeafDark": "rbxassetid://76460581059434",
+   "Stone": "rbxassetid://113006478564135",
+   "StoneShade": "rbxassetid://98780144392894"
+  }
+ },
+ "PlazaLamp": {
+  "assetId": "studio-import",
+  "hash": "e1c97064177e650a",
+  "meshes": {
+   "Glow": "rbxassetid://102758794277618",
+   "Gold": "rbxassetid://82267967843871",
+   "Iron": "rbxassetid://120666326670790",
+   "Stone": "rbxassetid://94207413702375",
+   "StoneShade": "rbxassetid://124346642901635"
+  }
+ },
+ "PlazaLampSmall": {
+  "assetId": "studio-import",
+  "hash": "8e9b072dc3fc89e9",
+  "meshes": {
+   "Flowers": "rbxassetid://130247121890302",
+   "Glow": "rbxassetid://131742307695846",
+   "Gold": "rbxassetid://108985535655715",
+   "Iron": "rbxassetid://96842036862241",
+   "Leaf": "rbxassetid://117587009576246",
+   "Stone": "rbxassetid://85510170935459",
+   "StoneShade": "rbxassetid://105412555442954"
+  }
+ },
+ "PlazaLaundry1": {
+  "assetId": "studio-import",
+  "hash": "de0477d528de6aa4",
+  "meshes": {
+   "Cloth": "rbxassetid://99409762837966",
+   "Pegs": "rbxassetid://140054300161624",
+   "Stripes": "rbxassetid://79724401263716"
+  }
+ },
+ "PlazaLaundry2": {
+  "assetId": "studio-import",
+  "hash": "7b1e3e1f93ce6060",
+  "meshes": {
+   "Cloth": "rbxassetid://104380734430668",
+   "Patch": "rbxassetid://113024588904632",
+   "Pegs": "rbxassetid://78690485742973",
+   "Socks": "rbxassetid://109559393554021"
+  }
+ },
+ "PlazaLaundry3": {
+  "assetId": "studio-import",
+  "hash": "24e2a76c722de3e6",
+  "meshes": {
+   "Border": "rbxassetid://129737498223299",
+   "Cloth": "rbxassetid://125222538564658",
+   "Pegs": "rbxassetid://103327048891838"
+  }
+ },
+ "PlazaNoticeBoard": {
+  "assetId": "studio-import",
+  "hash": "8fbe204969da7f61",
+  "meshes": {
+   "Boards": "rbxassetid://122463980918739",
+   "Glow": "rbxassetid://92809727980175",
+   "Gold": "rbxassetid://117813514517017",
+   "Green": "rbxassetid://133026060638640",
+   "Ink": "rbxassetid://136733664981480",
+   "Iron": "rbxassetid://108302118248417",
+   "Papers": "rbxassetid://107019964886702",
+   "PapersOld": "rbxassetid://92700982647669",
+   "Roof": "rbxassetid://95360094708726",
+   "RoofDark": "rbxassetid://87435242658526",
+   "Seals": "rbxassetid://88910725876456",
+   "Stone": "rbxassetid://77161061991877",
+   "Timber": "rbxassetid://129244509086010"
+  }
+ },
+ "PlazaOverlook": {
+  "assetId": "studio-import",
+  "hash": "ceb4c61ef4085d29",
+  "meshes": {
+   "Dark": "rbxassetid://114440479073895",
+   "Gold": "rbxassetid://94759645254971",
+   "Grates": "rbxassetid://103965419900281",
+   "Joints": "rbxassetid://132721452712759",
+   "Lime": "rbxassetid://97034793966620",
+   "Mid": "rbxassetid://124174834331569",
+   "Moss": "rbxassetid://81748279977991",
+   "Shade": "rbxassetid://87913030247876",
+   "Teal": "rbxassetid://70531856927457"
+  }
+ },
+ "PlazaPennant": {
+  "assetId": "studio-import",
+  "hash": "f11b57723b189d3c",
+  "meshes": {
+   "Cloth": "rbxassetid://132082915280449",
+   "Trim": "rbxassetid://101977927069631"
+  }
+ },
+ "PlazaPier": {
+  "assetId": "studio-import",
+  "hash": "cd7cc13abadcf629",
+  "meshes": {
+   "Glow": "rbxassetid://137976871409563",
+   "Gold": "rbxassetid://109991221539727",
+   "Iron": "rbxassetid://128559317023460",
+   "Stone": "rbxassetid://106917455015857",
+   "StoneShade": "rbxassetid://117526168937006"
+  }
+ },
+ "PlazaPlanter": {
+  "assetId": "studio-import",
+  "hash": "89d727d82d59af18",
+  "meshes": {
+   "Leaf": "rbxassetid://108536973895610",
+   "LeafLight": "rbxassetid://94858750657608",
+   "Pink": "rbxassetid://103847304492034",
+   "Slats": "rbxassetid://88537511806914",
+   "Soil": "rbxassetid://122074019951845",
+   "Stone": "rbxassetid://128834999769723",
+   "StoneShade": "rbxassetid://130923505318092",
+   "Yellow": "rbxassetid://140735587000606"
+  }
+ },
+ "PlazaQuarter": {
+  "assetId": "studio-import",
+  "hash": "3ee35e739cce79e2",
+  "meshes": {
+   "Dark": "rbxassetid://83269478415709",
+   "Gold": "rbxassetid://80133260557783",
+   "Grates": "rbxassetid://82547895820296",
+   "Joints": "rbxassetid://102099200617742",
+   "Lime": "rbxassetid://134239187660316",
+   "Moss": "rbxassetid://132037048679761",
+   "Shade": "rbxassetid://132696157437569",
+   "Teal": "rbxassetid://88820803344712"
+  }
+ },
+ "PlazaRoadQuarter": {
+  "assetId": "studio-import",
+  "hash": "693e0af488cbabf8",
+  "meshes": {
+   "Cobbles": "rbxassetid://81444952843428",
+   "CobblesPale": "rbxassetid://101624337870802",
+   "Damp": "rbxassetid://140598831390234",
+   "Earth": "rbxassetid://126297873891488",
+   "Grass": "rbxassetid://76631427614445",
+   "Kerb": "rbxassetid://116469009280883",
+   "KerbShade": "rbxassetid://123653660258472"
+  }
+ },
+ "PlazaSacks": {
+  "assetId": "studio-import",
+  "hash": "b353563037bd34d8",
+  "meshes": {
+   "Grain": "rbxassetid://98401519865143",
+   "Marks": "rbxassetid://97676064574037",
+   "Pallet": "rbxassetid://76877076117070",
+   "Rope": "rbxassetid://96080125274952",
+   "Sacks": "rbxassetid://94773140859873",
+   "SacksDark": "rbxassetid://109405406015286"
+  }
+ },
+ "PlazaSignpost": {
+  "assetId": "studio-import",
+  "hash": "b138ee9296ab60be",
+  "meshes": {
+   "Boards": "rbxassetid://126162749997621",
+   "Emblems": "rbxassetid://137258032946380",
+   "Glow": "rbxassetid://129913873040645",
+   "Gold": "rbxassetid://140387169303925",
+   "Grass": "rbxassetid://120036481944893",
+   "Iron": "rbxassetid://134828433297514",
+   "Post": "rbxassetid://84602440071747",
+   "Stones": "rbxassetid://96088820752634"
+  }
+ },
+ "PlazaStallFish": {
+  "assetId": "studio-import",
+  "hash": "618d486f9441938f",
+  "meshes": {
+   "Boards": "rbxassetid://137035670372999",
+   "Brass": "rbxassetid://77007612118698",
+   "Canvas": "rbxassetid://134480812077223",
+   "CanvasCream": "rbxassetid://84063881980288",
+   "Eyes": "rbxassetid://103831386740213",
+   "Fins": "rbxassetid://112784837077239",
+   "FishBlue": "rbxassetid://101145393242759",
+   "FishRed": "rbxassetid://137539233359299",
+   "Ice": "rbxassetid://114725282890031",
+   "Iron": "rbxassetid://76646566099128",
+   "Octopus": "rbxassetid://73024589081482",
+   "Rope": "rbxassetid://116517649987570",
+   "Timber": "rbxassetid://82048350672489"
+  }
+ },
+ "PlazaStallFruit": {
+  "assetId": "studio-import",
+  "hash": "711e2f4f23e334af",
+  "meshes": {
+   "Apples": "rbxassetid://122804040367653",
+   "Boards": "rbxassetid://118279675051350",
+   "Canvas": "rbxassetid://81459297043074",
+   "CanvasCream": "rbxassetid://117831490660606",
+   "Grapes": "rbxassetid://134385535543507",
+   "Greens": "rbxassetid://98070954890235",
+   "Iron": "rbxassetid://138693985368438",
+   "Leaves": "rbxassetid://101240270385718",
+   "Oranges": "rbxassetid://93860503523381",
+   "Straw": "rbxassetid://129841067142137",
+   "Timber": "rbxassetid://78509558627081",
+   "Yellow": "rbxassetid://139389964803254"
+  }
+ },
+ "PlazaStallPotion": {
+  "assetId": "studio-import",
+  "hash": "85180c39f47c22a1",
+  "meshes": {
+   "Boards": "rbxassetid://117943903471694",
+   "Books": "rbxassetid://80614674100429",
+   "Brew": "rbxassetid://118109397758378",
+   "Canvas": "rbxassetid://87547735314773",
+   "CanvasCream": "rbxassetid://90089521168083",
+   "Corks": "rbxassetid://124449307365702",
+   "Gold": "rbxassetid://78901212002441",
+   "Herbs": "rbxassetid://79445032203831",
+   "Iron": "rbxassetid://116017218387668",
+   "PotionBlue": "rbxassetid://112700922303268",
+   "PotionGreen": "rbxassetid://97838445524627",
+   "PotionRed": "rbxassetid://97179651443357",
+   "Timber": "rbxassetid://111747393010072"
+  }
+ },
+ "PlazaTelescope": {
+  "assetId": "studio-import",
+  "hash": "21866687b920ac86",
+  "meshes": {
+   "Brass": "rbxassetid://86291063746277",
+   "Iron": "rbxassetid://87601555474109",
+   "Lens": "rbxassetid://131147034285452",
+   "Stone": "rbxassetid://138246482044031",
+   "Tripod": "rbxassetid://128839661655395"
+  }
+ },
+ "PlazaWalkQuarter": {
+  "assetId": "studio-import",
+  "hash": "0ef91926a713ebf1",
+  "meshes": {
+   "Dark": "rbxassetid://140551074136294",
+   "Grates": "rbxassetid://71366957547619",
+   "Joints": "rbxassetid://86194238549771",
+   "Lime": "rbxassetid://96779542327727",
+   "Mid": "rbxassetid://124804548273855",
+   "Moss": "rbxassetid://114399181543268",
+   "Shade": "rbxassetid://133922456929822"
+  }
+ },
+ "PlazaWell": {
+  "assetId": "studio-import",
+  "hash": "d82691fceac13319",
+  "meshes": {
+   "Bucket": "rbxassetid://86045100550508",
+   "Gold": "rbxassetid://135996516955863",
+   "Iron": "rbxassetid://120256288448585",
+   "Ivy": "rbxassetid://71670721504026",
+   "Roof": "rbxassetid://132332565349431",
+   "RoofDark": "rbxassetid://103562064023940",
+   "Rope": "rbxassetid://79153074772008",
+   "Stone": "rbxassetid://110569777573964",
+   "StoneShade": "rbxassetid://101265150529870",
+   "Timber": "rbxassetid://95425216033478",
+   "Water": "rbxassetid://71242586698997"
+  }
+ },
+ "PlazaYard": {
+  "assetId": "studio-import",
+  "hash": "2d68de0010f90f24",
+  "meshes": {
+   "Boards": "rbxassetid://82505219085642",
+   "Cream": "rbxassetid://83850856015409",
+   "Glow": "rbxassetid://93442973785565",
+   "Gold": "rbxassetid://80238276062086",
+   "Grass": "rbxassetid://95560601280629",
+   "Hay": "rbxassetid://129095397601567",
+   "Honey": "rbxassetid://133401574730572",
+   "Iron": "rbxassetid://87132785063880",
+   "Navy": "rbxassetid://99986874976394",
+   "Red": "rbxassetid://137976737149287",
+   "Roof": "rbxassetid://78077495194494",
+   "RoofDark": "rbxassetid://83321818913839",
+   "Rope": "rbxassetid://119807226976130",
+   "Sand": "rbxassetid://70410957024561",
+   "Steel": "rbxassetid://115644780289738",
+   "Stone": "rbxassetid://135458227685022",
+   "Timber": "rbxassetid://108541076249543"
+  }
+ },
  "PortalArch": {
   "assetId": "studio-import",
   "hash": "69366d19da114588",
@@ -2293,6 +3576,30 @@
    "LegR": "rbxassetid://137864326716321",
    "Petals": "rbxassetid://116622946606510",
    "Rims": "rbxassetid://120964865141924"
+  }
+ },
+ "ReefwardenShield": {
+  "assetId": "studio-import",
+  "hash": "1ba2c8396a65fc8c",
+  "meshes": {
+   "Accent": "rbxassetid://99845842620570",
+   "Coral": "rbxassetid://103882365446143",
+   "Pearl": "rbxassetid://82893567779566",
+   "Ribs": "rbxassetid://125363200576686",
+   "Shell": "rbxassetid://91048314739488",
+   "Straps": "rbxassetid://110185108228579"
+  }
+ },
+ "ReefwardenSword": {
+  "assetId": "studio-import",
+  "hash": "2fda3328e9edc946",
+  "meshes": {
+   "Accent": "rbxassetid://119494556304734",
+   "Blade": "rbxassetid://74491194692512",
+   "Coral": "rbxassetid://71135715198610",
+   "Grip": "rbxassetid://102433369930993",
+   "Pearl": "rbxassetid://116478092799109",
+   "Shell": "rbxassetid://116887022614736"
   }
  },
  "RegalBoots_LeftFoot": {
@@ -2454,6 +3761,451 @@
    "Rock": "rbxassetid://114454461893938"
   }
  },
+ "RoomBed": {
+  "assetId": "studio-import",
+  "hash": "ad5b3f21072285f8",
+  "meshes": {
+   "Bear": "rbxassetid://104981566859333",
+   "Buttons": "rbxassetid://132567212801029",
+   "Cuff": "rbxassetid://127873907649748",
+   "Eyes": "rbxassetid://136836790895843",
+   "Frame": "rbxassetid://106323468516009",
+   "Headboard": "rbxassetid://129848160030053",
+   "HeadboardEdge": "rbxassetid://137205816319718",
+   "PillowsSage": "rbxassetid://118270666935934",
+   "QuiltBlush": "rbxassetid://136683668148442",
+   "QuiltCream": "rbxassetid://98326614125462",
+   "QuiltMustard": "rbxassetid://124396253111746",
+   "QuiltTeal": "rbxassetid://115862742856743",
+   "QuiltWhite": "rbxassetid://105228208840364",
+   "Sheets": "rbxassetid://96767809382760",
+   "SlimePlush": "rbxassetid://101017950588676",
+   "Throw": "rbxassetid://85991363723611",
+   "ThrowStripe": "rbxassetid://121275862646728"
+  }
+ },
+ "RoomCeilingLamp": {
+  "assetId": "studio-import",
+  "hash": "2391af2f137ddcef",
+  "meshes": {
+   "Brass": "rbxassetid://76940953288615",
+   "Bulb": "rbxassetid://123485935314113",
+   "Shade": "rbxassetid://120239816496750",
+   "Weave": "rbxassetid://97545404476114"
+  }
+ },
+ "RoomChair": {
+  "assetId": "studio-import",
+  "hash": "36fcddb2b8422e3d",
+  "meshes": {
+   "Accent": "rbxassetid://77026625079156",
+   "Emblem": "rbxassetid://80224475771316",
+   "Leather": "rbxassetid://99534184158788",
+   "Metal": "rbxassetid://97177350949280",
+   "Pillows": "rbxassetid://88190692524533",
+   "Piping": "rbxassetid://101179621339451",
+   "Plastic": "rbxassetid://138538353241354"
+  }
+ },
+ "RoomChairReading": {
+  "assetId": "studio-import",
+  "hash": "93e1def0a8b987db",
+  "meshes": {
+   "Blanket": "rbxassetid://123310904878281",
+   "BlanketStripe": "rbxassetid://81078124021297",
+   "BookCover": "rbxassetid://124244031666724",
+   "BookPages": "rbxassetid://107808046348844",
+   "Buttons": "rbxassetid://93866726257977",
+   "Cushion": "rbxassetid://132512037702441",
+   "Fabric": "rbxassetid://75895602231967",
+   "Legs": "rbxassetid://77637083567965",
+   "Seat": "rbxassetid://91331998874070"
+  }
+ },
+ "RoomChest": {
+  "assetId": "studio-import",
+  "hash": "82c60f14ca6a00ee",
+  "meshes": {
+   "Basket": "rbxassetid://127319956481774",
+   "BookNavy": "rbxassetid://101614051652642",
+   "BookRed": "rbxassetid://129451860407497",
+   "Cream": "rbxassetid://126933009213543",
+   "Iron": "rbxassetid://84097075061351",
+   "Leaves": "rbxassetid://101792894408327",
+   "LeavesDark": "rbxassetid://122603900017597",
+   "Roses": "rbxassetid://117196544761756",
+   "SeatPad": "rbxassetid://128641770161889",
+   "Violet": "rbxassetid://116799070215987",
+   "Wood": "rbxassetid://121871109957963",
+   "WoodDark": "rbxassetid://106923452560443"
+  }
+ },
+ "RoomCloudNight": {
+  "assetId": "studio-import",
+  "hash": "016f58736ea3c633",
+  "meshes": {
+   "Cloud": "rbxassetid://106549121047040",
+   "CloudTop": "rbxassetid://95070347807783",
+   "CloudUnder": "rbxassetid://131018779004891"
+  }
+ },
+ "RoomClutter": {
+  "assetId": "studio-import",
+  "hash": "d52f54baedb789de",
+  "meshes": {
+   "Backpack": "rbxassetid://133569047521515",
+   "Black": "rbxassetid://71091249634740",
+   "Cans": "rbxassetid://85233900033782",
+   "Cardboard": "rbxassetid://120031811848843",
+   "CatBed": "rbxassetid://134021819839869",
+   "CatBedLining": "rbxassetid://80382381800340",
+   "CatGinger": "rbxassetid://138293625176263",
+   "CatStripes": "rbxassetid://131929095041181",
+   "Cheese": "rbxassetid://114429040899064",
+   "Cream": "rbxassetid://114298550132390",
+   "Crust": "rbxassetid://124211340875060",
+   "Green": "rbxassetid://134439373202188",
+   "Navy": "rbxassetid://122397590938032",
+   "Pink": "rbxassetid://131779347894099",
+   "Red": "rbxassetid://81241020798092",
+   "Tape": "rbxassetid://123274476358996",
+   "Tin": "rbxassetid://103145112294502",
+   "White": "rbxassetid://76980422543856"
+  }
+ },
+ "RoomDesk": {
+  "assetId": "studio-import",
+  "hash": "2a7616682a9a1562",
+  "meshes": {
+   "Cans": "rbxassetid://122456080390410",
+   "Glass": "rbxassetid://108936945182902",
+   "GlowCyan": "rbxassetid://130939138749944",
+   "GlowPink": "rbxassetid://84587053230218",
+   "GlowViolet": "rbxassetid://99907709279527",
+   "Gold": "rbxassetid://106299429332698",
+   "Mat": "rbxassetid://75674235002525",
+   "Navy": "rbxassetid://121513235867982",
+   "NotesPink": "rbxassetid://90576412118995",
+   "Plastic": "rbxassetid://128289238495500",
+   "PlasticGrey": "rbxassetid://140536978169467",
+   "Red": "rbxassetid://139967965670255",
+   "Shelf": "rbxassetid://115933500506945",
+   "Slime": "rbxassetid://109088643510782",
+   "Steel": "rbxassetid://76770981510013",
+   "Tin": "rbxassetid://104623219811804",
+   "Top": "rbxassetid://94279061848804",
+   "White": "rbxassetid://102265068459274",
+   "Yellow": "rbxassetid://106671410988955"
+  }
+ },
+ "RoomDoor": {
+  "assetId": "studio-import",
+  "hash": "0d92edf049335939",
+  "meshes": {
+   "Brass": "rbxassetid://95243720409508",
+   "Casing": "rbxassetid://83931130926228",
+   "Door": "rbxassetid://98075036257828",
+   "DoorPanels": "rbxassetid://132567815924922",
+   "Doormat": "rbxassetid://92237650836636",
+   "Robe": "rbxassetid://138367305105981",
+   "RobeTrim": "rbxassetid://88784487664411",
+   "Sign": "rbxassetid://134360102896324",
+   "SignInk": "rbxassetid://108813455786795"
+  }
+ },
+ "RoomDresser": {
+  "assetId": "studio-import",
+  "hash": "6d351fd3ba66c14f",
+  "meshes": {
+   "Black": "rbxassetid://97238630987048",
+   "Clothes": "rbxassetid://137560371178540",
+   "Drawers": "rbxassetid://101602387788197",
+   "Gold": "rbxassetid://110801071258307",
+   "Inside": "rbxassetid://72287087072912",
+   "MirrorBulbs": "rbxassetid://121122471480463",
+   "MirrorGlass": "rbxassetid://88118392392660",
+   "Paint": "rbxassetid://109378914360519",
+   "Perfume": "rbxassetid://79728917310683",
+   "Pink": "rbxassetid://74479960378808",
+   "Red": "rbxassetid://113325164228079",
+   "Violet": "rbxassetid://109738431381725",
+   "White": "rbxassetid://109827270683610"
+  }
+ },
+ "RoomFairyLights": {
+  "assetId": "studio-import",
+  "hash": "28cbb07e3e4bc5e3",
+  "meshes": {
+   "Bulbs": "rbxassetid://136334452268946",
+   "Sockets": "rbxassetid://87179279730702",
+   "Wire": "rbxassetid://106882614765470"
+  }
+ },
+ "RoomGarden": {
+  "assetId": "studio-import",
+  "hash": "9c05f5a86deab43d",
+  "meshes": {
+   "Fence": "rbxassetid://78907865579829",
+   "FenceRails": "rbxassetid://113406181780325",
+   "FlowersPink": "rbxassetid://108307078808595",
+   "FlowersViolet": "rbxassetid://80336825639463",
+   "FlowersWhite": "rbxassetid://75350238385849",
+   "FlowersYellow": "rbxassetid://85996710832529",
+   "Iron": "rbxassetid://74218671087438",
+   "LampGlow": "rbxassetid://102187616045738",
+   "Lawn": "rbxassetid://101808775109467",
+   "Leaves": "rbxassetid://113732612978489",
+   "LeavesDark": "rbxassetid://80168367403173",
+   "Path": "rbxassetid://102806355233720",
+   "Red": "rbxassetid://137893422522599",
+   "ShedBoards": "rbxassetid://82679005579023",
+   "ShedRoof": "rbxassetid://117489473271349",
+   "ShedWindow": "rbxassetid://71428879111758",
+   "Soil": "rbxassetid://118275011809470",
+   "Stems": "rbxassetid://108723308029068",
+   "Timber": "rbxassetid://101843012518770"
+  }
+ },
+ "RoomHouseA": {
+  "assetId": "studio-import",
+  "hash": "9a349dd44f66ae3b",
+  "meshes": {
+   "Brass": "rbxassetid://131505666229457",
+   "Bushes": "rbxassetid://119914894078591",
+   "Chimney": "rbxassetid://100187117251511",
+   "Door": "rbxassetid://129454018379643",
+   "Flowers": "rbxassetid://111753674535859",
+   "Porch": "rbxassetid://91041668142478",
+   "Roof": "rbxassetid://73998782694926",
+   "RoofDark": "rbxassetid://125440185794853",
+   "Shutters": "rbxassetid://113058957127350",
+   "Siding": "rbxassetid://93268325405092",
+   "SidingShade": "rbxassetid://121224514107807",
+   "Stone": "rbxassetid://73005625780871",
+   "Trim": "rbxassetid://136217282774064",
+   "WindowsDark": "rbxassetid://86346641008253",
+   "WindowsLit": "rbxassetid://112921025011666"
+  }
+ },
+ "RoomHouseB": {
+  "assetId": "studio-import",
+  "hash": "804b9dee905a8ebf",
+  "meshes": {
+   "Brick": "rbxassetid://84380959067945",
+   "Door": "rbxassetid://86871929901647",
+   "Iron": "rbxassetid://99598091747728",
+   "Ivy": "rbxassetid://89952682148963",
+   "Plaster": "rbxassetid://74359389040289",
+   "Roof": "rbxassetid://81447288955391",
+   "RoofDark": "rbxassetid://137320675105904",
+   "Roses": "rbxassetid://108990334375424",
+   "Steps": "rbxassetid://72212891153684",
+   "Timber": "rbxassetid://88128655659622",
+   "Trim": "rbxassetid://112708755943755",
+   "WindowsDark": "rbxassetid://104550839352194",
+   "WindowsLit": "rbxassetid://88841776542598"
+  }
+ },
+ "RoomLaundry": {
+  "assetId": "studio-import",
+  "hash": "d382fc8c9f7ed7dd",
+  "meshes": {
+   "Basket": "rbxassetid://94740734630086",
+   "BasketDark": "rbxassetid://135886177446807",
+   "Black": "rbxassetid://102984635894947",
+   "Mustard": "rbxassetid://110177101786112",
+   "Navy": "rbxassetid://130319599695635",
+   "Pink": "rbxassetid://128629668900947",
+   "Red": "rbxassetid://122484012301734",
+   "White": "rbxassetid://70429977069084"
+  }
+ },
+ "RoomMirror": {
+  "assetId": "studio-import",
+  "hash": "2e14bbe4e3d24c25",
+  "meshes": {
+   "Frame": "rbxassetid://96070016538016",
+   "Gold": "rbxassetid://102140506966322",
+   "Mirror": "rbxassetid://72477006229220",
+   "Scarf": "rbxassetid://111695167989879",
+   "ScarfStripe": "rbxassetid://128771600559570",
+   "Stand": "rbxassetid://114510829524422"
+  }
+ },
+ "RoomMoon": {
+  "assetId": "studio-import",
+  "hash": "aa49cab41fdfd2b2",
+  "meshes": {
+   "CraterFloors": "rbxassetid://93305559336749",
+   "Craters": "rbxassetid://91463258099510",
+   "Moon": "rbxassetid://140488662805889",
+   "Rim": "rbxassetid://125125566820705"
+  }
+ },
+ "RoomNightstands": {
+  "assetId": "studio-import",
+  "hash": "f454cb72e5e68a7b",
+  "meshes": {
+   "Black": "rbxassetid://83820906559888",
+   "BooksMustard": "rbxassetid://126719918636414",
+   "BooksNavy": "rbxassetid://109755182127017",
+   "BooksRed": "rbxassetid://87882615558322",
+   "Brass": "rbxassetid://89980438816819",
+   "Digits": "rbxassetid://130793628169852",
+   "Glass": "rbxassetid://105937728950536",
+   "LampBase": "rbxassetid://123314876690096",
+   "LampShade": "rbxassetid://75292276253325",
+   "Leaves": "rbxassetid://136370045791677",
+   "Pages": "rbxassetid://73892146830751",
+   "Pink": "rbxassetid://87310900412448",
+   "ShadeTrim": "rbxassetid://112106139613489",
+   "White": "rbxassetid://102490861006317",
+   "Wood": "rbxassetid://109921537576044",
+   "WoodDark": "rbxassetid://119251709527315"
+  }
+ },
+ "RoomPhone": {
+  "assetId": "studio-import",
+  "hash": "b80dc837d4c7c36f",
+  "meshes": {
+   "Case": "rbxassetid://133927231646152",
+   "Charm": "rbxassetid://74203813176264",
+   "Glass": "rbxassetid://77361541858242",
+   "Screen": "rbxassetid://131762564541583"
+  }
+ },
+ "RoomPlants": {
+  "assetId": "studio-import",
+  "hash": "a6bdb2a3c8c0f722",
+  "meshes": {
+   "Basket": "rbxassetid://87099688473767",
+   "Iron": "rbxassetid://106538106663229",
+   "Leaves": "rbxassetid://114231082943396",
+   "LeavesDark": "rbxassetid://106908770938983",
+   "LeavesLight": "rbxassetid://84641306889977",
+   "PotClay": "rbxassetid://109855832244742",
+   "PotWhite": "rbxassetid://101432067263160",
+   "Rope": "rbxassetid://85028277864147",
+   "Shelf": "rbxassetid://140546746793731",
+   "Soil": "rbxassetid://135684068898179",
+   "Stems": "rbxassetid://74677917169244"
+  }
+ },
+ "RoomRug": {
+  "assetId": "studio-import",
+  "hash": "aa959cf5c6c3e057",
+  "meshes": {
+   "Border": "rbxassetid://117263087277197",
+   "Cream": "rbxassetid://78914475382978",
+   "Field": "rbxassetid://134512151286736",
+   "Gold": "rbxassetid://106851185088922",
+   "Teal": "rbxassetid://102412120660817"
+  }
+ },
+ "RoomShell": {
+  "assetId": "studio-import",
+  "hash": "bd98aceb9ff9c260",
+  "meshes": {
+   "Beams": "rbxassetid://74969323571043",
+   "Ceiling": "rbxassetid://130808333016808",
+   "FloorA": "rbxassetid://133172105553622",
+   "FloorB": "rbxassetid://70719618645016",
+   "FloorC": "rbxassetid://101785901397257",
+   "FloorGaps": "rbxassetid://79908960661252",
+   "Frieze": "rbxassetid://99058993557313",
+   "Straps": "rbxassetid://140444236967295",
+   "Stripes": "rbxassetid://121701042813518",
+   "Trim": "rbxassetid://139014562534068",
+   "Wainscot": "rbxassetid://128946734920072",
+   "Walls": "rbxassetid://135332277497725"
+  }
+ },
+ "RoomShelves": {
+  "assetId": "studio-import",
+  "hash": "a9035de5fc602ef0",
+  "meshes": {
+   "Black": "rbxassetid://73087699412616",
+   "Brackets": "rbxassetid://98897357178373",
+   "Cream": "rbxassetid://87044872880506",
+   "Gold": "rbxassetid://124310396570544",
+   "Grey": "rbxassetid://119005595929912",
+   "Leaves": "rbxassetid://108684317601587",
+   "LeavesDark": "rbxassetid://89406697696015",
+   "Navy": "rbxassetid://137121862901294",
+   "PhotoPaper": "rbxassetid://123646528829155",
+   "Pots": "rbxassetid://125997479999919",
+   "Red": "rbxassetid://118900035415501",
+   "Slime": "rbxassetid://106324208529222",
+   "Soil": "rbxassetid://71309422907281",
+   "Teal": "rbxassetid://99656742613775",
+   "Violet": "rbxassetid://109537615786976",
+   "Wood": "rbxassetid://107717446711442",
+   "Yellow": "rbxassetid://122238337400399"
+  }
+ },
+ "RoomStreetLamp": {
+  "assetId": "studio-import",
+  "hash": "9c4ea67c389ba8f1",
+  "meshes": {
+   "Base": "rbxassetid://96124099304856",
+   "Glow": "rbxassetid://87984608419814",
+   "Iron": "rbxassetid://127945198966335",
+   "Trim": "rbxassetid://137877677125683"
+  }
+ },
+ "RoomWallArt": {
+  "assetId": "studio-import",
+  "hash": "2fc77add8f8f2e41",
+  "meshes": {
+   "Black": "rbxassetid://125511173454103",
+   "Cork": "rbxassetid://120954947385457",
+   "Dowels": "rbxassetid://72543807275903",
+   "FramesDark": "rbxassetid://110837493733260",
+   "FramesGold": "rbxassetid://84090406325498",
+   "Green": "rbxassetid://87082112834515",
+   "Navy": "rbxassetid://94505179101785",
+   "Paper": "rbxassetid://123949701394732",
+   "Pink": "rbxassetid://118916723452505",
+   "PosterPanel": "rbxassetid://106347504349158",
+   "Red": "rbxassetid://128041763935008",
+   "Tapestry": "rbxassetid://118559408990121",
+   "TapestryDark": "rbxassetid://76484809743068",
+   "Teal": "rbxassetid://89427547494692",
+   "Yellow": "rbxassetid://87920742507329"
+  }
+ },
+ "RoomWindow": {
+  "assetId": "studio-import",
+  "hash": "2f8ca8f020192304",
+  "meshes": {
+   "Blooms": "rbxassetid://118329733716534",
+   "Brass": "rbxassetid://87645447160686",
+   "CurtainBands": "rbxassetid://89861326881384",
+   "Curtains": "rbxassetid://118574419846776",
+   "Frame": "rbxassetid://107750165890822",
+   "Glass": "rbxassetid://93893163307298",
+   "Leaves": "rbxassetid://119524032236953",
+   "LeavesDark": "rbxassetid://105972633292884",
+   "Pots": "rbxassetid://93717445976223",
+   "PotsWhite": "rbxassetid://74681223201062",
+   "Rod": "rbxassetid://136739085414258",
+   "Soil": "rbxassetid://105907512068671",
+   "Tiebacks": "rbxassetid://101248347278548"
+  }
+ },
+ "Rootcutter": {
+  "assetId": "studio-import",
+  "hash": "52cfc673b402fc55",
+  "meshes": {
+   "Accent": "rbxassetid://133367787656596",
+   "Blade": "rbxassetid://94515481382933",
+   "Grip": "rbxassetid://111062253056181",
+   "Growth": "rbxassetid://137328097796732",
+   "HonedEdge": "rbxassetid://72106739396577",
+   "Root": "rbxassetid://78160884322142",
+   "Spores": "rbxassetid://88299321170562"
+  }
+ },
  "RowBoat": {
   "assetId": "studio-import",
   "hash": "f4cd3e4b2883d15b",
@@ -2589,6 +4341,31 @@
    "Shine": "rbxassetid://100171139854147"
   }
  },
+ "SporewallShield": {
+  "assetId": "studio-import",
+  "hash": "62b23160c3e084f5",
+  "meshes": {
+   "Accent": "rbxassetid://99817438314461",
+   "Cap": "rbxassetid://74284615991446",
+   "Root": "rbxassetid://118925461054331",
+   "Spores": "rbxassetid://97207382829827",
+   "Spots": "rbxassetid://70832873689870",
+   "Straps": "rbxassetid://130903242266653"
+  }
+ },
+ "SporewallSword": {
+  "assetId": "studio-import",
+  "hash": "94c62b04df7b21c1",
+  "meshes": {
+   "Accent": "rbxassetid://76842580294922",
+   "Blade": "rbxassetid://75496200371382",
+   "Cap": "rbxassetid://87274369292210",
+   "Grip": "rbxassetid://89652410721376",
+   "Root": "rbxassetid://74023610036947",
+   "Spores": "rbxassetid://121150856797553",
+   "Spots": "rbxassetid://85075338651723"
+  }
+ },
  "Telescope": {
   "assetId": "studio-import",
   "hash": "e5cc60f17ed6e12c",
@@ -2596,6 +4373,19 @@
    "Brass": "rbxassetid://95644133067436",
    "Iron": "rbxassetid://80962074698752",
    "Wood": "rbxassetid://108284628349561"
+  }
+ },
+ "TidalTwins": {
+  "assetId": "studio-import",
+  "hash": "4e0bc139b4f3c0ce",
+  "meshes": {
+   "Accent": "rbxassetid://105992423621204",
+   "Blade": "rbxassetid://134394953090990",
+   "Crest": "rbxassetid://107787197192430",
+   "FoamEdge": "rbxassetid://101920205901375",
+   "Grip": "rbxassetid://71217682832996",
+   "Hilt": "rbxassetid://136715049245226",
+   "Swirl": "rbxassetid://128959979607451"
   }
  },
  "Tidecaller_Body": {
@@ -2681,6 +4471,322 @@
    "LeavesLight": "rbxassetid://86658110797428",
    "LeavesMid": "rbxassetid://140493383188400",
    "Trunk": "rbxassetid://79597619469134"
+  }
+ },
+ "TutorialBanner": {
+  "assetId": "studio-import",
+  "hash": "e469207c4d1bbe49",
+  "meshes": {
+   "Bands": "rbxassetid://138094554012121",
+   "Emblem": "rbxassetid://129341129171194",
+   "Face": "rbxassetid://88119099156538",
+   "Flag": "rbxassetid://81158191798154",
+   "FlagEdge": "rbxassetid://101580569966115",
+   "Gold": "rbxassetid://116743500573268",
+   "Grass": "rbxassetid://81685491084403",
+   "Pole": "rbxassetid://100165726753491",
+   "Rope": "rbxassetid://130762317940568",
+   "Stones": "rbxassetid://79922617801028"
+  }
+ },
+ "TutorialBeehive": {
+  "assetId": "studio-import",
+  "hash": "56ad4e768cddb1f1",
+  "meshes": {
+   "Bees": "rbxassetid://98957281806621",
+   "Cloth": "rbxassetid://124802892628899",
+   "Coils": "rbxassetid://86172834071571",
+   "Door": "rbxassetid://132409606577392",
+   "Flowers": "rbxassetid://79768710522161",
+   "Grass": "rbxassetid://104178158122877",
+   "Honey": "rbxassetid://73014533826364",
+   "Roof": "rbxassetid://107936867388447",
+   "Skep": "rbxassetid://90286440141151",
+   "Stand": "rbxassetid://127739103150197",
+   "Stripes": "rbxassetid://119260062812879",
+   "Wings": "rbxassetid://134813655813912"
+  }
+ },
+ "TutorialCampfire": {
+  "assetId": "studio-import",
+  "hash": "2ee73c5004d2086f",
+  "meshes": {
+   "Ash": "rbxassetid://100338521101594",
+   "Embers": "rbxassetid://83890437919705",
+   "Iron": "rbxassetid://127556174227395",
+   "LogEnds": "rbxassetid://101106264070859",
+   "Logs": "rbxassetid://110087589675758",
+   "Spoon": "rbxassetid://137717804238786",
+   "Stew": "rbxassetid://84574409337383",
+   "Stones": "rbxassetid://116197966885604",
+   "StonesDark": "rbxassetid://132810103302166",
+   "Veg": "rbxassetid://112896319728816"
+  }
+ },
+ "TutorialCart": {
+  "assetId": "studio-import",
+  "hash": "f23d369f4f0ea9f1",
+  "meshes": {
+   "Barrel": "rbxassetid://121156279403347",
+   "Frame": "rbxassetid://86181988091506",
+   "Greens": "rbxassetid://132365594560103",
+   "Hay": "rbxassetid://88415498647391",
+   "Iron": "rbxassetid://120891866822538",
+   "Planks": "rbxassetid://87894484274854",
+   "Pumpkins": "rbxassetid://122758650585856",
+   "Rope": "rbxassetid://95758448299299",
+   "Sacks": "rbxassetid://74933005054103",
+   "Wheels": "rbxassetid://133303395536307"
+  }
+ },
+ "TutorialCloud1": {
+  "assetId": "studio-import",
+  "hash": "11e284250a5c79ed",
+  "meshes": {
+   "Cloud": "rbxassetid://106615944425496",
+   "CloudShade": "rbxassetid://104159568658634"
+  }
+ },
+ "TutorialCloud2": {
+  "assetId": "studio-import",
+  "hash": "97d7e70b905c4f6c",
+  "meshes": {
+   "Cloud": "rbxassetid://82300764266287",
+   "CloudShade": "rbxassetid://98068557964758"
+  }
+ },
+ "TutorialFence": {
+  "assetId": "studio-import",
+  "hash": "dfed41c9e285fb91",
+  "meshes": {
+   "Bands": "rbxassetid://140547451101582",
+   "Caps": "rbxassetid://133018053672177",
+   "Iron": "rbxassetid://104240299835545",
+   "Lantern": "rbxassetid://75584734480160",
+   "Pennants": "rbxassetid://123519482458653",
+   "PennantsGold": "rbxassetid://129449663148883",
+   "Posts": "rbxassetid://106260151135184",
+   "Rails": "rbxassetid://134938841083006",
+   "Rope": "rbxassetid://112480366458251"
+  }
+ },
+ "TutorialGate": {
+  "assetId": "studio-import",
+  "hash": "5c2dbd2021eacc0d",
+  "meshes": {
+   "Beams": "rbxassetid://88517970091295",
+   "Board": "rbxassetid://87313167851435",
+   "Faces": "rbxassetid://123011112750816",
+   "Flowers": "rbxassetid://82635770470865",
+   "Iron": "rbxassetid://129547529254604",
+   "Ivy": "rbxassetid://84935236018837",
+   "Lanterns": "rbxassetid://89609308340450",
+   "Pennants": "rbxassetid://129394843563057",
+   "PennantsGold": "rbxassetid://86226234236838",
+   "Rope": "rbxassetid://80250221565295",
+   "Shine": "rbxassetid://83464935932254",
+   "Slimes": "rbxassetid://89303067538056",
+   "Stone": "rbxassetid://138047130004023",
+   "Teal": "rbxassetid://89831939630573",
+   "Timber": "rbxassetid://103003284470318",
+   "Trim": "rbxassetid://128798990248547"
+  }
+ },
+ "TutorialGround": {
+  "assetId": "studio-import",
+  "hash": "8a7be905c05c38b1",
+  "meshes": {
+   "Bank": "rbxassetid://98508163204159",
+   "Earth": "rbxassetid://99696656049803",
+   "Grass": "rbxassetid://72074542951851",
+   "GrassDark": "rbxassetid://123076465179898",
+   "GrassLight": "rbxassetid://124123554806161",
+   "Moss": "rbxassetid://116686510039140",
+   "PaintRed": "rbxassetid://116095444129948",
+   "Path": "rbxassetid://113299727049937",
+   "PathEdge": "rbxassetid://129793611825018",
+   "PetalsPink": "rbxassetid://129058987333950",
+   "PetalsYellow": "rbxassetid://119694594716963",
+   "Roots": "rbxassetid://99250298368951",
+   "Stones": "rbxassetid://74295691720721",
+   "StonesDark": "rbxassetid://133665600642443",
+   "Tufts": "rbxassetid://130447226722008",
+   "White": "rbxassetid://94856802494432"
+  }
+ },
+ "TutorialHay": {
+  "assetId": "studio-import",
+  "hash": "a54a591fc98f8734",
+  "meshes": {
+   "BaleEnds": "rbxassetid://98964915997828",
+   "Bales": "rbxassetid://84531751229963",
+   "Beak": "rbxassetid://103211126893701",
+   "Comb": "rbxassetid://117160941697588",
+   "Cord": "rbxassetid://121629359324947",
+   "Eyes": "rbxassetid://84314150814518",
+   "Fork": "rbxassetid://118315778872565",
+   "Hen": "rbxassetid://88022280520932",
+   "Tines": "rbxassetid://105845116129298"
+  }
+ },
+ "TutorialHill1": {
+  "assetId": "studio-import",
+  "hash": "c4d28a9613fd15e4",
+  "meshes": {
+   "HillLow": "rbxassetid://108016718783365",
+   "HillMid": "rbxassetid://81730272426400",
+   "HillTop": "rbxassetid://126094020501572",
+   "Rocks": "rbxassetid://90383627471075",
+   "Sheep": "rbxassetid://97213226309956",
+   "SheepFaces": "rbxassetid://107449275183506",
+   "Track": "rbxassetid://110729532561867",
+   "TreeTops": "rbxassetid://76229755457464",
+   "Trees": "rbxassetid://82981026579327",
+   "Trunks": "rbxassetid://139825803452685"
+  }
+ },
+ "TutorialHill2": {
+  "assetId": "studio-import",
+  "hash": "c6a5af191486d663",
+  "meshes": {
+   "HillLow": "rbxassetid://128431489671191",
+   "HillMid": "rbxassetid://120002913867192",
+   "HillTop": "rbxassetid://136412528301463",
+   "Rocks": "rbxassetid://89251800862582",
+   "Sheep": "rbxassetid://81658023122039",
+   "SheepFaces": "rbxassetid://120666272695977",
+   "Track": "rbxassetid://114145121890113",
+   "TreeTops": "rbxassetid://115552665763428",
+   "Trees": "rbxassetid://117057378534926",
+   "Trunks": "rbxassetid://83366003163052"
+  }
+ },
+ "TutorialPond": {
+  "assetId": "studio-import",
+  "hash": "1362bacf07ff55c3",
+  "meshes": {
+   "Bed": "rbxassetid://84674560382658",
+   "Frog": "rbxassetid://135060200602239",
+   "FrogBelly": "rbxassetid://73803434006526",
+   "FrogEyes": "rbxassetid://134727151383899",
+   "Lilies": "rbxassetid://137381025084349",
+   "LilyFlowers": "rbxassetid://81390087603352",
+   "LilyHearts": "rbxassetid://81805826687697",
+   "ReedHeads": "rbxassetid://71110008325431",
+   "Reeds": "rbxassetid://96441134641783",
+   "Stones": "rbxassetid://137895993515228",
+   "StonesDark": "rbxassetid://71402698645898",
+   "Water": "rbxassetid://130180251772893"
+  }
+ },
+ "TutorialPost": {
+  "assetId": "studio-import",
+  "hash": "41a081a9be3431f1",
+  "meshes": {
+   "Bands": "rbxassetid://106851114333482",
+   "Caps": "rbxassetid://110074745277410",
+   "Iron": "rbxassetid://137660523061503",
+   "Lantern": "rbxassetid://97857144849936",
+   "Posts": "rbxassetid://109074972956308",
+   "Rope": "rbxassetid://108122375807516"
+  }
+ },
+ "TutorialRack": {
+  "assetId": "studio-import",
+  "hash": "a301522a9045e587",
+  "meshes": {
+   "Frame": "rbxassetid://72207938971969",
+   "Grips": "rbxassetid://135459757782007",
+   "Iron": "rbxassetid://77816819832543",
+   "PaintRed": "rbxassetid://89668606484808",
+   "PaintTeal": "rbxassetid://80665417622014",
+   "Rails": "rbxassetid://87293034907352",
+   "Rope": "rbxassetid://133335621476414",
+   "Shields": "rbxassetid://85564905859737",
+   "Swords": "rbxassetid://127226352661993"
+  }
+ },
+ "TutorialScarecrow": {
+  "assetId": "studio-import",
+  "hash": "0cb53c1b53fdbbf8",
+  "meshes": {
+   "Button": "rbxassetid://87128669204857",
+   "Grip": "rbxassetid://105374485196510",
+   "Patches": "rbxassetid://118291832919653",
+   "Post": "rbxassetid://117025096152756",
+   "Pot": "rbxassetid://82922126416499",
+   "Rope": "rbxassetid://78070787243363",
+   "Sacking": "rbxassetid://95040348416466",
+   "Stitches": "rbxassetid://78844301347973",
+   "Straw": "rbxassetid://70975473824524",
+   "Sword": "rbxassetid://73392115861371"
+  }
+ },
+ "TutorialSign": {
+  "assetId": "studio-import",
+  "hash": "7dab6ff217cd08b8",
+  "meshes": {
+   "Board": "rbxassetid://126773955498786",
+   "Flowers": "rbxassetid://94825781151971",
+   "Frame": "rbxassetid://98281779420509",
+   "Grass": "rbxassetid://139107963974791",
+   "Grip": "rbxassetid://112445532171473",
+   "Iron": "rbxassetid://113510576100238",
+   "Lantern": "rbxassetid://76324867663407",
+   "Posts": "rbxassetid://128090413683227",
+   "Roof": "rbxassetid://80400992989381",
+   "Stones": "rbxassetid://135830022049959",
+   "Sword": "rbxassetid://140538119447109"
+  }
+ },
+ "TutorialTarget": {
+  "assetId": "studio-import",
+  "hash": "d06004dc88f631f3",
+  "meshes": {
+   "Arrows": "rbxassetid://138555548596866",
+   "Easel": "rbxassetid://73310138486689",
+   "Fletching": "rbxassetid://82351004581454",
+   "RingGold": "rbxassetid://106314623650136",
+   "RingRed": "rbxassetid://127901510084606",
+   "RingWhite": "rbxassetid://94576830668392",
+   "Rope": "rbxassetid://72302601664958",
+   "Straw": "rbxassetid://126744121539847"
+  }
+ },
+ "TutorialTent": {
+  "assetId": "studio-import",
+  "hash": "ee7460405f347a30",
+  "meshes": {
+   "Bedroll": "rbxassetid://118961328192769",
+   "CanvasCream": "rbxassetid://112943737161803",
+   "CanvasRed": "rbxassetid://126452074212360",
+   "Chest": "rbxassetid://118642327978981",
+   "Gold": "rbxassetid://95036123320459",
+   "Iron": "rbxassetid://138635827925630",
+   "Lamp": "rbxassetid://85657861427067",
+   "Pennant": "rbxassetid://137729262294449",
+   "Pillow": "rbxassetid://113830684886745",
+   "Poles": "rbxassetid://89517040115213",
+   "Ropes": "rbxassetid://102775985647913",
+   "Rug": "rbxassetid://71474957526184",
+   "RugTrim": "rbxassetid://85058979931923"
+  }
+ },
+ "TutorialWell": {
+  "assetId": "studio-import",
+  "hash": "1eb6cff239c0ec05",
+  "meshes": {
+   "Cap": "rbxassetid://138588196270802",
+   "Flowers": "rbxassetid://98446842283779",
+   "Frame": "rbxassetid://114402502776731",
+   "Iron": "rbxassetid://89719549112964",
+   "Moss": "rbxassetid://81303165539560",
+   "Roof": "rbxassetid://105025557042407",
+   "Rope": "rbxassetid://77342691484509",
+   "Stone": "rbxassetid://84213720574195",
+   "StoneDark": "rbxassetid://136298759444846",
+   "Water": "rbxassetid://92084754190117",
+   "Wood": "rbxassetid://127489720928097"
   }
  },
  "WallTorch": {
@@ -2815,13 +4921,469 @@
    "Leather": "rbxassetid://85910953328871"
   }
  },
+ "WildBirch1": {
+  "assetId": "studio-import",
+  "hash": "b968efca6e7b6328",
+  "meshes": {
+   "Leaves": "rbxassetid://127360246710824",
+   "LeavesDark": "rbxassetid://126323607813725",
+   "LeavesLight": "rbxassetid://90919745910426",
+   "Limbs": "rbxassetid://80858939370672",
+   "Marks": "rbxassetid://132238012031161",
+   "Trunk": "rbxassetid://93647799286600"
+  }
+ },
+ "WildBirch2": {
+  "assetId": "studio-import",
+  "hash": "e3ecec27ff1128ce",
+  "meshes": {
+   "Leaves": "rbxassetid://108681171170934",
+   "LeavesDark": "rbxassetid://139952915696866",
+   "LeavesLight": "rbxassetid://132132370358017",
+   "Limbs": "rbxassetid://111742702733321",
+   "Marks": "rbxassetid://134651393236398",
+   "Trunk": "rbxassetid://112723487072827"
+  }
+ },
+ "WildBlossom1": {
+  "assetId": "studio-import",
+  "hash": "8c8e29381ff93002",
+  "meshes": {
+   "Blossom": "rbxassetid://71642669020960",
+   "BlossomDark": "rbxassetid://133327309467113",
+   "BlossomLight": "rbxassetid://101287238722212",
+   "Limbs": "rbxassetid://112969625605717",
+   "Petals": "rbxassetid://83998590640501",
+   "Trunk": "rbxassetid://91934085606170"
+  }
+ },
+ "WildBlossom2": {
+  "assetId": "studio-import",
+  "hash": "3cd9dc1607d9f245",
+  "meshes": {
+   "Blossom": "rbxassetid://120274387119605",
+   "BlossomDark": "rbxassetid://95979608478975",
+   "BlossomLight": "rbxassetid://74630673281631",
+   "Limbs": "rbxassetid://127069433970406",
+   "Petals": "rbxassetid://91980342924430",
+   "Trunk": "rbxassetid://110915258226070"
+  }
+ },
+ "WildBoulder1": {
+  "assetId": "studio-import",
+  "hash": "47df731759a88996",
+  "meshes": {
+   "Moss": "rbxassetid://138537674269253",
+   "Rock": "rbxassetid://113257140799598",
+   "RockDark": "rbxassetid://77462259232398",
+   "Tufts": "rbxassetid://83519279646349"
+  }
+ },
+ "WildBoulder2": {
+  "assetId": "studio-import",
+  "hash": "49703155f7fcb91a",
+  "meshes": {
+   "Moss": "rbxassetid://98370603080605",
+   "Rock": "rbxassetid://77832732525977",
+   "RockDark": "rbxassetid://105794233419942",
+   "Tufts": "rbxassetid://105996476139324"
+  }
+ },
+ "WildBoulder3": {
+  "assetId": "studio-import",
+  "hash": "d62fc1bb8565a8b8",
+  "meshes": {
+   "Moss": "rbxassetid://107385027398369",
+   "Rock": "rbxassetid://72693639699379",
+   "RockDark": "rbxassetid://73293566209216",
+   "Tufts": "rbxassetid://116146729606451"
+  }
+ },
+ "WildFarm": {
+  "assetId": "studio-import",
+  "hash": "103d6388ea621024",
+  "meshes": {
+   "Barn": "rbxassetid://108611190297944",
+   "BarnRoof": "rbxassetid://106342448849379",
+   "BarnTrim": "rbxassetid://91434065901735",
+   "Crops": "rbxassetid://132619772864115",
+   "Dirt": "rbxassetid://93082902511759",
+   "Fences": "rbxassetid://137198297828049",
+   "Grass": "rbxassetid://134102230892687",
+   "Hay": "rbxassetid://120471763054743",
+   "Plaster": "rbxassetid://97991896352788",
+   "Pumpkins": "rbxassetid://81916589424442",
+   "Soil": "rbxassetid://126878951435445",
+   "Stone": "rbxassetid://90592387892417",
+   "Thatch": "rbxassetid://114979390647651",
+   "Timber": "rbxassetid://110886973010251",
+   "Vane": "rbxassetid://99280143768990",
+   "Wheat": "rbxassetid://101260831365590",
+   "Windows": "rbxassetid://73356836989646"
+  }
+ },
+ "WildFern": {
+  "assetId": "studio-import",
+  "hash": "772fa3b6d3f328cf",
+  "meshes": {
+   "Fronds": "rbxassetid://114014383854342",
+   "FrondsLight": "rbxassetid://71125797262125"
+  }
+ },
+ "WildForest1": {
+  "assetId": "studio-import",
+  "hash": "98e23c5a7d844278",
+  "meshes": {
+   "Ground": "rbxassetid://126090993793559",
+   "Leaves": "rbxassetid://123142688901905",
+   "LeavesDark": "rbxassetid://129810485322982",
+   "LeavesLight": "rbxassetid://124556325437708",
+   "Trunks": "rbxassetid://128078566558631"
+  }
+ },
+ "WildForest2": {
+  "assetId": "studio-import",
+  "hash": "0d1a3fcebf768754",
+  "meshes": {
+   "Ground": "rbxassetid://109324501338326",
+   "Leaves": "rbxassetid://104878815986626",
+   "LeavesDark": "rbxassetid://106362657790553",
+   "LeavesLight": "rbxassetid://136473777500078",
+   "Trunks": "rbxassetid://123831612175196"
+  }
+ },
+ "WildForest3": {
+  "assetId": "studio-import",
+  "hash": "04dea92973932ad8",
+  "meshes": {
+   "Ground": "rbxassetid://120953617526228",
+   "Leaves": "rbxassetid://103216699511455",
+   "LeavesDark": "rbxassetid://99189665930497",
+   "LeavesLight": "rbxassetid://87152411058754",
+   "Trunks": "rbxassetid://71352279509431"
+  }
+ },
+ "WildGrass1": {
+  "assetId": "studio-import",
+  "hash": "706ef07528068166",
+  "meshes": {
+   "Grass": "rbxassetid://101110394149318",
+   "GrassLight": "rbxassetid://79287266162520"
+  }
+ },
+ "WildGrass2": {
+  "assetId": "studio-import",
+  "hash": "6bbd08ed26ba07bd",
+  "meshes": {
+   "Grass": "rbxassetid://101185647135816",
+   "GrassLight": "rbxassetid://89457998352293"
+  }
+ },
+ "WildGrass3": {
+  "assetId": "studio-import",
+  "hash": "e18efde47ef1e147",
+  "meshes": {
+   "Grass": "rbxassetid://74197656987734",
+   "GrassLight": "rbxassetid://77865037895738",
+   "Seeds": "rbxassetid://112402409318491"
+  }
+ },
+ "WildIvy": {
+  "assetId": "studio-import",
+  "hash": "75ec2be994e4e43a",
+  "meshes": {
+   "Ivy": "rbxassetid://96063706630976",
+   "IvyDark": "rbxassetid://130922500213912",
+   "IvyLight": "rbxassetid://112003646577429",
+   "Vines": "rbxassetid://117063281639289"
+  }
+ },
+ "WildLog": {
+  "assetId": "studio-import",
+  "hash": "45037e39626c13dc",
+  "meshes": {
+   "Bark": "rbxassetid://90118285078513",
+   "Fungus": "rbxassetid://72985247931801",
+   "Heart": "rbxassetid://122515634894871",
+   "Moss": "rbxassetid://112562420000828",
+   "Rings": "rbxassetid://90008704180520",
+   "Shoots": "rbxassetid://95540768320084"
+  }
+ },
+ "WildMushrooms": {
+  "assetId": "studio-import",
+  "hash": "4461b33915e44cf7",
+  "meshes": {
+   "Caps": "rbxassetid://72466683500808",
+   "Grass": "rbxassetid://115619814038586",
+   "Spots": "rbxassetid://115256075204585",
+   "Stalks": "rbxassetid://79692336124486"
+  }
+ },
+ "WildOak1": {
+  "assetId": "studio-import",
+  "hash": "d34461c16522b5e6",
+  "meshes": {
+   "Fungus": "rbxassetid://85367345219481",
+   "Leaves": "rbxassetid://87833296391012",
+   "LeavesDark": "rbxassetid://112950484993987",
+   "LeavesLight": "rbxassetid://124058597080277",
+   "Limbs": "rbxassetid://74826536547304",
+   "Trunk": "rbxassetid://93301574515281"
+  }
+ },
+ "WildOak2": {
+  "assetId": "studio-import",
+  "hash": "aa513a113a0e789c",
+  "meshes": {
+   "BirdBox": "rbxassetid://87406228935913",
+   "Leaves": "rbxassetid://78256771564872",
+   "LeavesDark": "rbxassetid://129787202249025",
+   "LeavesLight": "rbxassetid://88906836354845",
+   "Limbs": "rbxassetid://139316523912727",
+   "Trunk": "rbxassetid://125768359194506"
+  }
+ },
+ "WildOak3": {
+  "assetId": "studio-import",
+  "hash": "54d97e062ad3c8f0",
+  "meshes": {
+   "Fungus": "rbxassetid://72670144942216",
+   "Leaves": "rbxassetid://95923270415425",
+   "LeavesDark": "rbxassetid://99195072651978",
+   "LeavesLight": "rbxassetid://79640946589600",
+   "Limbs": "rbxassetid://98837908039437",
+   "Trunk": "rbxassetid://99099146484178"
+  }
+ },
+ "WildOutcrop1": {
+  "assetId": "studio-import",
+  "hash": "3af3b460c9acbca0",
+  "meshes": {
+   "Pines": "rbxassetid://91964733284818",
+   "PinesLight": "rbxassetid://81287794360762",
+   "Rock": "rbxassetid://107454519399718",
+   "RockDark": "rbxassetid://126819913677099",
+   "Trunks": "rbxassetid://71643920495999",
+   "Turf": "rbxassetid://74592285149521"
+  }
+ },
+ "WildOutcrop2": {
+  "assetId": "studio-import",
+  "hash": "f8558e1cd2b7fb13",
+  "meshes": {
+   "Pines": "rbxassetid://92635958970813",
+   "PinesLight": "rbxassetid://80790552385919",
+   "Rock": "rbxassetid://81914433648917",
+   "RockDark": "rbxassetid://112780895013707",
+   "Trunks": "rbxassetid://95269349029378",
+   "Turf": "rbxassetid://100239044935334"
+  }
+ },
+ "WildOutcrop3": {
+  "assetId": "studio-import",
+  "hash": "93df8641d84126ce",
+  "meshes": {
+   "Pines": "rbxassetid://133005459044578",
+   "PinesLight": "rbxassetid://89051248993482",
+   "Rock": "rbxassetid://84511925012478",
+   "RockDark": "rbxassetid://71730422130992",
+   "Trunks": "rbxassetid://90344335580999",
+   "Turf": "rbxassetid://138252372066634"
+  }
+ },
+ "WildPebbles": {
+  "assetId": "studio-import",
+  "hash": "723b0cd2e0be0ed0",
+  "meshes": {
+   "Pebbles": "rbxassetid://110487111444374",
+   "PebblesDark": "rbxassetid://80080760535984"
+  }
+ },
+ "WildPine1": {
+  "assetId": "studio-import",
+  "hash": "7af3b823752050ec",
+  "meshes": {
+   "Needles": "rbxassetid://89305747914506",
+   "NeedlesDark": "rbxassetid://127702145306340",
+   "NeedlesLight": "rbxassetid://106579002264285",
+   "Roots": "rbxassetid://80902449888039",
+   "Trunk": "rbxassetid://120630528238112"
+  }
+ },
+ "WildPine2": {
+  "assetId": "studio-import",
+  "hash": "2c2ce60b71e38a6d",
+  "meshes": {
+   "Needles": "rbxassetid://137502797343046",
+   "NeedlesDark": "rbxassetid://89283255699337",
+   "NeedlesLight": "rbxassetid://75568249213830",
+   "Roots": "rbxassetid://96423152093766",
+   "Trunk": "rbxassetid://72917645729078"
+  }
+ },
+ "WildReeds": {
+  "assetId": "studio-import",
+  "hash": "735ca7cd9e61083b",
+  "meshes": {
+   "Heads": "rbxassetid://122807227847950",
+   "Reeds": "rbxassetid://110239800289400",
+   "ReedsLight": "rbxassetid://134463482073450"
+  }
+ },
+ "WildRuin": {
+  "assetId": "studio-import",
+  "hash": "b65c8b66ec096589",
+  "meshes": {
+   "Banner": "rbxassetid://87917599713620",
+   "Beams": "rbxassetid://134435659080916",
+   "Blocks": "rbxassetid://137381772282065",
+   "Ivy": "rbxassetid://122835403649487",
+   "Knoll": "rbxassetid://116424815635472",
+   "Openings": "rbxassetid://140221054822899",
+   "Rock": "rbxassetid://128936635075530",
+   "Stone": "rbxassetid://114202535452905",
+   "TreeTop": "rbxassetid://107072117130485"
+  }
+ },
+ "WildShrub1": {
+  "assetId": "studio-import",
+  "hash": "23feeea06160c226",
+  "meshes": {
+   "Blossom": "rbxassetid://127850296233405",
+   "Centres": "rbxassetid://105223805192782",
+   "Leaves": "rbxassetid://98793424558380",
+   "LeavesDark": "rbxassetid://78635828243946"
+  }
+ },
+ "WildShrub2": {
+  "assetId": "studio-import",
+  "hash": "a9d9e5e36e7bcc3c",
+  "meshes": {
+   "Berries": "rbxassetid://111559022414829",
+   "Leaves": "rbxassetid://113029572334449",
+   "LeavesDark": "rbxassetid://132954471977830",
+   "LeavesLight": "rbxassetid://122862208141677"
+  }
+ },
+ "WildShrub3": {
+  "assetId": "studio-import",
+  "hash": "16c3bc20aa196080",
+  "meshes": {
+   "Leaves": "rbxassetid://139563717949636",
+   "LeavesDark": "rbxassetid://90759822860649",
+   "LeavesLight": "rbxassetid://115802490926076"
+  }
+ },
+ "WildStump": {
+  "assetId": "studio-import",
+  "hash": "b355656382e8ad7a",
+  "meshes": {
+   "Bark": "rbxassetid://99426054726292",
+   "Caps": "rbxassetid://90823890389898",
+   "Heart": "rbxassetid://123675185749071",
+   "Moss": "rbxassetid://75833697970280",
+   "Rings": "rbxassetid://116801367182997",
+   "Roots": "rbxassetid://92392971112152",
+   "Stalks": "rbxassetid://129659210909039"
+  }
+ },
+ "WildTower": {
+  "assetId": "studio-import",
+  "hash": "788a87cc2620a897",
+  "meshes": {
+   "Banners": "rbxassetid://126174057075869",
+   "Crystal": "rbxassetid://114848461962407",
+   "Gold": "rbxassetid://88502412194924",
+   "Horns": "rbxassetid://100011084224013",
+   "Pines": "rbxassetid://110781340098602",
+   "Rock": "rbxassetid://70813758566962",
+   "RockDark": "rbxassetid://77622918780105",
+   "Roofs": "rbxassetid://77462265657895",
+   "Stone": "rbxassetid://136754300213842",
+   "Trim": "rbxassetid://120346385256097",
+   "Turf": "rbxassetid://116169953188189",
+   "Windows": "rbxassetid://96331067489086"
+  }
+ },
+ "WildWildflowers1": {
+  "assetId": "studio-import",
+  "hash": "be9a2bd89ac347c5",
+  "meshes": {
+   "PetalsWhite": "rbxassetid://90936116500051",
+   "PetalsYellow": "rbxassetid://90350673049652",
+   "Stems": "rbxassetid://95305373974605"
+  }
+ },
+ "WildWildflowers2": {
+  "assetId": "studio-import",
+  "hash": "0331f6391aca09c8",
+  "meshes": {
+   "PetalsPink": "rbxassetid://99576316057660",
+   "PetalsViolet": "rbxassetid://85584496431535",
+   "Stems": "rbxassetid://88639971610002"
+  }
+ },
+ "WildWildflowers3": {
+  "assetId": "studio-import",
+  "hash": "29aa6d06429b2649",
+  "meshes": {
+   "Centres": "rbxassetid://136331828096476",
+   "PetalsRed": "rbxassetid://137505960449915",
+   "PetalsWhite": "rbxassetid://96187129119533",
+   "Stems": "rbxassetid://76025404913267"
+  }
+ },
+ "WildWildflowers4": {
+  "assetId": "studio-import",
+  "hash": "518afcbb0785e729",
+  "meshes": {
+   "PetalsPink": "rbxassetid://137732048397897",
+   "PetalsWhite": "rbxassetid://85412673660063",
+   "PetalsYellow": "rbxassetid://105172751453247",
+   "Stems": "rbxassetid://107491562839146"
+  }
+ },
+ "WildWillow1": {
+  "assetId": "studio-import",
+  "hash": "e649b4d9c84e4bdb",
+  "meshes": {
+   "LeavesLight": "rbxassetid://92033210966766",
+   "Limbs": "rbxassetid://140693880283762",
+   "Strands": "rbxassetid://85711532637747",
+   "StrandsDark": "rbxassetid://96823727838911",
+   "Trunk": "rbxassetid://91977321191611"
+  }
+ },
+ "WildWindmill": {
+  "assetId": "studio-import",
+  "hash": "2a58fe3e6c2ec56b",
+  "meshes": {
+   "Gold": "rbxassetid://118503374030514",
+   "Mound": "rbxassetid://83477097827138",
+   "Planks": "rbxassetid://123430048650337",
+   "Plaster": "rbxassetid://84805081500295",
+   "Roof": "rbxassetid://81824775652844",
+   "Sacks": "rbxassetid://112823017388915",
+   "SailCloth": "rbxassetid://89383321372038",
+   "Sails": "rbxassetid://108267986912017",
+   "Shutters": "rbxassetid://80458989833746",
+   "Stone": "rbxassetid://77571577818997",
+   "Timber": "rbxassetid://115039825897140",
+   "Trim": "rbxassetid://140537129176087",
+   "Windows": "rbxassetid://87329750154542"
+  }
+ },
  "WoodenSword": {
   "assetId": "studio-import",
-  "hash": "8bca776174ef5563",
+  "hash": "64e95b8c872f3fcd",
   "meshes": {
-   "Blade": "rbxassetid://138286355028612",
-   "Grip": "rbxassetid://122059262389025",
-   "Hilt": "rbxassetid://137286869350453"
+   "Accent": "rbxassetid://129422459154233",
+   "Blade": "rbxassetid://89405313285044",
+   "Grip": "rbxassetid://93160982139740",
+   "Hilt": "rbxassetid://106752437447315",
+   "Marks": "rbxassetid://135663250476016",
+   "Ribbon": "rbxassetid://113711551906528"
   }
  }
 }
