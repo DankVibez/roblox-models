@@ -84,7 +84,7 @@ def preview() -> None:
     by_cat: dict[str, list[str]] = {}
     for name in load(MANIFEST):
         cat = cats.get(name)
-        if cat and cat != "Hidden":
+        if cat and cat not in ("Hidden", "NPCs"):
             by_cat.setdefault(cat, []).append(name)
     for cat, names in by_cat.items():
         out = PREVIEWS / f"{slug(cat)}.png"
@@ -92,6 +92,9 @@ def preview() -> None:
         print(f"[preview] {out.relative_to(LIB)} ({len(names)} models)")
     out = PREVIEWS / "armor.png"
     blender("armor_preview.py", str(out))
+    print(f"[preview] {out.relative_to(LIB)}")
+    out = PREVIEWS / "npcs.png"
+    blender("npc_preview.py", str(out))
     print(f"[preview] {out.relative_to(LIB)}")
 
 

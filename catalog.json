@@ -2814,6 +2814,239 @@
   ]
  },
  {
+  "category": "NPCs",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "SmoothPlastic"
+  ],
+  "name": "NpcPropBasket",
+  "pieces": 4,
+  "size": [
+   1.1,
+   1.4,
+   1.5
+  ],
+  "tris": 370,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Leather",
+   "Metal"
+  ],
+  "name": "NpcPropBook",
+  "pieces": 4,
+  "size": [
+   1.4,
+   0.6,
+   1.0
+  ],
+  "tris": 228,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Wood"
+  ],
+  "name": "NpcPropBroom",
+  "pieces": 3,
+  "size": [
+   1.1,
+   4.2,
+   0.6
+  ],
+  "tris": 344,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "materials": [
+   "Fabric"
+  ],
+  "name": "NpcPropCoil",
+  "pieces": 2,
+  "size": [
+   0.8,
+   1.6,
+   1.1
+  ],
+  "tris": 496,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal"
+  ],
+  "name": "NpcPropFan",
+  "pieces": 3,
+  "size": [
+   2.1,
+   0.6,
+   1.8
+  ],
+  "tris": 320,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "materials": [
+   "Glass",
+   "Metal",
+   "SmoothPlastic"
+  ],
+  "name": "NpcPropGem",
+  "pieces": 4,
+  "size": [
+   0.7,
+   1.3,
+   1.7
+  ],
+  "tris": 296,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Metal",
+   "Wood"
+  ],
+  "name": "NpcPropHalberd",
+  "pieces": 4,
+  "size": [
+   0.4,
+   7.3,
+   1.9
+  ],
+  "tris": 224,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "materials": [
+   "Leather",
+   "Metal",
+   "Wood"
+  ],
+  "name": "NpcPropHammer",
+  "pieces": 4,
+  "size": [
+   1.1,
+   0.6,
+   2.4
+  ],
+  "tris": 296,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "materials": [
+   "Metal",
+   "Wood"
+  ],
+  "name": "NpcPropLute",
+  "pieces": 4,
+  "size": [
+   0.6,
+   1.1,
+   3.2
+  ],
+  "tris": 298,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "materials": [
+   "Metal",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "NpcPropMug",
+  "pieces": 3,
+  "size": [
+   0.8,
+   1.0,
+   1.1
+  ],
+  "tris": 422,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "Wood"
+  ],
+  "name": "NpcPropRollingPin",
+  "pieces": 3,
+  "size": [
+   0.5,
+   0.5,
+   2.7
+  ],
+  "tris": 304,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "materials": [
+   "Glass",
+   "Leather",
+   "Metal"
+  ],
+  "name": "NpcPropTelescope",
+  "pieces": 4,
+  "size": [
+   0.5,
+   0.6,
+   2.3
+  ],
+  "tris": 360,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Nature",
   "kind": "blender",
   "materials": [
@@ -5997,6 +6230,29 @@
   ]
  },
  {
+  "category": "Wild",
+  "kind": "blender",
+  "materials": [
+   "Cobblestone",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Slate",
+   "Wood"
+  ],
+  "name": "WildWindmillBase",
+  "pieces": 6,
+  "size": [
+   32.1,
+   26.7,
+   47.5
+  ],
+  "tris": 4058,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Weapons",
   "kind": "blender",
   "materials": [
@@ -6433,6 +6689,318 @@
    "Body"
   ],
   "tris": 3488,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "name": "NpcBaker",
+  "parts": [
+   "Head",
+   "LeftFoot",
+   "LeftHand",
+   "LeftLowerArm",
+   "LeftLowerLeg",
+   "LeftUpperArm",
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightFoot",
+   "RightHand",
+   "RightLowerArm",
+   "RightLowerLeg",
+   "RightUpperArm",
+   "RightUpperLeg",
+   "UpperTorso"
+  ],
+  "tris": 3023,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "name": "NpcBard",
+  "parts": [
+   "Head",
+   "LeftFoot",
+   "LeftHand",
+   "LeftLowerArm",
+   "LeftLowerLeg",
+   "LeftUpperArm",
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightFoot",
+   "RightHand",
+   "RightLowerArm",
+   "RightLowerLeg",
+   "RightUpperArm",
+   "RightUpperLeg",
+   "UpperTorso"
+  ],
+  "tris": 3627,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "name": "NpcDocker",
+  "parts": [
+   "Head",
+   "LeftFoot",
+   "LeftHand",
+   "LeftLowerArm",
+   "LeftLowerLeg",
+   "LeftUpperArm",
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightFoot",
+   "RightHand",
+   "RightLowerArm",
+   "RightLowerLeg",
+   "RightUpperArm",
+   "RightUpperLeg",
+   "UpperTorso"
+  ],
+  "tris": 3140,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "name": "NpcFarmer",
+  "parts": [
+   "Head",
+   "LeftFoot",
+   "LeftHand",
+   "LeftLowerArm",
+   "LeftLowerLeg",
+   "LeftUpperArm",
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightFoot",
+   "RightHand",
+   "RightLowerArm",
+   "RightLowerLeg",
+   "RightUpperArm",
+   "RightUpperLeg",
+   "UpperTorso"
+  ],
+  "tris": 3526,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "name": "NpcFishwife",
+  "parts": [
+   "Head",
+   "LeftFoot",
+   "LeftHand",
+   "LeftLowerArm",
+   "LeftLowerLeg",
+   "LeftUpperArm",
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightFoot",
+   "RightHand",
+   "RightLowerArm",
+   "RightLowerLeg",
+   "RightUpperArm",
+   "RightUpperLeg",
+   "UpperTorso"
+  ],
+  "tris": 3743,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "name": "NpcGuard",
+  "parts": [
+   "Head",
+   "LeftFoot",
+   "LeftHand",
+   "LeftLowerArm",
+   "LeftLowerLeg",
+   "LeftUpperArm",
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightFoot",
+   "RightHand",
+   "RightLowerArm",
+   "RightLowerLeg",
+   "RightUpperArm",
+   "RightUpperLeg",
+   "UpperTorso"
+  ],
+  "tris": 3757,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "name": "NpcJeweller",
+  "parts": [
+   "Head",
+   "LeftFoot",
+   "LeftHand",
+   "LeftLowerArm",
+   "LeftLowerLeg",
+   "LeftUpperArm",
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightFoot",
+   "RightHand",
+   "RightLowerArm",
+   "RightLowerLeg",
+   "RightUpperArm",
+   "RightUpperLeg",
+   "UpperTorso"
+  ],
+  "tris": 3560,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "name": "NpcLady",
+  "parts": [
+   "Head",
+   "LeftFoot",
+   "LeftHand",
+   "LeftLowerArm",
+   "LeftLowerLeg",
+   "LeftUpperArm",
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightFoot",
+   "RightHand",
+   "RightLowerArm",
+   "RightLowerLeg",
+   "RightUpperArm",
+   "RightUpperLeg",
+   "UpperTorso"
+  ],
+  "tris": 3870,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "name": "NpcMerchant",
+  "parts": [
+   "Head",
+   "LeftFoot",
+   "LeftHand",
+   "LeftLowerArm",
+   "LeftLowerLeg",
+   "LeftUpperArm",
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightFoot",
+   "RightHand",
+   "RightLowerArm",
+   "RightLowerLeg",
+   "RightUpperArm",
+   "RightUpperLeg",
+   "UpperTorso"
+  ],
+  "tris": 3116,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "name": "NpcSailor",
+  "parts": [
+   "Head",
+   "LeftFoot",
+   "LeftHand",
+   "LeftLowerArm",
+   "LeftLowerLeg",
+   "LeftUpperArm",
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightFoot",
+   "RightHand",
+   "RightLowerArm",
+   "RightLowerLeg",
+   "RightUpperArm",
+   "RightUpperLeg",
+   "UpperTorso"
+  ],
+  "tris": 3229,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "name": "NpcScholar",
+  "parts": [
+   "Head",
+   "LeftFoot",
+   "LeftHand",
+   "LeftLowerArm",
+   "LeftLowerLeg",
+   "LeftUpperArm",
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightFoot",
+   "RightHand",
+   "RightLowerArm",
+   "RightLowerLeg",
+   "RightUpperArm",
+   "RightUpperLeg",
+   "UpperTorso"
+  ],
+  "tris": 3668,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "NPCs",
+  "kind": "blender",
+  "name": "NpcSmith",
+  "parts": [
+   "Head",
+   "LeftFoot",
+   "LeftHand",
+   "LeftLowerArm",
+   "LeftLowerLeg",
+   "LeftUpperArm",
+   "LeftUpperLeg",
+   "LowerTorso",
+   "RightFoot",
+   "RightHand",
+   "RightLowerArm",
+   "RightLowerLeg",
+   "RightUpperArm",
+   "RightUpperLeg",
+   "UpperTorso"
+  ],
+  "tris": 3806,
   "uploadedFor": [
    "glaze-creations-limited"
   ]

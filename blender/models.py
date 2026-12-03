@@ -1,7 +1,7 @@
 """Every Blender model in the library, as code. Each function returns a list of lowpoly.Piece.
 
 Nature lives in nature.py, weapons in weapons.py, armor in armor.py (Slime Meadow's higher tiers in armor_tiers.py), enemies in enemies.py and
-bedroom props in bedroom.py, the dungeon kit in dungeon.py, the port kit in port.py; the village buildings are here. MODELS is the registry (name ->
+bedroom props in bedroom.py, the dungeon kit in dungeon.py, the port kit in port.py, the townsfolk in npcs.py; the village buildings are here. MODELS is the registry (name ->
 function), CATEGORIES (at the bottom) sorts them for the catalog.
 
 Blender axes: +Y is the model's front (Roblox -Z), +Z is up. 1 unit = 1 stud. Props stand on
@@ -33,6 +33,7 @@ import hub_town
 import intro_meadow
 import intro_room
 import back_gear
+import npcs
 
 # --------------------------------------------------------------------------------- hub
 
@@ -235,11 +236,13 @@ MODELS.update(port.MODELS)
 MODELS.update(hub_terrain.MODELS)
 for kit in (hub_town, hub_plaza, hub_harbour, hub_nature, intro_meadow, intro_room, back_gear):
     MODELS.update(kit.MODELS)
+MODELS.update(npcs.MODELS)
 # (the five oldest weapons' remakes take over their names)
 MODELS.update({name.removesuffix("New"): fn for name, fn in weapons_new.MODELS.items()})
 
 # Where each model shows up in the catalog and the previews/ sheets. Armor sets are listed by
-# themselves (their pieces carry a body-part bone). Add every new model to one of these.
+# themselves (their pieces carry a body-part bone), and so are the townsfolk's outfits, by the outfit's
+# name (NpcSmith for NpcSmith_Head and so on). Add every new model to one of these.
 CATEGORIES = {
     "Nature": ["TreeRound1", "TreeRound2", "TreeRound3", "TreePine1", "TreePine2", "Rock1", "Rock2", "Rock3", "Bush1", "Bush2", "GrassTuft", "Flowers", "Pebbles"],
     "Village": ["LampPost", "PortalArch", "ShopStall", "Forge", "Appraiser", "Fence", "Signpost"],
@@ -256,9 +259,10 @@ CATEGORIES = {
     "Town": ["HubShop", "HubForge", "HubAppraiser", "HubHouseBaker", "HubHouseCobbler", "HubHouseFlorist", "HubWarehouse", "HubPortal"],
     "Plaza": ["PlazaCentre", "PlazaQuarter", "PlazaRoadQuarter", "PlazaWalkQuarter", "PlazaOverlook", "PlazaBedA", "PlazaBedB", "PlazaBalustrade", "PlazaPier", "PlazaLamp", "PlazaLampSmall", "PlazaBench", "PlazaSignpost", "PlazaBannerPole", "PlazaNoticeBoard", "PlazaStallFish", "PlazaStallFruit", "PlazaStallPotion", "PlazaBarrels", "PlazaCrates", "PlazaSacks", "PlazaHandCart", "PlazaHayCart", "PlazaHedge", "PlazaPlanter", "PlazaTelescope", "PlazaPennant", "PlazaLaundry1", "PlazaLaundry2", "PlazaLaundry3", "PlazaWell", "PlazaYard", "PlazaDummySlime", "PlazaDummyMushroom", "PlazaDummyPirate"],
     "Harbour": ["HarbourSteps", "HarbourTerraceWest", "HarbourTerraceEast", "HarbourQuayWest", "HarbourQuayEast", "HarbourQuayMid", "HarbourBreakwater", "HarbourLighthouse", "HarbourPier", "HarbourPierEnd", "HarbourShip", "HarbourSloop", "HarbourRowBoat", "HarbourBuoy", "HarbourBollard", "HarbourCrane", "HarbourNetRack", "HarbourLobsterPots", "HarbourFishCrates", "HarbourRopeCoil", "HarbourAnchor", "HarbourLamp", "HarbourCargo", "HarbourFishTable", "HarbourSign"],
-    "Wild": ["WildOak1", "WildOak2", "WildOak3", "WildPine1", "WildPine2", "WildBirch1", "WildBirch2", "WildBlossom1", "WildBlossom2", "WildWillow1", "WildShrub1", "WildShrub2", "WildShrub3", "WildWildflowers1", "WildWildflowers2", "WildWildflowers3", "WildWildflowers4", "WildGrass1", "WildGrass2", "WildGrass3", "WildFern", "WildReeds", "WildMushrooms", "WildPebbles", "WildBoulder1", "WildBoulder2", "WildBoulder3", "WildLog", "WildStump", "WildIvy", "WildForest1", "WildForest2", "WildForest3", "WildOutcrop1", "WildOutcrop2", "WildOutcrop3", "WildWindmill", "WildFarm", "WildRuin", "WildTower"],
+    "Wild": ["WildOak1", "WildOak2", "WildOak3", "WildPine1", "WildPine2", "WildBirch1", "WildBirch2", "WildBlossom1", "WildBlossom2", "WildWillow1", "WildShrub1", "WildShrub2", "WildShrub3", "WildWildflowers1", "WildWildflowers2", "WildWildflowers3", "WildWildflowers4", "WildGrass1", "WildGrass2", "WildGrass3", "WildFern", "WildReeds", "WildMushrooms", "WildPebbles", "WildBoulder1", "WildBoulder2", "WildBoulder3", "WildLog", "WildStump", "WildIvy", "WildForest1", "WildForest2", "WildForest3", "WildOutcrop1", "WildOutcrop2", "WildOutcrop3", "WildWindmill", "WildWindmillBase", "WildFarm", "WildRuin", "WildTower"],
     "Tutorial": ["TutorialGround", "TutorialFence", "TutorialPost", "TutorialGate", "TutorialSign", "TutorialRack", "TutorialTarget", "TutorialHay", "TutorialCart", "TutorialCampfire", "TutorialTent", "TutorialBanner", "TutorialScarecrow", "TutorialPond", "TutorialBeehive", "TutorialWell", "TutorialHill1", "TutorialHill2", "TutorialCloud1", "TutorialCloud2"],
     "BedroomNight": ["RoomShell", "RoomWindow", "RoomDoor", "RoomBed", "RoomNightstands", "RoomDesk", "RoomChair", "RoomRug", "RoomDresser", "RoomChairReading", "RoomMirror", "RoomChest", "RoomShelves", "RoomPlants", "RoomLaundry", "RoomWallArt", "RoomFairyLights", "RoomCeilingLamp", "RoomClutter", "RoomPhone", "RoomGarden", "RoomHouseA", "RoomHouseB", "RoomStreetLamp", "RoomMoon", "RoomCloudNight"],
     "BackGear": ["BackScabbardSword", "BackScabbardKatana", "BackScabbardRapier", "BackHook", "BackShieldStrap"],
+    "NPCs": ["NpcMerchant", "NpcSmith", "NpcJeweller", "NpcGuard", "NpcSailor", "NpcDocker", "NpcFishwife", "NpcFarmer", "NpcBaker", "NpcLady", "NpcScholar", "NpcBard", "NpcPropHammer", "NpcPropBroom", "NpcPropMug", "NpcPropHalberd", "NpcPropLute", "NpcPropBasket", "NpcPropBook", "NpcPropGem", "NpcPropRollingPin", "NpcPropCoil", "NpcPropTelescope", "NpcPropFan"],
     "Hidden": ["PipelineTest"],
 }

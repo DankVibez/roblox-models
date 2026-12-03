@@ -86,9 +86,9 @@ def collect() -> list[dict]:
             c.setdefault("_pieces", []).extend(pieces)
             continue
         if any(p.get("bone") for p in pieces):
-            # armor is one model per body part (IronHelm_Head, IronChestplate_UpperTorso, ...)
+            # armor and the townsfolk's outfits are one model per body part (IronHelm_Head, IronChestplate_UpperTorso, ...)
             item_name, _, part = name.partition("_")
-            a = armor.setdefault(item_name, {"name": item_name, "kind": "blender", "category": "Armor", "parts": [], "tris": 0, "uploadedFor": owners_with(name)})
+            a = armor.setdefault(item_name, {"name": item_name, "kind": "blender", "category": cats.get(item_name, "Armor"), "parts": [], "tris": 0, "uploadedFor": owners_with(name)})
             a["parts"].append(part)
             a["tris"] += sum(p.get("tris", 0) for p in pieces)
             continue
@@ -176,14 +176,18 @@ def write_markdown(items: list[dict]) -> None:
             img = PREVIEWS / f"{slug(cat)}.png"
             if img.exists():
                 out += [f"![{cat}](previews/{img.name})", ""]
-            if cat == "Armor":
+            worn = [it for it in group if "parts" in it]
+            rest = [it for it in group if "parts" not in it]
+            if worn:
                 out += ["Fits any R15 avatar: each piece is modelled on the standard body and stretched to the wearer's body parts.", ""]
                 out += ["| Name | Body parts | Triangles | Uploaded for |", "|---|---|---|---|"]
-                for it in group:
+                for it in worn:
                     out.append(f"| {it['name']} | {', '.join(it['parts'])} | {it['tris']} | {', '.join(it['uploadedFor']) or '-'} |")
-            else:
+            if worn and rest:
+                out.append("")
+            if rest:
                 out += ["| Name | Size (studs, W x H x D) | Pieces | Triangles | Materials | Uploaded for |", "|---|---|---|---|---|---|"]
-                for it in group:
+                for it in rest:
                     w, h, d = it["size"]
                     out.append(f"| {it['name']} | {w} x {h} x {d} | {it['pieces']} | {it['tris']} | {', '.join(it['materials'])} | {', '.join(it['uploadedFor']) or '-'} |")
             out.append("")

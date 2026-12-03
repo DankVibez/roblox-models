@@ -1224,6 +1224,80 @@ def window(frame_, pane, m, w, h, depth=0.3, sill=True, bars=True, head="round")
             frame_.box((w + 1.1, 0.5, 0.3), at=(0, depth + 0.1, -0.1))
 
 
+def windmill_base():
+    """What the mill stands on where the hill's too steep for it: a tall stone drum with a paved top, a low wall
+    round it, buttresses, and stairs down the front (+Y). Its top is z = 0."""
+    stone = Piece("Stone", "Cobblestone", STONE, collide="None")
+    trim = Piece("Trim", "Limestone", LIMESTONE, collide="None")
+    pave = Piece("Paving", "Slate", (168, 160, 148), collide="None")
+    timber = Piece("Timber", "Wood", OAK, collide="None")
+    gold = Piece("Gold", "Metal", GOLD, collide="None", variant="Gold")
+    glow = Piece("Glow", "Neon", (255, 214, 130), collide="None", neon_light={"range": 14, "brightness": 0.8})
+    N = 12
+    OFF = math.pi / N
+
+    def ring_(r, z):
+        return [(math.cos(OFF + k / N * TAU) * r, math.sin(OFF + k / N * TAU) * r, z) for k in range(N)]
+
+    # the drum, battered outward as it goes down
+    stone.loft([ring_(14.6, -17), ring_(13.6, -11), ring_(12.7, -5), ring_(12.2, -0.9)])
+    trim.loft([ring_(12.75, -5.5), ring_(12.95, -5.2), ring_(12.95, -4.8), ring_(12.75, -4.5)])
+    trim.loft([ring_(12.2, -1.0), ring_(12.75, -0.75), ring_(12.75, -0.1), ring_(12.5, 0.06)])
+    pave.loft([ring_(12.3, -0.1), ring_(12.0, 0.1)], tip=(0, 0, 0.12))
+    # buttresses
+    for k in range(N):
+        a = OFF + k / N * TAU
+        d = (math.cos(a), math.sin(a))
+        if d[1] > 0.8:
+            continue
+        if k % 2 == 0:
+            for (z0, z1, r0, r1, w) in ((-17, -6.4, 16.2, 14.1, 1.5), (-6.4, -2.2, 13.9, 12.9, 1.3)):
+                t = (-d[1], d[0])
+                rows = []
+                for z, r in ((z0, r0), (z1, r1)):
+                    rows.append([(d[0] * (r - 2.6) + t[0] * w, d[1] * (r - 2.6) + t[1] * w, z), (d[0] * r + t[0] * w, d[1] * r + t[1] * w, z), (d[0] * r - t[0] * w, d[1] * r - t[1] * w, z), (d[0] * (r - 2.6) - t[0] * w, d[1] * (r - 2.6) - t[1] * w, z)])
+                stone.loft(rows)
+    # a low wall round the top, open at the stairs
+    for k in range(N):
+        a0, a1 = OFF + k / N * TAU, OFF + (k + 1) / N * TAU
+        mid = (a0 + a1) / 2
+        if math.sin(mid) > 0.94:
+            continue
+        m = (math.cos(mid) * 11.55, math.sin(mid) * 11.55)
+        length = 2 * 11.95 * math.sin(math.pi / N) - 0.5
+        rot = (0, 0, math.degrees(mid) + 90)
+        stone.box((length, 0.8, 1.2), at=(m[0], m[1], 0.66), rot=rot)
+        trim.box((length + 0.2, 1.1, 0.3), at=(m[0], m[1], 1.38), rot=rot)
+    for k in range(N):
+        a = OFF + k / N * TAU
+        p_ = (math.cos(a) * 11.85, math.sin(a) * 11.85)
+        trim.cyl(0.75, 0.68, 1.9, at=(p_[0], p_[1], 0.98), segments=8)
+        trim.cyl(0.85, 0.6, 0.35, at=(p_[0], p_[1], 2.05), segments=8)
+    # stairs down the front, with cheeks either side
+    steps = 17
+    for i in range(steps):
+        z = -0.9 * i
+        y = 11.6 + 1.15 * i
+        pave.box((5.6 + 0.012 * i, 1.5, 0.34), at=(0, y + 0.55, z - 0.17 - 0.45))
+        stone.box((5.5, 1.25, 3.0), at=(0, y + 0.5, z - 2.3))
+    for s_ in (-1, 1):
+        rows = []
+        for (y, z) in ((10.9, 0.5), (11.9, 0.5), (31.4, -14.9)):
+            rows.append([(s_ * 2.8, y, z - 5.5), (s_ * 3.7, y, z - 5.5), (s_ * 3.7, y, z + 0.5), (s_ * 2.8, y, z + 0.5)])
+        stone.loft(rows)
+        cap = []
+        for (y, z) in ((10.8, 1.0), (11.95, 1.0), (31.5, -14.4)):
+            cap.append([(s_ * 2.65, y, z), (s_ * 3.85, y, z), (s_ * 3.85, y, z + 0.28), (s_ * 2.65, y, z + 0.28)])
+        trim.loft(cap)
+        # lanterns at the top of the stairs
+        timber.box((0.34, 0.34, 3.4), at=(s_ * 3.25, 11.3, 2.9))
+        gold.box((0.9, 0.9, 0.16), at=(s_ * 3.25, 11.3, 4.64))
+        glow.box((0.6, 0.6, 0.8), at=(s_ * 3.25, 11.3, 5.12))
+        gold.cyl(0.62, 0.1, 0.5, at=(s_ * 3.25, 11.3, 5.78), segments=6)
+    trim.bevel(0.05)
+    return [stone, trim, pave, timber, gold, glow]
+
+
 def windmill():
     """A plaster mill on a stone base, 40 tall to the top of its sails. "Sails" and "SailCloth" are both
     centred on POINTS Hub and spin about the model's front axis (+Y)."""
@@ -1888,6 +1962,7 @@ MODELS = {
     "WildOutcrop2": outcrop(2),
     "WildOutcrop3": outcrop(3),
     "WildWindmill": windmill,
+    "WildWindmillBase": windmill_base,
     "WildFarm": farm,
     "WildRuin": ruin,
     "WildTower": tower,

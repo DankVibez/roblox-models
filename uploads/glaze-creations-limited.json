@@ -3078,6 +3078,1781 @@
    "Wood": "rbxassetid://120397259291298"
   }
  },
+ "NpcBaker_Head": {
+  "assetId": "studio-import",
+  "hash": "64cc371723ac12d4",
+  "meshes": {
+   "Brows": "rbxassetid://76060752584467",
+   "Cheeks": "rbxassetid://110593004549961",
+   "EyeWhites": "rbxassetid://75463888655042",
+   "Face": "rbxassetid://120155739981897",
+   "Hair": "rbxassetid://91803784438940",
+   "Lids": "rbxassetid://78964240795728",
+   "Mouth": "rbxassetid://109042599714230",
+   "Nose": "rbxassetid://82634218427079",
+   "Pupils": "rbxassetid://130417478975159",
+   "Teeth": "rbxassetid://127499405817540",
+   "Tongue": "rbxassetid://75386696090352",
+   "Toque": "rbxassetid://121874014557925",
+   "ToqueBand": "rbxassetid://127281306130395"
+  }
+ },
+ "NpcBaker_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "e1116cc860c97a95",
+  "meshes": {
+   "Shoe": "rbxassetid://112587624452325",
+   "Sole": "rbxassetid://81822278395579"
+  }
+ },
+ "NpcBaker_LeftHand": {
+  "assetId": "studio-import",
+  "hash": "57ed6a850aabddc7",
+  "meshes": {
+   "Hand": "rbxassetid://95585377213911"
+  }
+ },
+ "NpcBaker_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "16feb87b609000e3",
+  "meshes": {
+   "Forearm": "rbxassetid://132255172620807"
+  }
+ },
+ "NpcBaker_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "d629560410780273",
+  "meshes": {
+   "Hem": "rbxassetid://93949843738117",
+   "Trousers": "rbxassetid://105177179328948"
+  }
+ },
+ "NpcBaker_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "c4c706ed8dcad15b",
+  "meshes": {
+   "Jacket": "rbxassetid://119850589322789",
+   "JacketTrim": "rbxassetid://81645962029451"
+  }
+ },
+ "NpcBaker_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "7c6a74cc1bcd8a8c",
+  "meshes": {
+   "Apron": "rbxassetid://94043580193635",
+   "Flour": "rbxassetid://104622526364048",
+   "Trousers": "rbxassetid://74202291701955"
+  }
+ },
+ "NpcBaker_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "e91254be3040e8c1",
+  "meshes": {
+   "Apron": "rbxassetid://105451879350602",
+   "ApronTie": "rbxassetid://128942178627749",
+   "Flour": "rbxassetid://95428444833297",
+   "Towel": "rbxassetid://129629997362941",
+   "Trousers": "rbxassetid://90535493659582"
+  }
+ },
+ "NpcBaker_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "46a0ef5f92e6fff5",
+  "meshes": {
+   "Shoe": "rbxassetid://108327030846285",
+   "Sole": "rbxassetid://78328138576021"
+  }
+ },
+ "NpcBaker_RightHand": {
+  "assetId": "studio-import",
+  "hash": "b1dd7e899365f5d0",
+  "meshes": {
+   "Hand": "rbxassetid://70604413289360"
+  }
+ },
+ "NpcBaker_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "1dbe3f5e12f68739",
+  "meshes": {
+   "Forearm": "rbxassetid://133586039853648"
+  }
+ },
+ "NpcBaker_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "8539e262d9744a80",
+  "meshes": {
+   "Hem": "rbxassetid://128575252943670",
+   "Trousers": "rbxassetid://109128493268573"
+  }
+ },
+ "NpcBaker_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "37e1a7ba4bcf5024",
+  "meshes": {
+   "Jacket": "rbxassetid://105872066470963",
+   "JacketTrim": "rbxassetid://105864956043586"
+  }
+ },
+ "NpcBaker_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "9fa136ad5d65f62f",
+  "meshes": {
+   "Apron": "rbxassetid://125048402589176",
+   "Flour": "rbxassetid://72607379976806",
+   "Trousers": "rbxassetid://109647264415769"
+  }
+ },
+ "NpcBaker_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "ae6826b757019d74",
+  "meshes": {
+   "Buttons": "rbxassetid://121155035631960",
+   "Jacket": "rbxassetid://110069815343592",
+   "JacketTrim": "rbxassetid://74144129809481",
+   "Neckerchief": "rbxassetid://80268620602934"
+  }
+ },
+ "NpcBard_Head": {
+  "assetId": "studio-import",
+  "hash": "e76ced56cde960ae",
+  "meshes": {
+   "Brooch": "rbxassetid://77214733198234",
+   "Brows": "rbxassetid://72639565762621",
+   "Cap": "rbxassetid://85983739504746",
+   "CapBrim": "rbxassetid://83496568462907",
+   "Cheeks": "rbxassetid://123795342300556",
+   "EyeWhites": "rbxassetid://118685944302017",
+   "Face": "rbxassetid://81201632310479",
+   "Hair": "rbxassetid://122342819091384",
+   "Lids": "rbxassetid://95359549210047",
+   "Mouth": "rbxassetid://101769632633333",
+   "Nose": "rbxassetid://121099133942669",
+   "Plume": "rbxassetid://102132348524254",
+   "Pupils": "rbxassetid://115559975541348",
+   "Teeth": "rbxassetid://123024499111392"
+  }
+ },
+ "NpcBard_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "598bbc3eb58f3b4e",
+  "meshes": {
+   "Bell": "rbxassetid://131305919276003",
+   "Boot": "rbxassetid://126109676690454",
+   "Sole": "rbxassetid://72104583872187"
+  }
+ },
+ "NpcBard_LeftHand": {
+  "assetId": "studio-import",
+  "hash": "4b0c4eac57e45e1a",
+  "meshes": {
+   "Hand": "rbxassetid://95585377213911"
+  }
+ },
+ "NpcBard_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "2c91a22dc7dd98c0",
+  "meshes": {
+   "GoldTrim": "rbxassetid://105949003210188",
+   "Ruffle": "rbxassetid://77709457957422",
+   "Sleeve": "rbxassetid://127723996136071"
+  }
+ },
+ "NpcBard_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "ed67cc1b8ddf06f5",
+  "meshes": {
+   "Boot": "rbxassetid://88861774928300",
+   "BootCuff": "rbxassetid://118048216595353",
+   "Hose": "rbxassetid://79244878016280"
+  }
+ },
+ "NpcBard_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "142044edb2e6fc1c",
+  "meshes": {
+   "GoldTrim": "rbxassetid://97211605275295",
+   "Slashes": "rbxassetid://84596639400525",
+   "Sleeve": "rbxassetid://117063066467222"
+  }
+ },
+ "NpcBard_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "08eddcbe70ba4d11",
+  "meshes": {
+   "Breeches": "rbxassetid://76505792022593",
+   "Hose": "rbxassetid://97858476436163"
+  }
+ },
+ "NpcBard_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "c7d40cfe0f968047",
+  "meshes": {
+   "Belt": "rbxassetid://88462719214695",
+   "Buckle": "rbxassetid://101818148861624",
+   "Hose": "rbxassetid://128980704792192",
+   "Peplum": "rbxassetid://87377013364978"
+  }
+ },
+ "NpcBard_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "a6a82eea1da25f7f",
+  "meshes": {
+   "Bell": "rbxassetid://113464764166692",
+   "Boot": "rbxassetid://115661668283524",
+   "Sole": "rbxassetid://83941780228211"
+  }
+ },
+ "NpcBard_RightHand": {
+  "assetId": "studio-import",
+  "hash": "b73e965de6b2a9fa",
+  "meshes": {
+   "Hand": "rbxassetid://70604413289360"
+  }
+ },
+ "NpcBard_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "839fd4aa6ff0bcd4",
+  "meshes": {
+   "GoldTrim": "rbxassetid://105555848870741",
+   "Ruffle": "rbxassetid://70416598156196",
+   "Sleeve": "rbxassetid://75434085082617"
+  }
+ },
+ "NpcBard_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "b40b2106c08c1b87",
+  "meshes": {
+   "Boot": "rbxassetid://107143892610976",
+   "BootCuff": "rbxassetid://91191540963333",
+   "Hose": "rbxassetid://119357169212406"
+  }
+ },
+ "NpcBard_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "275a026853aaae79",
+  "meshes": {
+   "GoldTrim": "rbxassetid://115025251663273",
+   "Slashes": "rbxassetid://99776110933593",
+   "Sleeve": "rbxassetid://84275348894167"
+  }
+ },
+ "NpcBard_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "1f477aa818e891e0",
+  "meshes": {
+   "Breeches": "rbxassetid://129081677913138",
+   "Hose": "rbxassetid://124298473736263"
+  }
+ },
+ "NpcBard_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "a786b239080112e3",
+  "meshes": {
+   "Buttons": "rbxassetid://97247334570575",
+   "Cape": "rbxassetid://98655483289289",
+   "Doublet": "rbxassetid://81168137292424",
+   "DoubletSlashes": "rbxassetid://80677516835797",
+   "Ruff": "rbxassetid://81014444832795"
+  }
+ },
+ "NpcDocker_Head": {
+  "assetId": "studio-import",
+  "hash": "58abc10e03301950",
+  "meshes": {
+   "Bandana": "rbxassetid://112934613101985",
+   "BandanaBand": "rbxassetid://78822319154606",
+   "Beard": "rbxassetid://140168728430363",
+   "Brows": "rbxassetid://75222519949751",
+   "Earring": "rbxassetid://118274221206641",
+   "EyeWhites": "rbxassetid://118724772323979",
+   "Face": "rbxassetid://128674489677860",
+   "Lids": "rbxassetid://123084338610049",
+   "Mouth": "rbxassetid://80153441294194",
+   "Nose": "rbxassetid://106122061631032",
+   "Pupils": "rbxassetid://132110827562098",
+   "Teeth": "rbxassetid://123116284223843"
+  }
+ },
+ "NpcDocker_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "e57f919be6ff149b",
+  "meshes": {
+   "Boot": "rbxassetid://112587624452325",
+   "Sole": "rbxassetid://81822278395579"
+  }
+ },
+ "NpcDocker_LeftHand": {
+  "assetId": "studio-import",
+  "hash": "c7296a6a9e3a9b0d",
+  "meshes": {
+   "Hand": "rbxassetid://95585377213911"
+  }
+ },
+ "NpcDocker_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "c3034d0caa0ee8fd",
+  "meshes": {
+   "Forearm": "rbxassetid://119852313667122",
+   "WristWrap": "rbxassetid://85395579073774"
+  }
+ },
+ "NpcDocker_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "ba6dd0487f6852d5",
+  "meshes": {
+   "Boot": "rbxassetid://77655017492438",
+   "Cuff": "rbxassetid://73665840199870",
+   "Trousers": "rbxassetid://94501562719597"
+  }
+ },
+ "NpcDocker_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "5755469a7f0b84e2",
+  "meshes": {
+   "Pad": "rbxassetid://97268054929529",
+   "PadStrap": "rbxassetid://85145434701096",
+   "Rivets": "rbxassetid://118411782106297",
+   "Shirt": "rbxassetid://140683333043288"
+  }
+ },
+ "NpcDocker_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "2ee423407d052f31",
+  "meshes": {
+   "Trousers": "rbxassetid://74202291701955"
+  }
+ },
+ "NpcDocker_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "428b5481de14b46a",
+  "meshes": {
+   "Belt": "rbxassetid://103135855865851",
+   "Buckle": "rbxassetid://122643440201417",
+   "Hook": "rbxassetid://123580363784703",
+   "HookGrip": "rbxassetid://135741363035003",
+   "Trousers": "rbxassetid://78592186973071"
+  }
+ },
+ "NpcDocker_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "d030a37802d88685",
+  "meshes": {
+   "Boot": "rbxassetid://108327030846285",
+   "Sole": "rbxassetid://78328138576021"
+  }
+ },
+ "NpcDocker_RightHand": {
+  "assetId": "studio-import",
+  "hash": "3216b6a8ffe62935",
+  "meshes": {
+   "Hand": "rbxassetid://70604413289360"
+  }
+ },
+ "NpcDocker_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "1f681b197bd76bc5",
+  "meshes": {
+   "Forearm": "rbxassetid://133670274518353",
+   "WristWrap": "rbxassetid://140032771257298"
+  }
+ },
+ "NpcDocker_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "f64e91aca2b776b1",
+  "meshes": {
+   "Boot": "rbxassetid://103399546914988",
+   "Cuff": "rbxassetid://83574288301514",
+   "Trousers": "rbxassetid://130415644833838"
+  }
+ },
+ "NpcDocker_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "2770eea81e7edf70",
+  "meshes": {
+   "Shirt": "rbxassetid://72094574427297"
+  }
+ },
+ "NpcDocker_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "4dfe643f1d553d53",
+  "meshes": {
+   "Patch": "rbxassetid://138167626020044",
+   "Trousers": "rbxassetid://109647264415769"
+  }
+ },
+ "NpcDocker_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "a249cfe3d0764854",
+  "meshes": {
+   "Chest": "rbxassetid://83836542723655",
+   "Jerkin": "rbxassetid://79977810397621",
+   "JerkinTrim": "rbxassetid://132495533298551",
+   "Laces": "rbxassetid://119499262785941",
+   "Shirt": "rbxassetid://93030171411919"
+  }
+ },
+ "NpcFarmer_Head": {
+  "assetId": "studio-import",
+  "hash": "3d757a2ced8d9179",
+  "meshes": {
+   "Brows": "rbxassetid://93479470591210",
+   "Cheeks": "rbxassetid://104327934330382",
+   "EyeWhites": "rbxassetid://124071262416829",
+   "Face": "rbxassetid://112390429783561",
+   "Freckles": "rbxassetid://138070665823342",
+   "Hair": "rbxassetid://86402995129797",
+   "Lids": "rbxassetid://122252005777768",
+   "Mouth": "rbxassetid://121507334445402",
+   "Nose": "rbxassetid://76114897921450",
+   "Pupils": "rbxassetid://126964675146520",
+   "Ribbon": "rbxassetid://124854558456074",
+   "StrawEdge": "rbxassetid://117015805918508",
+   "StrawHat": "rbxassetid://125804912529171",
+   "Teeth": "rbxassetid://83553499001299",
+   "Wheat": "rbxassetid://112156610793784"
+  }
+ },
+ "NpcFarmer_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "70ccaf16aa32f040",
+  "meshes": {
+   "Boot": "rbxassetid://112587624452325",
+   "Sole": "rbxassetid://81822278395579"
+  }
+ },
+ "NpcFarmer_LeftHand": {
+  "assetId": "studio-import",
+  "hash": "0defd22259381073",
+  "meshes": {
+   "Hand": "rbxassetid://95585377213911"
+  }
+ },
+ "NpcFarmer_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "2190c9fed0ea18d8",
+  "meshes": {
+   "Forearm": "rbxassetid://132255172620807"
+  }
+ },
+ "NpcFarmer_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "fb17af64388f98e0",
+  "meshes": {
+   "Boot": "rbxassetid://136679920027100",
+   "Cuff": "rbxassetid://77833821889845",
+   "Trousers": "rbxassetid://126966179904397"
+  }
+ },
+ "NpcFarmer_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "f3ada1e5c33f0c18",
+  "meshes": {
+   "Checks": "rbxassetid://134899798069229",
+   "Shirt": "rbxassetid://130615989209490"
+  }
+ },
+ "NpcFarmer_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "a20c421ba3abbf10",
+  "meshes": {
+   "Dungarees": "rbxassetid://137257179491022",
+   "Stitching": "rbxassetid://74882187735907"
+  }
+ },
+ "NpcFarmer_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "388aae4306b7512e",
+  "meshes": {
+   "Buttons": "rbxassetid://114534543000701",
+   "Dungarees": "rbxassetid://114805644223588",
+   "Stitching": "rbxassetid://125086938026179"
+  }
+ },
+ "NpcFarmer_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "5198865e9a4a7358",
+  "meshes": {
+   "Boot": "rbxassetid://108327030846285",
+   "Sole": "rbxassetid://78328138576021"
+  }
+ },
+ "NpcFarmer_RightHand": {
+  "assetId": "studio-import",
+  "hash": "66633b216a800344",
+  "meshes": {
+   "Hand": "rbxassetid://70604413289360"
+  }
+ },
+ "NpcFarmer_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "5e513df3c293dc15",
+  "meshes": {
+   "Forearm": "rbxassetid://133586039853648"
+  }
+ },
+ "NpcFarmer_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "f39797923ce88204",
+  "meshes": {
+   "Boot": "rbxassetid://102566308071166",
+   "Cuff": "rbxassetid://104293141124968",
+   "Trousers": "rbxassetid://129184169009899"
+  }
+ },
+ "NpcFarmer_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "4b318b95c66b16bb",
+  "meshes": {
+   "Checks": "rbxassetid://76418254008957",
+   "Shirt": "rbxassetid://124972813143682"
+  }
+ },
+ "NpcFarmer_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "5b317089680529a8",
+  "meshes": {
+   "Dungarees": "rbxassetid://100667517489711",
+   "Patch": "rbxassetid://87519952672989",
+   "Stitching": "rbxassetid://90313807110956"
+  }
+ },
+ "NpcFarmer_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "65a72d85e01f3d62",
+  "meshes": {
+   "Buckles": "rbxassetid://101145438735074",
+   "Checks": "rbxassetid://98899831496899",
+   "Dungarees": "rbxassetid://74535948435185",
+   "Shirt": "rbxassetid://86690149740808",
+   "Stitching": "rbxassetid://82918704655730"
+  }
+ },
+ "NpcFishwife_Head": {
+  "assetId": "studio-import",
+  "hash": "bac517aed9ebc2d2",
+  "meshes": {
+   "Brows": "rbxassetid://129723149537618",
+   "Cheeks": "rbxassetid://114101951749421",
+   "EyeWhites": "rbxassetid://82034068601287",
+   "Face": "rbxassetid://139006705367030",
+   "Hair": "rbxassetid://133470098261819",
+   "Headscarf": "rbxassetid://89410351242997",
+   "Lids": "rbxassetid://113271306229949",
+   "Mouth": "rbxassetid://88335281966142",
+   "Nose": "rbxassetid://130649739294458",
+   "Pupils": "rbxassetid://72605388134072",
+   "ScarfTrim": "rbxassetid://94662216817348",
+   "Teeth": "rbxassetid://116835785898612",
+   "Tongue": "rbxassetid://107381821616456"
+  }
+ },
+ "NpcFishwife_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "f706b494e7f00aeb",
+  "meshes": {
+   "Clog": "rbxassetid://128253964035365",
+   "Sole": "rbxassetid://138837300025339"
+  }
+ },
+ "NpcFishwife_LeftHand": {
+  "assetId": "studio-import",
+  "hash": "3cc5682f5b7d185f",
+  "meshes": {
+   "Hand": "rbxassetid://95585377213911"
+  }
+ },
+ "NpcFishwife_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "6e41b640f21dad0a",
+  "meshes": {
+   "Forearm": "rbxassetid://132255172620807"
+  }
+ },
+ "NpcFishwife_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "681c6627b8113698",
+  "meshes": {
+   "Trousers": "rbxassetid://115541529651122"
+  }
+ },
+ "NpcFishwife_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "39ae0421d3bb204f",
+  "meshes": {
+   "Blouse": "rbxassetid://109540513115084",
+   "Shawl": "rbxassetid://111408116820826",
+   "ShawlTrim": "rbxassetid://129436479763053"
+  }
+ },
+ "NpcFishwife_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "a77b0038840cc163",
+  "meshes": {
+   "Apron": "rbxassetid://118042511651977",
+   "Skirt": "rbxassetid://77675370546743",
+   "SkirtHem": "rbxassetid://80188214091339",
+   "Trousers": "rbxassetid://91292322702506"
+  }
+ },
+ "NpcFishwife_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "c61eb88bbbd373e5",
+  "meshes": {
+   "Apron": "rbxassetid://89346680892697",
+   "ApronTie": "rbxassetid://89577629654027",
+   "Skirt": "rbxassetid://104546601850465"
+  }
+ },
+ "NpcFishwife_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "7e1a1cc29c65c7f0",
+  "meshes": {
+   "Clog": "rbxassetid://104394012993488",
+   "Sole": "rbxassetid://110893622626325"
+  }
+ },
+ "NpcFishwife_RightHand": {
+  "assetId": "studio-import",
+  "hash": "4897799443d1b40d",
+  "meshes": {
+   "Hand": "rbxassetid://70604413289360"
+  }
+ },
+ "NpcFishwife_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "47ac10ed5ef3a74e",
+  "meshes": {
+   "Forearm": "rbxassetid://133586039853648"
+  }
+ },
+ "NpcFishwife_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "a74fdea55d758238",
+  "meshes": {
+   "Trousers": "rbxassetid://113711707303021"
+  }
+ },
+ "NpcFishwife_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "b3072a4d9392a74b",
+  "meshes": {
+   "Blouse": "rbxassetid://75097846271190",
+   "Shawl": "rbxassetid://97936189175053",
+   "ShawlTrim": "rbxassetid://133560432993902"
+  }
+ },
+ "NpcFishwife_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "a08ebfaab9100ccd",
+  "meshes": {
+   "Apron": "rbxassetid://80849721102286",
+   "Skirt": "rbxassetid://83402677753692",
+   "SkirtHem": "rbxassetid://84636849756146",
+   "Trousers": "rbxassetid://74785617418611"
+  }
+ },
+ "NpcFishwife_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "6465e046671aafb8",
+  "meshes": {
+   "Blouse": "rbxassetid://121782058475514",
+   "Bodice": "rbxassetid://89763032841208",
+   "Creel": "rbxassetid://93653037474131",
+   "Fish": "rbxassetid://79175546662388",
+   "Laces": "rbxassetid://111924401436646",
+   "Shawl": "rbxassetid://92078710104696",
+   "ShawlTrim": "rbxassetid://104958151604931",
+   "Strap": "rbxassetid://129560529480976"
+  }
+ },
+ "NpcGuard_Head": {
+  "assetId": "studio-import",
+  "hash": "e93a8eaf7b748802",
+  "meshes": {
+   "Brows": "rbxassetid://117400794596055",
+   "Cheeks": "rbxassetid://96385848452928",
+   "ChinStrap": "rbxassetid://136084201975764",
+   "EyeWhites": "rbxassetid://96870320903167",
+   "Face": "rbxassetid://122594936293702",
+   "Gold": "rbxassetid://73892536513002",
+   "Hair": "rbxassetid://110615175981558",
+   "Helmet": "rbxassetid://73562420589823",
+   "HelmetTrim": "rbxassetid://91877789896714",
+   "Lids": "rbxassetid://119234247771654",
+   "Mouth": "rbxassetid://104374985495123",
+   "Nose": "rbxassetid://128620917238766",
+   "Pupils": "rbxassetid://139577319122172",
+   "Teeth": "rbxassetid://80968790158933",
+   "Tongue": "rbxassetid://82520310250072"
+  }
+ },
+ "NpcGuard_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "44ec3177d7e66c21",
+  "meshes": {
+   "Boot": "rbxassetid://112587624452325",
+   "Sole": "rbxassetid://81822278395579"
+  }
+ },
+ "NpcGuard_LeftHand": {
+  "assetId": "studio-import",
+  "hash": "2ea090fa241f2ef6",
+  "meshes": {
+   "Glove": "rbxassetid://96595473663107"
+  }
+ },
+ "NpcGuard_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "362d537ed418649c",
+  "meshes": {
+   "Bracer": "rbxassetid://92912413460431",
+   "Gold": "rbxassetid://139608442282495",
+   "Sleeve": "rbxassetid://120822126813357"
+  }
+ },
+ "NpcGuard_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "a6542a74f7e0b71d",
+  "meshes": {
+   "Boot": "rbxassetid://140017946712112",
+   "Buckle": "rbxassetid://116469159098720",
+   "Cuff": "rbxassetid://76869949986730",
+   "Trousers": "rbxassetid://116937437956718"
+  }
+ },
+ "NpcGuard_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "d2a36ef08549fb06",
+  "meshes": {
+   "Gold": "rbxassetid://133823764182972",
+   "Mail": "rbxassetid://117050345195669",
+   "Pauldron": "rbxassetid://89962130724912"
+  }
+ },
+ "NpcGuard_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "91c0ac0a693ac344",
+  "meshes": {
+   "Mail": "rbxassetid://78728987409506",
+   "Tabard": "rbxassetid://102010757866432",
+   "TabardTrim": "rbxassetid://86423809463166",
+   "Trousers": "rbxassetid://74202291701955"
+  }
+ },
+ "NpcGuard_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "7785a1560a3a7e67",
+  "meshes": {
+   "Belt": "rbxassetid://108731707049569",
+   "Buckle": "rbxassetid://123039670624302",
+   "Keys": "rbxassetid://113484744559865",
+   "Mail": "rbxassetid://78952132684770",
+   "Tabard": "rbxassetid://109230991902638"
+  }
+ },
+ "NpcGuard_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "b61a17a286eb48d6",
+  "meshes": {
+   "Boot": "rbxassetid://108327030846285",
+   "Sole": "rbxassetid://78328138576021"
+  }
+ },
+ "NpcGuard_RightHand": {
+  "assetId": "studio-import",
+  "hash": "ee8c0be8faf84838",
+  "meshes": {
+   "Glove": "rbxassetid://71241820399499"
+  }
+ },
+ "NpcGuard_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "fac33c7f1aed4d5f",
+  "meshes": {
+   "Bracer": "rbxassetid://106096934516995",
+   "Gold": "rbxassetid://128123293775125",
+   "Sleeve": "rbxassetid://104305115021370"
+  }
+ },
+ "NpcGuard_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "73176ac47703db29",
+  "meshes": {
+   "Boot": "rbxassetid://77247023234017",
+   "Buckle": "rbxassetid://83971479381071",
+   "Cuff": "rbxassetid://114128143287292",
+   "Trousers": "rbxassetid://131638509552989"
+  }
+ },
+ "NpcGuard_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "7cc520ba6018c631",
+  "meshes": {
+   "Gold": "rbxassetid://90253495791312",
+   "Mail": "rbxassetid://114372024453919",
+   "Pauldron": "rbxassetid://91160031076954"
+  }
+ },
+ "NpcGuard_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "05ee37b86a796cea",
+  "meshes": {
+   "Mail": "rbxassetid://134195019044621",
+   "Tabard": "rbxassetid://128053665663174",
+   "TabardTrim": "rbxassetid://119984758712587",
+   "Trousers": "rbxassetid://109647264415769"
+  }
+ },
+ "NpcGuard_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "5800fde55a1ec5c5",
+  "meshes": {
+   "Mail": "rbxassetid://97585147801015",
+   "Tabard": "rbxassetid://114922552286176",
+   "TabardTrim": "rbxassetid://85695207737575"
+  }
+ },
+ "NpcJeweller_Head": {
+  "assetId": "studio-import",
+  "hash": "4834896a34140c19",
+  "meshes": {
+   "Brows": "rbxassetid://109842256562876",
+   "EyeWhites": "rbxassetid://86038102645148",
+   "Face": "rbxassetid://105753609722937",
+   "Hair": "rbxassetid://74182682102137",
+   "Hat": "rbxassetid://104993300868930",
+   "HatBand": "rbxassetid://96319820023750",
+   "Lids": "rbxassetid://94202608340808",
+   "Monocle": "rbxassetid://130205542078907",
+   "Mouth": "rbxassetid://108063180108630",
+   "Nose": "rbxassetid://89816024983621",
+   "Pupils": "rbxassetid://98626836670407"
+  }
+ },
+ "NpcJeweller_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "1ec233752fd0a592",
+  "meshes": {
+   "Gold": "rbxassetid://101945091024152",
+   "Shoe": "rbxassetid://93207784648500",
+   "Sole": "rbxassetid://73745435928649",
+   "Spats": "rbxassetid://133035001728769"
+  }
+ },
+ "NpcJeweller_LeftHand": {
+  "assetId": "studio-import",
+  "hash": "5532ca16b59527dc",
+  "meshes": {
+   "Glove": "rbxassetid://96595473663107"
+  }
+ },
+ "NpcJeweller_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "166da99b047c3da6",
+  "meshes": {
+   "Coat": "rbxassetid://91580849689749",
+   "Cuff": "rbxassetid://125114060285869",
+   "Gold": "rbxassetid://91448780494655",
+   "Lace": "rbxassetid://131563276328085"
+  }
+ },
+ "NpcJeweller_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "24e7d7a182bf08a2",
+  "meshes": {
+   "Spats": "rbxassetid://87136036713885",
+   "Trousers": "rbxassetid://135728030316022"
+  }
+ },
+ "NpcJeweller_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "5a48d6ea0f515caa",
+  "meshes": {
+   "Coat": "rbxassetid://74427941459644"
+  }
+ },
+ "NpcJeweller_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "088753c79f434bc9",
+  "meshes": {
+   "Coat": "rbxassetid://131557444459932",
+   "Trousers": "rbxassetid://74202291701955"
+  }
+ },
+ "NpcJeweller_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "d83d4296a66a5c7a",
+  "meshes": {
+   "Coat": "rbxassetid://139516292579456",
+   "Gold": "rbxassetid://113873123346282",
+   "Trousers": "rbxassetid://81197783844762",
+   "Waistcoat": "rbxassetid://112164131810463"
+  }
+ },
+ "NpcJeweller_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "6b8404aa7d37b5c1",
+  "meshes": {
+   "Gold": "rbxassetid://130282471170814",
+   "Shoe": "rbxassetid://125069312186128",
+   "Sole": "rbxassetid://75711365592642",
+   "Spats": "rbxassetid://81620019134622"
+  }
+ },
+ "NpcJeweller_RightHand": {
+  "assetId": "studio-import",
+  "hash": "2da63f627388fc7e",
+  "meshes": {
+   "Glove": "rbxassetid://71241820399499"
+  }
+ },
+ "NpcJeweller_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "bc9b5cb0749fc146",
+  "meshes": {
+   "Coat": "rbxassetid://111280580328702",
+   "Cuff": "rbxassetid://78812442667785",
+   "Gold": "rbxassetid://139970729317758",
+   "Lace": "rbxassetid://78667713175792"
+  }
+ },
+ "NpcJeweller_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "16553b6bce7542d1",
+  "meshes": {
+   "Spats": "rbxassetid://76168128212348",
+   "Trousers": "rbxassetid://125890032425690"
+  }
+ },
+ "NpcJeweller_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "ac14bb61261dc5b5",
+  "meshes": {
+   "Coat": "rbxassetid://133904107588544"
+  }
+ },
+ "NpcJeweller_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "e8ec42528ccb79fe",
+  "meshes": {
+   "Coat": "rbxassetid://84300287333886",
+   "Trousers": "rbxassetid://109647264415769"
+  }
+ },
+ "NpcJeweller_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "1ec5ed6aac77a243",
+  "meshes": {
+   "Brocade": "rbxassetid://108075401365473",
+   "Coat": "rbxassetid://70970883287010",
+   "Cravat": "rbxassetid://119943902194456",
+   "Gem": "rbxassetid://75807452005024",
+   "Gold": "rbxassetid://70518935249334",
+   "Lapels": "rbxassetid://102987636612415",
+   "Waistcoat": "rbxassetid://135142938025180"
+  }
+ },
+ "NpcLady_Head": {
+  "assetId": "studio-import",
+  "hash": "da64abc525452093",
+  "meshes": {
+   "Brows": "rbxassetid://102406606550755",
+   "Cheeks": "rbxassetid://77194846893361",
+   "EyeWhites": "rbxassetid://101965260832438",
+   "Face": "rbxassetid://107246590900690",
+   "Hair": "rbxassetid://91686365832470",
+   "Hat": "rbxassetid://116252673830322",
+   "HatBand": "rbxassetid://126060712716343",
+   "Lids": "rbxassetid://94819188813735",
+   "Mouth": "rbxassetid://136259487059800",
+   "Nose": "rbxassetid://99497942998667",
+   "Pearls": "rbxassetid://96433658554438",
+   "Plume": "rbxassetid://137200109687070",
+   "Pupils": "rbxassetid://133958641573675"
+  }
+ },
+ "NpcLady_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "4553eb4155ccea24",
+  "meshes": {
+   "Shoe": "rbxassetid://76478312101571",
+   "Sole": "rbxassetid://102279908937417"
+  }
+ },
+ "NpcLady_LeftHand": {
+  "assetId": "studio-import",
+  "hash": "18a444a1ef4af5ba",
+  "meshes": {
+   "Hand": "rbxassetid://95585377213911"
+  }
+ },
+ "NpcLady_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "cc9287f5dcb19d52",
+  "meshes": {
+   "GoldTrim": "rbxassetid://105949003210188",
+   "Lace": "rbxassetid://125061892686231",
+   "Sleeve": "rbxassetid://127723996136071"
+  }
+ },
+ "NpcLady_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "2152a65efafeac68",
+  "meshes": {
+   "GoldTrim": "rbxassetid://88052408908376",
+   "Underskirt": "rbxassetid://108400049045665"
+  }
+ },
+ "NpcLady_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "c0fc49e24c335159",
+  "meshes": {
+   "GoldTrim": "rbxassetid://138257660497541",
+   "Puff": "rbxassetid://109231679117763",
+   "Sleeve": "rbxassetid://92788214272779"
+  }
+ },
+ "NpcLady_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "6ecca7d28ed97dd0",
+  "meshes": {
+   "GoldTrim": "rbxassetid://76830077951602",
+   "Skirt": "rbxassetid://125259005141313",
+   "Underskirt": "rbxassetid://84453683915332"
+  }
+ },
+ "NpcLady_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "42c9ed35fb13fb52",
+  "meshes": {
+   "GoldTrim": "rbxassetid://109303142241853",
+   "Skirt": "rbxassetid://111401122005254",
+   "Underskirt": "rbxassetid://130583231602784"
+  }
+ },
+ "NpcLady_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "956f3a38424dc8c3",
+  "meshes": {
+   "Shoe": "rbxassetid://131487418347571",
+   "Sole": "rbxassetid://98743147662095"
+  }
+ },
+ "NpcLady_RightHand": {
+  "assetId": "studio-import",
+  "hash": "eb3a21be0d4f1545",
+  "meshes": {
+   "Hand": "rbxassetid://70604413289360"
+  }
+ },
+ "NpcLady_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "28e7c83d3e92282f",
+  "meshes": {
+   "GoldTrim": "rbxassetid://105555848870741",
+   "Lace": "rbxassetid://97648033560939",
+   "Sleeve": "rbxassetid://75434085082617"
+  }
+ },
+ "NpcLady_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "7cade38525b34391",
+  "meshes": {
+   "GoldTrim": "rbxassetid://93148358555459",
+   "Underskirt": "rbxassetid://121471861820134"
+  }
+ },
+ "NpcLady_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "399a33b488535f42",
+  "meshes": {
+   "GoldTrim": "rbxassetid://98323380008144",
+   "Puff": "rbxassetid://87782023415332",
+   "Sleeve": "rbxassetid://103840673037699"
+  }
+ },
+ "NpcLady_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "0fe4c2ec88cf36b4",
+  "meshes": {
+   "GoldTrim": "rbxassetid://89776422371697",
+   "Skirt": "rbxassetid://107761487199841",
+   "Underskirt": "rbxassetid://93033729241144"
+  }
+ },
+ "NpcLady_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "e32403c18380850d",
+  "meshes": {
+   "Bodice": "rbxassetid://132403397645877",
+   "Chemise": "rbxassetid://131256531437403",
+   "GoldTrim": "rbxassetid://109397751375932",
+   "Neck": "rbxassetid://113762495345648",
+   "Pearls": "rbxassetid://131621286068618"
+  }
+ },
+ "NpcMerchant_Head": {
+  "assetId": "studio-import",
+  "hash": "dd1ada75f5e50d24",
+  "meshes": {
+   "Brows": "rbxassetid://113425191158653",
+   "Cap": "rbxassetid://84906293097029",
+   "CapBand": "rbxassetid://122517509922633",
+   "EyeWhites": "rbxassetid://127672784949836",
+   "Face": "rbxassetid://92584193554086",
+   "Hair": "rbxassetid://140711413111242",
+   "Lids": "rbxassetid://98635228080611",
+   "Moustache": "rbxassetid://107213972285948",
+   "Mouth": "rbxassetid://123629933056968",
+   "Nose": "rbxassetid://130359363008138",
+   "Pencil": "rbxassetid://99066389465290",
+   "Pupils": "rbxassetid://112693448601454",
+   "Teeth": "rbxassetid://84856272350690"
+  }
+ },
+ "NpcMerchant_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "aafee306e5d4e11c",
+  "meshes": {
+   "Shoe": "rbxassetid://112587624452325",
+   "Sole": "rbxassetid://81822278395579"
+  }
+ },
+ "NpcMerchant_LeftHand": {
+  "assetId": "studio-import",
+  "hash": "f8909e6c890ce11c",
+  "meshes": {
+   "Hand": "rbxassetid://95585377213911"
+  }
+ },
+ "NpcMerchant_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "9ad8204d1a819161",
+  "meshes": {
+   "Forearm": "rbxassetid://132255172620807"
+  }
+ },
+ "NpcMerchant_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "106099ed5c318a9b",
+  "meshes": {
+   "Hem": "rbxassetid://93949843738117",
+   "Trousers": "rbxassetid://105177179328948"
+  }
+ },
+ "NpcMerchant_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "2c22e364a6a09a11",
+  "meshes": {
+   "Shirt": "rbxassetid://134550867747300",
+   "Stripes": "rbxassetid://133864100507109"
+  }
+ },
+ "NpcMerchant_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "3f39b17ee91b3384",
+  "meshes": {
+   "Apron": "rbxassetid://139400608793553",
+   "Pocket": "rbxassetid://71981786470438",
+   "Trousers": "rbxassetid://74202291701955"
+  }
+ },
+ "NpcMerchant_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "ae44e3d6b05745da",
+  "meshes": {
+   "Apron": "rbxassetid://105379459941227",
+   "ApronTie": "rbxassetid://84847986771557",
+   "Coins": "rbxassetid://121856284778764",
+   "Purse": "rbxassetid://100150587205309",
+   "Trousers": "rbxassetid://73634757069041"
+  }
+ },
+ "NpcMerchant_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "f6ac977e50500c76",
+  "meshes": {
+   "Shoe": "rbxassetid://108327030846285",
+   "Sole": "rbxassetid://78328138576021"
+  }
+ },
+ "NpcMerchant_RightHand": {
+  "assetId": "studio-import",
+  "hash": "dd2eb5d8e204549c",
+  "meshes": {
+   "Hand": "rbxassetid://70604413289360"
+  }
+ },
+ "NpcMerchant_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "e149553e6501d6cb",
+  "meshes": {
+   "Forearm": "rbxassetid://133586039853648"
+  }
+ },
+ "NpcMerchant_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "ed8706e2cd9df15f",
+  "meshes": {
+   "Hem": "rbxassetid://128575252943670",
+   "Trousers": "rbxassetid://109128493268573"
+  }
+ },
+ "NpcMerchant_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "94dcfd7d0328c6c9",
+  "meshes": {
+   "Shirt": "rbxassetid://99407464301372",
+   "Stripes": "rbxassetid://92389517870287"
+  }
+ },
+ "NpcMerchant_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "31a1e8f23c3c7f58",
+  "meshes": {
+   "Apron": "rbxassetid://103546118014264",
+   "Pocket": "rbxassetid://128649173259979",
+   "Trousers": "rbxassetid://109647264415769"
+  }
+ },
+ "NpcMerchant_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "31a7c6d7e74a79f3",
+  "meshes": {
+   "BowTie": "rbxassetid://97212251018878",
+   "Buttons": "rbxassetid://131247137491429",
+   "Lapels": "rbxassetid://82075096905356",
+   "Shirt": "rbxassetid://100033917226782",
+   "Stripes": "rbxassetid://100742054146403",
+   "Waistcoat": "rbxassetid://92261608161717"
+  }
+ },
+ "NpcPropBasket": {
+  "assetId": "studio-import",
+  "hash": "1ea55b3dfd95f89e",
+  "meshes": {
+   "Basket": "rbxassetid://96350834291444",
+   "Fish": "rbxassetid://94306386397553",
+   "FishPale": "rbxassetid://117869818584120",
+   "Weave": "rbxassetid://101803544868679"
+  }
+ },
+ "NpcPropBook": {
+  "assetId": "studio-import",
+  "hash": "169a5592e3b6a801",
+  "meshes": {
+   "Corners": "rbxassetid://136466913083026",
+   "Cover": "rbxassetid://133411639284940",
+   "Ink": "rbxassetid://126001028212268",
+   "Pages": "rbxassetid://116438623964825"
+  }
+ },
+ "NpcPropBroom": {
+  "assetId": "studio-import",
+  "hash": "82bd9d9b73904f2a",
+  "meshes": {
+   "Binding": "rbxassetid://108127951214909",
+   "Bristles": "rbxassetid://140151560992674",
+   "Handle": "rbxassetid://131832464396622"
+  }
+ },
+ "NpcPropCoil": {
+  "assetId": "studio-import",
+  "hash": "30db3e03d49429ef",
+  "meshes": {
+   "Binding": "rbxassetid://103301292447432",
+   "Rope": "rbxassetid://129539029864674"
+  }
+ },
+ "NpcPropFan": {
+  "assetId": "studio-import",
+  "hash": "4de4daaed49bd327",
+  "meshes": {
+   "Leaf": "rbxassetid://115437161798767",
+   "LeafTrim": "rbxassetid://135368738635977",
+   "Ribs": "rbxassetid://115289047631625"
+  }
+ },
+ "NpcPropGem": {
+  "assetId": "studio-import",
+  "hash": "baa8e3452e27db81",
+  "meshes": {
+   "Gem": "rbxassetid://101147441784836",
+   "Gold": "rbxassetid://137414450428775",
+   "Lens": "rbxassetid://89486550091331",
+   "Tweezers": "rbxassetid://120396080512966"
+  }
+ },
+ "NpcPropHalberd": {
+  "assetId": "studio-import",
+  "hash": "dee613612d3bf8ca",
+  "meshes": {
+   "Blade": "rbxassetid://92029858771820",
+   "Fittings": "rbxassetid://117734260235857",
+   "Ribbon": "rbxassetid://105880868045458",
+   "Shaft": "rbxassetid://106582280374273"
+  }
+ },
+ "NpcPropHammer": {
+  "assetId": "studio-import",
+  "hash": "2a50a4c75cfad9cb",
+  "meshes": {
+   "Faces": "rbxassetid://98267008004249",
+   "Grip": "rbxassetid://105585235466836",
+   "Haft": "rbxassetid://95909807221558",
+   "Head": "rbxassetid://74959598947976"
+  }
+ },
+ "NpcPropLute": {
+  "assetId": "studio-import",
+  "hash": "8476444ca357f450",
+  "meshes": {
+   "Body": "rbxassetid://131486718997398",
+   "Neck": "rbxassetid://87438524348274",
+   "Soundboard": "rbxassetid://84814616094474",
+   "Strings": "rbxassetid://128276379986851"
+  }
+ },
+ "NpcPropMug": {
+  "assetId": "studio-import",
+  "hash": "f71fffc91be1e5be",
+  "meshes": {
+   "Foam": "rbxassetid://89906383268284",
+   "Hoops": "rbxassetid://115562178868122",
+   "Mug": "rbxassetid://129311360405462"
+  }
+ },
+ "NpcPropRollingPin": {
+  "assetId": "studio-import",
+  "hash": "1ea26542989af0c5",
+  "meshes": {
+   "Flour": "rbxassetid://136663812034962",
+   "Handles": "rbxassetid://89704173938627",
+   "Pin": "rbxassetid://94484153196933"
+  }
+ },
+ "NpcPropTelescope": {
+  "assetId": "studio-import",
+  "hash": "87ec3ac71d0e3b92",
+  "meshes": {
+   "Brass": "rbxassetid://119736502489944",
+   "Grip": "rbxassetid://95614200330883",
+   "Lens": "rbxassetid://140640176011268",
+   "Tube": "rbxassetid://106603041905875"
+  }
+ },
+ "NpcSailor_Head": {
+  "assetId": "studio-import",
+  "hash": "e6b1ac6ec9e2236d",
+  "meshes": {
+   "Beret": "rbxassetid://81221281680983",
+   "BeretBand": "rbxassetid://87759848206625",
+   "Brows": "rbxassetid://89799848358939",
+   "EyeWhites": "rbxassetid://89115468019968",
+   "Face": "rbxassetid://122594936293702",
+   "Hair": "rbxassetid://110354864109655",
+   "Lids": "rbxassetid://73014775146104",
+   "Mouth": "rbxassetid://136203347259536",
+   "Nose": "rbxassetid://85595305429385",
+   "Pompom": "rbxassetid://107324624942807",
+   "Pupils": "rbxassetid://139577319122172",
+   "Stubble": "rbxassetid://104232203435801",
+   "Teeth": "rbxassetid://118069099949955"
+  }
+ },
+ "NpcSailor_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "ba2e563c07d2fcbb",
+  "meshes": {
+   "Shoe": "rbxassetid://112587624452325",
+   "Sole": "rbxassetid://81822278395579"
+  }
+ },
+ "NpcSailor_LeftHand": {
+  "assetId": "studio-import",
+  "hash": "46d8a1aeba89d740",
+  "meshes": {
+   "Hand": "rbxassetid://95585377213911"
+  }
+ },
+ "NpcSailor_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "a82a979637e18834",
+  "meshes": {
+   "Forearm": "rbxassetid://128602609703507",
+   "Jersey": "rbxassetid://95487093124663",
+   "Tattoo": "rbxassetid://102590632371295"
+  }
+ },
+ "NpcSailor_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "92f01bca0279f3fc",
+  "meshes": {
+   "Trousers": "rbxassetid://94110148424784"
+  }
+ },
+ "NpcSailor_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "d5cdfbd97b0c68cb",
+  "meshes": {
+   "Jersey": "rbxassetid://94161835829469",
+   "Stripes": "rbxassetid://126152081674271"
+  }
+ },
+ "NpcSailor_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "38f3809cfd14462f",
+  "meshes": {
+   "Trousers": "rbxassetid://74202291701955"
+  }
+ },
+ "NpcSailor_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "873933a8fdc26349",
+  "meshes": {
+   "Buttons": "rbxassetid://110944538362771",
+   "Sash": "rbxassetid://121885506647128",
+   "Trousers": "rbxassetid://101533099682341"
+  }
+ },
+ "NpcSailor_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "81db683259c57259",
+  "meshes": {
+   "Shoe": "rbxassetid://108327030846285",
+   "Sole": "rbxassetid://78328138576021"
+  }
+ },
+ "NpcSailor_RightHand": {
+  "assetId": "studio-import",
+  "hash": "ca7c9c5c7a091657",
+  "meshes": {
+   "Hand": "rbxassetid://70604413289360"
+  }
+ },
+ "NpcSailor_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "4b6128a2eca1919e",
+  "meshes": {
+   "Forearm": "rbxassetid://78977997202888",
+   "Jersey": "rbxassetid://116722253614760"
+  }
+ },
+ "NpcSailor_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "70f3ab0b7776539d",
+  "meshes": {
+   "Trousers": "rbxassetid://99390484884347"
+  }
+ },
+ "NpcSailor_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "9747090795bc95e8",
+  "meshes": {
+   "Jersey": "rbxassetid://96448045554201",
+   "Stripes": "rbxassetid://130231649200940"
+  }
+ },
+ "NpcSailor_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "b69854405e50aa8e",
+  "meshes": {
+   "Trousers": "rbxassetid://109647264415769"
+  }
+ },
+ "NpcSailor_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "0dde350e40b911f3",
+  "meshes": {
+   "Jersey": "rbxassetid://98824483606548",
+   "Neckerchief": "rbxassetid://91638213677984",
+   "Rope": "rbxassetid://88521483927651",
+   "Stripes": "rbxassetid://101768088980607"
+  }
+ },
+ "NpcScholar_Head": {
+  "assetId": "studio-import",
+  "hash": "bb2467327d142aef",
+  "meshes": {
+   "Beard": "rbxassetid://77800616899263",
+   "Brows": "rbxassetid://90728792445489",
+   "Cheeks": "rbxassetid://73067322140229",
+   "EyeWhites": "rbxassetid://84256667250911",
+   "Face": "rbxassetid://116914248343493",
+   "Glasses": "rbxassetid://112982091130490",
+   "Hat": "rbxassetid://139030575784621",
+   "HatBand": "rbxassetid://88708239201077",
+   "Lids": "rbxassetid://95298438294814",
+   "Mouth": "rbxassetid://98693116700328",
+   "Nose": "rbxassetid://134996347912707",
+   "Pupils": "rbxassetid://132030274542076",
+   "Tassel": "rbxassetid://81271168453402"
+  }
+ },
+ "NpcScholar_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "d54e097bd6126e82",
+  "meshes": {
+   "Shoe": "rbxassetid://112587624452325",
+   "Sole": "rbxassetid://81822278395579"
+  }
+ },
+ "NpcScholar_LeftHand": {
+  "assetId": "studio-import",
+  "hash": "6fd02aaa8c9e4d27",
+  "meshes": {
+   "Hand": "rbxassetid://95585377213911"
+  }
+ },
+ "NpcScholar_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "a28fe14ae5685ebc",
+  "meshes": {
+   "Embroidery": "rbxassetid://122248238108462",
+   "Robe": "rbxassetid://88532520195705",
+   "RobeLining": "rbxassetid://112570675249350"
+  }
+ },
+ "NpcScholar_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "3d3ed240cd8cd2a5",
+  "meshes": {
+   "Embroidery": "rbxassetid://119246347667754",
+   "Robe": "rbxassetid://70826116338507"
+  }
+ },
+ "NpcScholar_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "a79cba07ade8386a",
+  "meshes": {
+   "Robe": "rbxassetid://122691532196377"
+  }
+ },
+ "NpcScholar_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "f2446cfa59874b79",
+  "meshes": {
+   "Embroidery": "rbxassetid://94084121398034",
+   "Robe": "rbxassetid://103006225729820",
+   "RobeLining": "rbxassetid://111565391220064"
+  }
+ },
+ "NpcScholar_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "06182a6835ec6fe8",
+  "meshes": {
+   "Embroidery": "rbxassetid://131724214452955",
+   "Robe": "rbxassetid://110927047431167",
+   "Sash": "rbxassetid://96334251582949",
+   "Satchel": "rbxassetid://70984071741702",
+   "Scrolls": "rbxassetid://120640972823151",
+   "Strap": "rbxassetid://72488310817756"
+  }
+ },
+ "NpcScholar_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "e12d0de1a7d447ef",
+  "meshes": {
+   "Shoe": "rbxassetid://108327030846285",
+   "Sole": "rbxassetid://78328138576021"
+  }
+ },
+ "NpcScholar_RightHand": {
+  "assetId": "studio-import",
+  "hash": "1f675363c8b81c08",
+  "meshes": {
+   "Hand": "rbxassetid://70604413289360"
+  }
+ },
+ "NpcScholar_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "86c61ca21cfded9c",
+  "meshes": {
+   "Embroidery": "rbxassetid://96387886437897",
+   "Robe": "rbxassetid://137566858417044",
+   "RobeLining": "rbxassetid://77456249091396"
+  }
+ },
+ "NpcScholar_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "4b7ec3338ad264aa",
+  "meshes": {
+   "Embroidery": "rbxassetid://80775706468682",
+   "Robe": "rbxassetid://102989477641632"
+  }
+ },
+ "NpcScholar_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "88d178f67b38f529",
+  "meshes": {
+   "Robe": "rbxassetid://100664775841994"
+  }
+ },
+ "NpcScholar_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "77581c835fb3d88e",
+  "meshes": {
+   "Embroidery": "rbxassetid://110732885485436",
+   "Robe": "rbxassetid://94395195688819",
+   "RobeLining": "rbxassetid://121578521915281"
+  }
+ },
+ "NpcScholar_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "a88b0ddc79cd3296",
+  "meshes": {
+   "Embroidery": "rbxassetid://137665570466051",
+   "Robe": "rbxassetid://131476261877933",
+   "RobeLining": "rbxassetid://128562035439223",
+   "Strap": "rbxassetid://117171517155195"
+  }
+ },
+ "NpcSmith_Head": {
+  "assetId": "studio-import",
+  "hash": "c97afecd77f5f389",
+  "meshes": {
+   "Beard": "rbxassetid://118734779927213",
+   "Brass": "rbxassetid://106533673645160",
+   "Brows": "rbxassetid://76947217542712",
+   "EyeWhites": "rbxassetid://103994605726772",
+   "Face": "rbxassetid://114526158293389",
+   "GoggleGlass": "rbxassetid://125893505185685",
+   "GoggleStrap": "rbxassetid://99028667650438",
+   "Lids": "rbxassetid://79116487160006",
+   "Mouth": "rbxassetid://96759840574291",
+   "Nose": "rbxassetid://139241220829733",
+   "Pupils": "rbxassetid://116389301164185",
+   "Teeth": "rbxassetid://84550538892739"
+  }
+ },
+ "NpcSmith_LeftFoot": {
+  "assetId": "studio-import",
+  "hash": "1520cedff4489cd7",
+  "meshes": {
+   "Boot": "rbxassetid://89255447513504",
+   "Sole": "rbxassetid://134285277409008",
+   "ToeCap": "rbxassetid://89066004474245"
+  }
+ },
+ "NpcSmith_LeftHand": {
+  "assetId": "studio-import",
+  "hash": "0c06fd7399bab974",
+  "meshes": {
+   "Gauntlet": "rbxassetid://85177705867786",
+   "Glove": "rbxassetid://82955491976597"
+  }
+ },
+ "NpcSmith_LeftLowerArm": {
+  "assetId": "studio-import",
+  "hash": "19ad5098faf75038",
+  "meshes": {
+   "Bracer": "rbxassetid://132094763841272",
+   "BracerStraps": "rbxassetid://116034177506410",
+   "Forearm": "rbxassetid://136905702894946"
+  }
+ },
+ "NpcSmith_LeftLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "e960c734b1b8b9ab",
+  "meshes": {
+   "Boot": "rbxassetid://132043475684056",
+   "Cuff": "rbxassetid://106366640641477",
+   "Trousers": "rbxassetid://131600502972620"
+  }
+ },
+ "NpcSmith_LeftUpperArm": {
+  "assetId": "studio-import",
+  "hash": "3186541a90ddfd62",
+  "meshes": {
+   "Arm": "rbxassetid://105406935271199",
+   "Shirt": "rbxassetid://101020896888118"
+  }
+ },
+ "NpcSmith_LeftUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "4269a8df1ea70f5b",
+  "meshes": {
+   "Apron": "rbxassetid://118418484171773",
+   "Rivets": "rbxassetid://90039542669341",
+   "Scorches": "rbxassetid://91455351927192",
+   "Trousers": "rbxassetid://74202291701955"
+  }
+ },
+ "NpcSmith_LowerTorso": {
+  "assetId": "studio-import",
+  "hash": "ebe2db9864fb3299",
+  "meshes": {
+   "Apron": "rbxassetid://77914564769283",
+   "Buckle": "rbxassetid://139993019297002",
+   "ToolBelt": "rbxassetid://125107072140874",
+   "Tools": "rbxassetid://124764437379822",
+   "Trousers": "rbxassetid://91790353812894"
+  }
+ },
+ "NpcSmith_RightFoot": {
+  "assetId": "studio-import",
+  "hash": "7fec45e28de3d7a3",
+  "meshes": {
+   "Boot": "rbxassetid://116983734281302",
+   "Sole": "rbxassetid://113535894352938",
+   "ToeCap": "rbxassetid://81026908824616"
+  }
+ },
+ "NpcSmith_RightHand": {
+  "assetId": "studio-import",
+  "hash": "fbbd617622ec941f",
+  "meshes": {
+   "Gauntlet": "rbxassetid://91873186210385",
+   "Glove": "rbxassetid://95804931619771"
+  }
+ },
+ "NpcSmith_RightLowerArm": {
+  "assetId": "studio-import",
+  "hash": "5a575bb911297772",
+  "meshes": {
+   "Bracer": "rbxassetid://71115225888682",
+   "BracerStraps": "rbxassetid://91705968332539",
+   "Forearm": "rbxassetid://126001628138879"
+  }
+ },
+ "NpcSmith_RightLowerLeg": {
+  "assetId": "studio-import",
+  "hash": "3307f30164bbc529",
+  "meshes": {
+   "Boot": "rbxassetid://104135185449504",
+   "Cuff": "rbxassetid://81928699991219",
+   "Trousers": "rbxassetid://124580526732703"
+  }
+ },
+ "NpcSmith_RightUpperArm": {
+  "assetId": "studio-import",
+  "hash": "9a0b108aeadbb474",
+  "meshes": {
+   "Arm": "rbxassetid://135068095892623",
+   "Shirt": "rbxassetid://84836787523656"
+  }
+ },
+ "NpcSmith_RightUpperLeg": {
+  "assetId": "studio-import",
+  "hash": "e1d1d7d82b916c12",
+  "meshes": {
+   "Apron": "rbxassetid://89366537872759",
+   "Rivets": "rbxassetid://116754713212587",
+   "Scorches": "rbxassetid://118134693767997",
+   "Trousers": "rbxassetid://109647264415769"
+  }
+ },
+ "NpcSmith_UpperTorso": {
+  "assetId": "studio-import",
+  "hash": "f00ce9d84bdc76b5",
+  "meshes": {
+   "Apron": "rbxassetid://70633582364197",
+   "Rivets": "rbxassetid://119416483139240",
+   "Scorches": "rbxassetid://137965222517214",
+   "Shirt": "rbxassetid://115052825347232",
+   "Straps": "rbxassetid://73080971092014"
+  }
+ },
  "Pebbles": {
   "assetId": "studio-import",
   "hash": "f85b3ee5e503526f",
@@ -5429,6 +7204,18 @@
    "Timber": "rbxassetid://115039825897140",
    "Trim": "rbxassetid://140537129176087",
    "Windows": "rbxassetid://87329750154542"
+  }
+ },
+ "WildWindmillBase": {
+  "assetId": "studio-import",
+  "hash": "cc1a3203be2531bb",
+  "meshes": {
+   "Glow": "rbxassetid://75280140467174",
+   "Gold": "rbxassetid://132446808019607",
+   "Paving": "rbxassetid://129538561100355",
+   "Stone": "rbxassetid://84349006623299",
+   "Timber": "rbxassetid://94730429902305",
+   "Trim": "rbxassetid://118283028382198"
   }
  },
  "WoodenSword": {
