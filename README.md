@@ -99,6 +99,8 @@ Then write the game's ArtData from the game's folder:
 py -3.13 -I lib/roblox-models/tools/art.py gen
 ```
 
+A game with a lot of models gets its data in parts (`ArtData1.luau`, `ArtData2.luau`...) next to `ArtData.luau`, because Studio won't set a script longer than 200,000 characters. Commit them all.
+
 **4. Use the models.**
 
 ```lua

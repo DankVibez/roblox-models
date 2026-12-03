@@ -19,6 +19,10 @@ import armor_tiers
 import enemies
 import bedroom
 import dungeon
+import dungeon_crypt  # noqa: E402
+import dungeon_hollow  # noqa: E402
+import enemies_crypt  # noqa: E402
+import enemies_hollow  # noqa: E402
 import port
 import hub_terrain
 
@@ -215,6 +219,10 @@ MODELS.update(armor_tiers.MODELS)
 MODELS.update(enemies.MODELS)
 MODELS.update(bedroom.MODELS)
 MODELS.update(dungeon.MODELS)
+MODELS.update(dungeon_hollow.MODELS)
+MODELS.update(enemies_hollow.MODELS)
+MODELS.update(dungeon_crypt.MODELS)
+MODELS.update(enemies_crypt.MODELS)
 MODELS.update(port.MODELS)
 MODELS.update(hub_terrain.MODELS)
 
@@ -228,5 +236,9 @@ CATEGORIES = {
     "Bedroom": ["GamingDesk", "BedroomWindow", "Phone"],
     "Dungeon": ["RuinWall1", "RuinWall2", "RuinPillar", "RuinPillarBroken", "GateArch", "GateDoor", "WallTorch", "TreasureChest", "TreasureChestLid", "ExitPortal", "FlagstonePath", "SpawnCircle"],
     "Port": ["PierSection", "Bollard", "CargoCrane", "NetRack", "SailingShip", "RowBoat", "Buoy", "Lighthouse", "Telescope"],
+    "Hollow": ["HollowWall1", "HollowWall2", "HollowPillar", "HollowPillarBroken", "HollowArch", "HollowDoor", "HollowLamp", "HollowPath", "HollowSpawn", "HollowPortal", "HollowRock1", "HollowRock2", "HollowRock3", "HollowShrooms", "HollowFern", "HollowPuffball", "HollowSprouts", "HollowLog", "HollowRoots", "HollowToadstool1", "HollowToadstool2", "HollowGiant1", "HollowGiant2", "HollowVines", "HollowCrate", "HollowLantern", "HollowThrone", "HollowBanner"],
+    "HollowEnemies": ["Sporeling_Body", "Puffcap_Body", "Mendcap_Body", "Gloomcap_Body", "GoldenTruffle_Body", "DonPortobello_Body", "DonsFedora_Head"],
+    "Crypt": ["CryptWall1", "CryptWall2", "CryptPillar", "CryptPillarBroken", "CryptArch", "CryptDoor", "CryptSconce", "CryptPath", "CryptSpawn", "CryptPortal", "CryptRock1", "CryptRock2", "CryptRock3", "CryptKelp", "CryptCoral1", "CryptCoral2", "CryptBones", "CryptUrn", "CryptShells", "CryptChains", "CryptWeeds", "CryptBanner", "CryptCandles", "CryptCandelabra", "CryptTombstone1", "CryptTombstone2", "CryptTreasure", "CryptSarcophagus", "CryptStatue", "CryptAnchor", "CryptTower", "CryptMast", "CryptWreck"],
+    "CryptEnemies": ["DrownedBones_Body", "BarnacleCrab_Body", "Tidecaller_Body", "DrownedWisp_Body", "GildedMimic_Body", "AdmiralBarnacle_Body", "AdmiralTricorne_Head"],
     "Hidden": ["PipelineTest"],
 }

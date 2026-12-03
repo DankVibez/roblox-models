@@ -255,6 +255,9 @@ def luau_value(v) -> str:
     raise TypeError(v)
 
 
+PART_CHARS = 150_000
+
+
 def gen(cfg: dict, game: Path) -> None:
     manifest = load(MANIFEST)
     assets = load(UPLOADS / f"{cfg['owner']}.json")
@@ -284,15 +287,15 @@ def gen(cfg: dict, game: Path) -> None:
         "\tRef: Vector3?, -- armor: the standard size of that body part it was modelled on",
         "}",
         "",
-        "return {",
     ]
+    models: list[str] = []  # each model's lines, joined
     for name in sorted(manifest):
         if wanted is not None and name not in wanted:
             continue
         meshes = assets.get(name, {}).get("meshes")
         if not meshes:
             continue
-        lines.append(f"\t{name} = {{")
+        block = [f"\t{name} = {{"]
         for p in manifest[name]["pieces"]:
             mesh_id = meshes.get(p["name"])
             if not mesh_id:
@@ -320,11 +323,36 @@ def gen(cfg: dict, game: Path) -> None:
                 fields.append(f"Ref = Vector3.new({rx}, {ry}, {rz})")
             if p.get("light"):
                 fields.append(f"Light = {{ Range = {p['light']['range']}, Brightness = {p['light']['brightness']} }}")
-            lines.append("\t\t{ " + ", ".join(fields) + " },")
-        lines.append("\t},")
-    lines.append("} :: { [string]: { Piece } }")
+            block.append("\t\t{ " + ", ".join(fields) + " },")
+        block.append("\t},")
+        models.append("\n".join(block))
+
+    # Studio refuses to set a script's Source past 200,000 characters, so a game with many models gets
+    # its data in parts (ArtData1, ArtData2...) next to ArtData, which puts them together.
+    parts: list[list[str]] = [[]]
+    size = 0
+    for block in models:
+        if size + len(block) > PART_CHARS and parts[-1]:
+            parts.append([])
+            size = 0
+        parts[-1].append(block)
+        size += len(block) + 1
+    for old in out_path.parent.glob(f"{out_path.stem}*.luau"):
+        if old.stem[len(out_path.stem):].isdigit():
+            old.unlink()
+    if len(parts) == 1:
+        lines += ["return {", *parts[0], "} :: { [string]: { Piece } }"]
+    else:
+        lines.append("local all: { [string]: { Piece } } = {}")
+        for i, blocks in enumerate(parts, 1):
+            name = f"{out_path.stem}{i}"
+            lines.append(f'for name, pieces in require(script.Parent:WaitForChild("{name}")) :: any do')
+            lines += ["\tall[name] = pieces", "end"]
+            text = ["--!strict", f"-- GENERATED: part {i} of {len(parts)} of {out_path.stem}, see there.", "", "return {", *blocks, "}"]
+            out_path.with_name(f"{name}.luau").write_text("\n".join(text) + "\n", encoding="utf-8", newline="\n")
+        lines += ["", "return all"]
     out_path.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
-    print(f"[gen] wrote {out_path}")
+    print(f"[gen] wrote {out_path}" + (f" and {len(parts)} parts" if len(parts) > 1 else ""))
 
 
 def main() -> None:

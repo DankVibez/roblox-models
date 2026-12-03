@@ -168,7 +168,7 @@ def sailing_ship():
     for side in (-1, 1):
         _gunwale(band, stations, -0.55, (0.3, 0.9), side)  # painted band below the rail
         _gunwale(wood, stations, 0.65, (0.3, 1.3), side)  # bulwark
-        _gunwale(trim, stations, 1.35, (0.36, 0.14), side)  # rail cap
+        _gunwale(trim, stations, 1.36, (0.48, 0.16), side)  # rail cap
     # the stern cabin, with lit windows at the back
     wood.box((10.0, 7.5, 3.0), at=(0, -16.8, 5.9))
     wood.box((10.6, 8.1, 0.4), at=(0, -16.8, 7.6))

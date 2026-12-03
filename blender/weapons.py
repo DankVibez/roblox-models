@@ -129,7 +129,7 @@ def gloopcaliber():
     blade.bevel(width=0.012, angle=25)
     # the slime channel: a gel bar running down the fuller on both faces, with bubbles caught in it
     gel = Piece("Gel", "SmoothPlastic", SLIME_GEL, collide="None", transparency=0.25)
-    gel.loft([[(x, y, z) for x, z in ((0.075, 0.09), (0.075, -0.09), (-0.075, -0.09), (-0.075, 0.09))] for y in (1.3, 3.7)], tip=(0, 3.95, 0))
+    gel.loft([[(x, y, z) for x, z in ((0.09, 0.09), (0.09, -0.09), (-0.09, -0.09), (-0.09, 0.09))] for y in (1.3, 3.7)], tip=(0, 3.95, 0))
     bubbles = Piece("Bubbles", "SmoothPlastic", (220, 255, 210), collide="None")
     for i, y in enumerate((1.6, 2.1, 2.5, 2.95, 3.4)):
         for x in (0.07, -0.07):

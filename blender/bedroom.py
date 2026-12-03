@@ -84,7 +84,7 @@ def gaming_desk():
             keys.box((width / n * 0.8, 0.13, 0.07), at=(x, y, DESK_TOP + 0.16), taper=(0.85, 0.85))
     # mouse pad and mouse
     pad.box((6.2, 2.2, 0.03), at=(0.2, 0.55, DESK_TOP + 0.015))
-    rgb_pink.box((6.24, 0.03, 0.035), at=(0.2, 0.55 + 1.1, DESK_TOP + 0.02))
+    rgb_pink.box((6.24, 0.03, 0.035), at=(0.2, 0.55 + 1.117, DESK_TOP + 0.025))
     plastic.ball(0.2, at=(2.0, 0.55, DESK_TOP + 0.08), squash=(0.85, 1.4, 0.55), subdiv=2)
     rgb_cyan.box((0.05, 0.12, 0.02), at=(2.0, 0.72, DESK_TOP + 0.17))
 
@@ -96,12 +96,12 @@ def gaming_desk():
     plastic.box((0.1, td, th), at=(px + tw / 2 - 0.05, py, DESK_TOP + th / 2))
     plastic.box((tw, 0.12, th), at=(px, py - td / 2 + 0.06, DESK_TOP + th / 2))
     plastic.box((tw, 0.16, th), at=(px, py + td / 2 - 0.08, DESK_TOP + th / 2))
-    glass.box((0.04, td - 0.2, th - 0.2), at=(px - tw / 2 + 0.02, py, DESK_TOP + th / 2))
+    glass.box((0.04, td - 0.2, th - 0.2), at=(px - tw / 2 + 0.06, py, DESK_TOP + th / 2))
     for i, z in enumerate((0.75, 1.55, 2.35)):
         ring_piece = rgb_pink if i % 2 else rgb_cyan
         fy = py + td / 2 - 0.25
         ring_piece.cyl(0.36, 0.36, 0.05, at=(px, fy, DESK_TOP + z), rot=(-90, 0, 0), segments=16)
-        keys.cyl(0.3, 0.3, 0.06, at=(px, fy + 0.01, DESK_TOP + z), rot=(-90, 0, 0), segments=16)
+        keys.cyl(0.3, 0.3, 0.1, at=(px, fy - 0.025, DESK_TOP + z), rot=(-90, 0, 0), segments=16)
     rgb_cyan.box((0.05, 0.05, 0.5), at=(px + 0.2, py + td / 2 + 0.01, DESK_TOP + 2.65))  # power light
     frame.box((0.8, 1.2, 0.55), at=(px - 0.05, py - 0.2, DESK_TOP + 1.1))  # graphics card inside
 
@@ -149,7 +149,7 @@ def bedroom_window():
         frame.box((w / 2, 0.22, 0.14), at=(cx, -0.1, h * 0.52))
         frame.box((0.12, 0.22, h), at=(cx, -0.1, h / 2))
     frame.box((0.22, 0.3, h), at=(0, -0.1, h / 2))
-    glass.box((w, 0.05, h), at=(0, -0.22, h / 2))
+    glass.box((w, 0.05, h), at=(0, -0.13, h / 2))
     # curtain rod and two gathered curtains, open to the sides
     rod.cyl(0.06, 0.06, w + 3.2, at=(-(w + 3.2) / 2, 0.55, h + 0.7), rot=(0, 90, 0), segments=8)
     for side in (-1, 1):
@@ -181,7 +181,7 @@ def phone():
     body = Piece("Body", "SmoothPlastic", (30, 30, 36), collide="None")
     screen = Piece("Screen", "Neon", (150, 200, 255), collide="None", neon_light={"range": 4, "brightness": 0.6})
     _slab(body, 0.36, 0.72, 0.05, 0, r=0.06)
-    screen.box((0.31, 0.64, 0.01), at=(0, 0, 0.055))
+    screen.box((0.31, 0.64, 0.02), at=(0, 0, 0.062))
     return [body, screen]
 
 

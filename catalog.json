@@ -141,6 +141,699 @@
   ]
  },
  {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "LeafyGrass",
+   "Limestone",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "CryptAnchor",
+  "pieces": 8,
+  "size": [
+   8.8,
+   12.3,
+   7.3
+  ],
+  "tris": 2424,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "LeafyGrass",
+   "Limestone",
+   "Neon",
+   "Slate"
+  ],
+  "name": "CryptArch",
+  "pieces": 8,
+  "size": [
+   27.9,
+   14.6,
+   7.3
+  ],
+  "tris": 2794,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "Fabric"
+  ],
+  "name": "CryptBanner",
+  "pieces": 6,
+  "size": [
+   5.6,
+   8.1,
+   0.9
+  ],
+  "tris": 900,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Basalt",
+   "Limestone"
+  ],
+  "name": "CryptBones",
+  "pieces": 2,
+  "size": [
+   4.1,
+   1.4,
+   3.8
+  ],
+  "tris": 484,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "Limestone",
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "CryptCandelabra",
+  "pieces": 6,
+  "size": [
+   4.1,
+   7.1,
+   3.3
+  ],
+  "tris": 1494,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Basalt",
+   "Limestone",
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "CryptCandles",
+  "pieces": 4,
+  "size": [
+   2.9,
+   2.9,
+   2.9
+  ],
+  "tris": 792,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "Limestone",
+   "Metal"
+  ],
+  "name": "CryptChains",
+  "pieces": 3,
+  "size": [
+   5.0,
+   8.0,
+   1.0
+  ],
+  "tris": 1450,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Slate",
+   "SmoothPlastic"
+  ],
+  "name": "CryptCoral1",
+  "pieces": 4,
+  "size": [
+   3.2,
+   3.7,
+   2.1
+  ],
+  "tris": 754,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Slate",
+   "SmoothPlastic"
+  ],
+  "name": "CryptCoral2",
+  "pieces": 4,
+  "size": [
+   4.1,
+   3.9,
+   2.1
+  ],
+  "tris": 830,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "Metal"
+  ],
+  "name": "CryptDoor",
+  "pieces": 5,
+  "size": [
+   8.9,
+   15.4,
+   1.7
+  ],
+  "tris": 2580,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Slate",
+   "SmoothPlastic"
+  ],
+  "name": "CryptKelp",
+  "pieces": 4,
+  "size": [
+   3.1,
+   5.2,
+   3.0
+  ],
+  "tris": 500,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "Fabric",
+   "Neon",
+   "Wood"
+  ],
+  "name": "CryptMast",
+  "pieces": 7,
+  "size": [
+   21.1,
+   51.6,
+   7.8
+  ],
+  "tris": 894,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Marble",
+   "Slate"
+  ],
+  "name": "CryptPath",
+  "pieces": 3,
+  "size": [
+   11.8,
+   0.3,
+   11.8
+  ],
+  "tris": 1082,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Basalt",
+   "LeafyGrass",
+   "Limestone",
+   "Slate"
+  ],
+  "name": "CryptPillar",
+  "pieces": 6,
+  "size": [
+   6.6,
+   18.3,
+   6.5
+  ],
+  "tris": 2246,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Basalt",
+   "LeafyGrass",
+   "Limestone",
+   "Slate",
+   "SmoothPlastic"
+  ],
+  "name": "CryptPillarBroken",
+  "pieces": 8,
+  "size": [
+   11.5,
+   10.8,
+   10.3
+  ],
+  "tris": 2162,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "Limestone",
+   "Neon",
+   "Slate",
+   "Wood"
+  ],
+  "name": "CryptPortal",
+  "pieces": 8,
+  "size": [
+   17.5,
+   18.8,
+   6.9
+  ],
+  "tris": 2672,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Limestone",
+   "Slate",
+   "SmoothPlastic"
+  ],
+  "name": "CryptRock1",
+  "pieces": 4,
+  "size": [
+   6.0,
+   3.9,
+   6.0
+  ],
+  "tris": 748,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Basalt",
+   "LeafyGrass",
+   "Limestone",
+   "Slate",
+   "SmoothPlastic"
+  ],
+  "name": "CryptRock2",
+  "pieces": 6,
+  "size": [
+   7.2,
+   4.0,
+   5.2
+  ],
+  "tris": 1006,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Basalt",
+   "CorrodedMetal",
+   "Limestone",
+   "Slate",
+   "SmoothPlastic"
+  ],
+  "name": "CryptRock3",
+  "pieces": 6,
+  "size": [
+   5.9,
+   4.6,
+   5.6
+  ],
+  "tris": 712,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Basalt",
+   "LeafyGrass",
+   "Limestone",
+   "Marble",
+   "Metal",
+   "Slate"
+  ],
+  "name": "CryptSarcophagus",
+  "pieces": 8,
+  "size": [
+   9.2,
+   5.9,
+   6.4
+  ],
+  "tris": 1520,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "Neon"
+  ],
+  "name": "CryptSconce",
+  "pieces": 5,
+  "size": [
+   1.4,
+   3.4,
+   1.8
+  ],
+  "tris": 702,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Pebble",
+   "SmoothPlastic"
+  ],
+  "name": "CryptShells",
+  "pieces": 4,
+  "size": [
+   2.4,
+   0.8,
+   2.2
+  ],
+  "tris": 436,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "Limestone",
+   "Marble",
+   "Neon",
+   "Slate"
+  ],
+  "name": "CryptSpawn",
+  "pieces": 6,
+  "size": [
+   11.4,
+   1.1,
+   11.3
+  ],
+  "tris": 1462,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "LeafyGrass",
+   "Limestone",
+   "Marble",
+   "Neon",
+   "Slate"
+  ],
+  "name": "CryptStatue",
+  "pieces": 8,
+  "size": [
+   5.4,
+   13.1,
+   5.5
+  ],
+  "tris": 2494,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Basalt",
+   "LeafyGrass",
+   "Limestone",
+   "Slate"
+  ],
+  "name": "CryptTombstone1",
+  "pieces": 5,
+  "size": [
+   3.8,
+   5.8,
+   2.1
+  ],
+  "tris": 590,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "LeafyGrass",
+   "Limestone",
+   "Slate"
+  ],
+  "name": "CryptTombstone2",
+  "pieces": 5,
+  "size": [
+   4.3,
+   6.4,
+   2.7
+  ],
+  "tris": 770,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Limestone",
+   "Neon",
+   "Slate"
+  ],
+  "name": "CryptTower",
+  "pieces": 6,
+  "size": [
+   17.8,
+   58.1,
+   17.8
+  ],
+  "tris": 886,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "Glass",
+   "Limestone",
+   "Metal",
+   "WoodPlanks"
+  ],
+  "name": "CryptTreasure",
+  "pieces": 7,
+  "size": [
+   7.0,
+   4.0,
+   5.5
+  ],
+  "tris": 1484,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "LeafyGrass",
+   "Limestone",
+   "Slate"
+  ],
+  "name": "CryptUrn",
+  "pieces": 5,
+  "size": [
+   3.0,
+   4.1,
+   2.4
+  ],
+  "tris": 1064,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Basalt",
+   "LeafyGrass",
+   "Limestone",
+   "Slate"
+  ],
+  "name": "CryptWall1",
+  "pieces": 6,
+  "size": [
+   13.0,
+   18.2,
+   4.9
+  ],
+  "tris": 2388,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Basalt",
+   "LeafyGrass",
+   "Limestone",
+   "Slate"
+  ],
+  "name": "CryptWall2",
+  "pieces": 7,
+  "size": [
+   13.0,
+   18.4,
+   4.8
+  ],
+  "tris": 2396,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "LeafyGrass",
+   "Limestone",
+   "SmoothPlastic"
+  ],
+  "name": "CryptWeeds",
+  "pieces": 5,
+  "size": [
+   5.2,
+   8.2,
+   1.0
+  ],
+  "tris": 788,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Crypt",
+  "kind": "blender",
+  "materials": [
+   "CorrodedMetal",
+   "Fabric",
+   "LeafyGrass",
+   "Limestone",
+   "Metal",
+   "Neon",
+   "Slate",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "CryptWreck",
+  "pieces": 12,
+  "size": [
+   26.5,
+   18.9,
+   17.6
+  ],
+  "tris": 5982,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
   "category": "Dungeon",
   "kind": "blender",
   "materials": [
@@ -356,6 +1049,611 @@
    2.0
   ],
   "tris": 256,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowArch",
+  "pieces": 8,
+  "size": [
+   26.0,
+   6.0,
+   5.6
+  ],
+  "tris": 2500,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "LeafyGrass",
+   "Metal",
+   "Wood"
+  ],
+  "name": "HollowBanner",
+  "pieces": 7,
+  "size": [
+   5.5,
+   8.5,
+   1.7
+  ],
+  "tris": 1506,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HollowCrate",
+  "pieces": 8,
+  "size": [
+   4.5,
+   2.8,
+   2.4
+  ],
+  "tris": 1402,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Metal",
+   "Neon",
+   "SmoothPlastic",
+   "Wood",
+   "WoodPlanks"
+  ],
+  "name": "HollowDoor",
+  "pieces": 8,
+  "size": [
+   8.7,
+   15.1,
+   0.8
+  ],
+  "tris": 2460,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "SmoothPlastic"
+  ],
+  "name": "HollowFern",
+  "pieces": 3,
+  "size": [
+   3.6,
+   1.6,
+   3.9
+  ],
+  "tris": 454,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "Neon",
+   "Sand",
+   "SmoothPlastic"
+  ],
+  "name": "HollowGiant1",
+  "pieces": 5,
+  "size": [
+   36.4,
+   55.8,
+   36.1
+  ],
+  "tris": 892,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "Neon",
+   "Sand",
+   "SmoothPlastic"
+  ],
+  "name": "HollowGiant2",
+  "pieces": 5,
+  "size": [
+   29.6,
+   48.8,
+   29.2
+  ],
+  "tris": 892,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "HollowLamp",
+  "pieces": 7,
+  "size": [
+   2.4,
+   2.9,
+   1.9
+  ],
+  "tris": 1334,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowLantern",
+  "pieces": 7,
+  "size": [
+   3.2,
+   7.3,
+   2.2
+  ],
+  "tris": 1182,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowLog",
+  "pieces": 7,
+  "size": [
+   10.5,
+   4.5,
+   4.2
+  ],
+  "tris": 1494,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Rock",
+   "Slate",
+   "Wood"
+  ],
+  "name": "HollowPath",
+  "pieces": 6,
+  "size": [
+   11.9,
+   0.4,
+   11.9
+  ],
+  "tris": 1196,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "Sand",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowPillar",
+  "pieces": 7,
+  "size": [
+   8.2,
+   20.4,
+   7.6
+  ],
+  "tris": 2174,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "Sand",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowPillarBroken",
+  "pieces": 8,
+  "size": [
+   10.6,
+   10.2,
+   9.4
+  ],
+  "tris": 2100,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowPortal",
+  "pieces": 8,
+  "size": [
+   16.3,
+   18.2,
+   5.7
+  ],
+  "tris": 2486,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "HollowPuffball",
+  "pieces": 5,
+  "size": [
+   2.8,
+   2.4,
+   2.1
+  ],
+  "tris": 492,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "Rock",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowRock1",
+  "pieces": 7,
+  "size": [
+   5.5,
+   3.2,
+   4.9
+  ],
+  "tris": 772,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "Rock",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowRock2",
+  "pieces": 7,
+  "size": [
+   4.7,
+   4.3,
+   4.0
+  ],
+  "tris": 774,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "Rock",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowRock3",
+  "pieces": 7,
+  "size": [
+   5.6,
+   2.8,
+   4.2
+  ],
+  "tris": 774,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "Ground",
+   "LeafyGrass",
+   "Neon",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowRoots",
+  "pieces": 6,
+  "size": [
+   8.9,
+   5.8,
+   3.9
+  ],
+  "tris": 1480,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "HollowShrooms",
+  "pieces": 5,
+  "size": [
+   2.6,
+   2.9,
+   2.2
+  ],
+  "tris": 496,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "Ground",
+   "LeafyGrass",
+   "Neon",
+   "Slate",
+   "SmoothPlastic"
+  ],
+  "name": "HollowSpawn",
+  "pieces": 8,
+  "size": [
+   11.9,
+   1.5,
+   11.8
+  ],
+  "tris": 2364,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "Slate",
+   "SmoothPlastic"
+  ],
+  "name": "HollowSprouts",
+  "pieces": 5,
+  "size": [
+   1.8,
+   1.1,
+   1.4
+  ],
+  "tris": 308,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "Fabric",
+   "LeafyGrass",
+   "Metal",
+   "Neon",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowThrone",
+  "pieces": 12,
+  "size": [
+   15.5,
+   14.7,
+   14.7
+  ],
+  "tris": 4506,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "Sand",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowToadstool1",
+  "pieces": 7,
+  "size": [
+   7.3,
+   10.8,
+   7.0
+  ],
+  "tris": 1514,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "LeafyGrass",
+   "Neon",
+   "Sand",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowToadstool2",
+  "pieces": 7,
+  "size": [
+   7.2,
+   12.4,
+   6.4
+  ],
+  "tris": 1494,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "Grass",
+   "LeafyGrass",
+   "Neon",
+   "SmoothPlastic"
+  ],
+  "name": "HollowVines",
+  "pieces": 7,
+  "size": [
+   5.5,
+   7.5,
+   1.9
+  ],
+  "tris": 1276,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "Ground",
+   "LeafyGrass",
+   "Neon",
+   "Rock",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowWall1",
+  "pieces": 8,
+  "size": [
+   13.2,
+   19.3,
+   4.0
+  ],
+  "tris": 2174,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Hollow",
+  "kind": "blender",
+  "materials": [
+   "Ground",
+   "LeafyGrass",
+   "Neon",
+   "Rock",
+   "Slate",
+   "SmoothPlastic",
+   "Wood"
+  ],
+  "name": "HollowWall2",
+  "pieces": 8,
+  "size": [
+   13.0,
+   19.7,
+   4.0
+  ],
+  "tris": 2218,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -965,11 +2263,95 @@
  {
   "category": "Armor",
   "kind": "blender",
+  "name": "AdmiralBarnacle",
+  "parts": [
+   "Body"
+  ],
+  "tris": 7940,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "AdmiralTricorne",
+  "parts": [
+   "Head"
+  ],
+  "tris": 2158,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "BarnacleCrab",
+  "parts": [
+   "Body"
+  ],
+  "tris": 3198,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
   "name": "BrambleSlime",
   "parts": [
    "Body"
   ],
   "tris": 2110,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "DonPortobello",
+  "parts": [
+   "Body"
+  ],
+  "tris": 7972,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "DonsFedora",
+  "parts": [
+   "Head"
+  ],
+  "tris": 2042,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "DrownedBones",
+  "parts": [
+   "Body"
+  ],
+  "tris": 3356,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "DrownedWisp",
+  "parts": [
+   "Body"
+  ],
+  "tris": 2704,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -1046,6 +2428,30 @@
  {
   "category": "Armor",
   "kind": "blender",
+  "name": "GildedMimic",
+  "parts": [
+   "Body"
+  ],
+  "tris": 2668,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "Gloomcap",
+  "parts": [
+   "Body"
+  ],
+  "tris": 3406,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
   "name": "GloopCrown",
   "parts": [
    "Head"
@@ -1063,6 +2469,18 @@
    "Body"
   ],
   "tris": 1958,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "GoldenTruffle",
+  "parts": [
+   "Body"
+  ],
+  "tris": 2058,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -1253,6 +2671,30 @@
  {
   "category": "Armor",
   "kind": "blender",
+  "name": "Mendcap",
+  "parts": [
+   "Body"
+  ],
+  "tris": 3488,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "Puffcap",
+  "parts": [
+   "Body"
+  ],
+  "tris": 3488,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
   "name": "RegalBoots",
   "parts": [
    "LeftFoot",
@@ -1327,6 +2769,30 @@
    "Body"
   ],
   "tris": 1886,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "Sporeling",
+  "parts": [
+   "Body"
+  ],
+  "tris": 3022,
+  "uploadedFor": [
+   "glaze-creations-limited"
+  ]
+ },
+ {
+  "category": "Armor",
+  "kind": "blender",
+  "name": "Tidecaller",
+  "parts": [
+   "Body"
+  ],
+  "tris": 3488,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
