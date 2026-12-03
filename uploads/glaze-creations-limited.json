@@ -1631,21 +1631,21 @@
  },
  "TreasureChest": {
   "assetId": "studio-import",
-  "hash": "73584998c9d1d549",
+  "hash": "a124756f378f72b3",
   "meshes": {
-   "Gold": "rbxassetid://106617448172639",
-   "Iron": "rbxassetid://110748252264318",
-   "Trim": "rbxassetid://92361678088418",
-   "Wood": "rbxassetid://126103436891760"
+   "Gold": "rbxassetid://74156967615820",
+   "Iron": "rbxassetid://136348091981329",
+   "Trim": "rbxassetid://140420911042391",
+   "Wood": "rbxassetid://107688365475490"
   }
  },
  "TreasureChestLid": {
   "assetId": "studio-import",
-  "hash": "f168b12e7020a3c8",
+  "hash": "403a5ff858219fc8",
   "meshes": {
-   "Iron": "rbxassetid://120140552531110",
-   "Trim": "rbxassetid://82168841949862",
-   "Wood": "rbxassetid://84285491715569"
+   "Iron": "rbxassetid://129624771828626",
+   "Trim": "rbxassetid://113734898111509",
+   "Wood": "rbxassetid://94656796915426"
   }
  },
  "TreePine1": {

@@ -792,7 +792,6 @@
   "category": "Dungeon",
   "kind": "blender",
   "materials": [
-   "Foil",
    "Metal",
    "WoodPlanks"
   ],
@@ -800,10 +799,10 @@
   "pieces": 4,
   "size": [
    5.1,
-   3.0,
+   3.2,
    3.6
   ],
-  "tris": 480,
+  "tris": 1100,
   "uploadedFor": [
    "glaze-creations-limited"
   ]
@@ -812,7 +811,6 @@
   "category": "Dungeon",
   "kind": "blender",
   "materials": [
-   "Foil",
    "Metal",
    "WoodPlanks"
   ],

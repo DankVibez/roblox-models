@@ -15645,12 +15645,12 @@
     "name": "Wood",
     "offset": [
      0.0,
-     1.45,
+     1.35,
      -0.0
     ],
     "size": [
      4.8,
-     2.3,
+     2.1,
      3.2
     ],
     "tris": 12,
@@ -15664,20 +15664,20 @@
      72
     ],
     "light": null,
-    "material": "Foil",
+    "material": "Metal",
     "name": "Trim",
     "offset": [
      0.0,
      1.4,
-     -0.0
+     -0.01
     ],
     "size": [
      5.12,
      2.4,
-     3.52
+     3.54
     ],
     "tris": 108,
-    "variant": null
+    "variant": "Gold"
    },
    {
     "collide": "None",
@@ -15691,13 +15691,13 @@
     "name": "Iron",
     "offset": [
      0.0,
-     1.25,
-     -0.045
+     1.16,
+     -0.055
     ],
     "size": [
      5.0,
-     2.5,
-     3.53
+     2.32,
+     3.55
     ],
     "tris": 84,
     "variant": null
@@ -15710,20 +15710,20 @@
      86
     ],
     "light": null,
-    "material": "Foil",
+    "material": "Metal",
     "name": "Gold",
     "offset": [
      0.0,
-     2.55,
-     -0.0
+     2.6307,
+     0.0238
     ],
     "size": [
-     4.0477,
-     0.912,
-     2.736
+     4.1,
+     1.1215,
+     2.6475
     ],
-    "tris": 276,
-    "variant": null
+    "tris": 896,
+    "variant": "Gold"
    }
   ]
  },
@@ -15741,13 +15741,13 @@
     "name": "Wood",
     "offset": [
      0.0,
-     0.7,
+     0.75,
      -1.7
     ],
     "size": [
      4.9,
-     1.4,
-     3.4
+     1.3,
+     3.3913
     ],
     "tris": 32,
     "variant": null
@@ -15760,20 +15760,20 @@
      72
     ],
     "light": null,
-    "material": "Foil",
+    "material": "Metal",
     "name": "Trim",
     "offset": [
      0.0,
      0.54,
-     -1.735
+     -1.745
     ],
     "size": [
      5.06,
      1.84,
-     3.59
+     3.61
     ],
     "tris": 100,
-    "variant": null
+    "variant": "Gold"
    },
    {
     "collide": "None",
@@ -15787,13 +15787,13 @@
     "name": "Iron",
     "offset": [
      0.0,
-     0.735,
+     0.76,
      -1.7
     ],
     "size": [
      3.22,
-     1.47,
-     3.54
+     1.42,
+     3.538
     ],
     "tris": 64,
     "variant": null

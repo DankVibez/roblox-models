@@ -84,8 +84,8 @@ Built from code in `blender/`. *Uploaded for* says which owners already have the
 | RuinWall1 | 13.2 x 18.4 x 5.2 | 4 | 684 | Grass, Slate | glaze-creations-limited |
 | RuinWall2 | 13.2 x 18.4 x 5.2 | 4 | 696 | Grass, Slate | glaze-creations-limited |
 | SpawnCircle | 11.6 x 0.6 x 11.7 | 3 | 412 | Neon, Slate | glaze-creations-limited |
-| TreasureChest | 5.1 x 3.0 x 3.6 | 4 | 480 | Foil, Metal, WoodPlanks | glaze-creations-limited |
-| TreasureChestLid | 5.1 x 1.9 x 3.6 | 3 | 196 | Foil, Metal, WoodPlanks | glaze-creations-limited |
+| TreasureChest | 5.1 x 3.2 x 3.6 | 4 | 1100 | Metal, WoodPlanks | glaze-creations-limited |
+| TreasureChestLid | 5.1 x 1.9 x 3.6 | 3 | 196 | Metal, WoodPlanks | glaze-creations-limited |
 | WallTorch | 1.0 x 3.8 x 2.1 | 5 | 176 | Fabric, Metal, Neon, Wood | glaze-creations-limited |
 
 ### Weapons

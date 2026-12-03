@@ -240,53 +240,71 @@ def wall_torch():
 
 def treasure_chest():
     """The chest without its lid (TreasureChestLid goes on the hinge at (0, -1.7, 2.6)). A heap of
-    gold sits inside, out of sight until the lid opens."""
+    gold sits inside, out of sight until the lid opens.
+
+    No two pieces of different colour share a face's plane (that flickers): the wood top sits under
+    the gold rims, the posts stop under the rims' tops and the lock plate stops under the front rim.
+    The gold is Metal with the "Gold" MaterialVariant (plain gold Metal where a game has none)."""
     rng = rng_for("TreasureChest")
     wood = Piece("Wood", "WoodPlanks", (136, 88, 48), collide="None")
-    trim = Piece("Trim", "Foil", GOLD, collide="None")
+    trim = Piece("Trim", "Metal", GOLD, collide="None", variant="Gold")
     iron = Piece("Iron", "Metal", IRON, collide="None")
-    gold = Piece("Gold", "Foil", (246, 204, 86), collide="None")
+    gold = Piece("Gold", "Metal", (246, 204, 86), collide="None", variant="Gold")
     width, depth, height = 5.0, 3.4, 2.6
-    wood.box((width - 0.2, depth - 0.2, height - 0.3), at=(0, 0, 0.3 + (height - 0.3) / 2))
+    top = height - 0.2  # the wood's top, under the rims
+    wood.box((width - 0.2, depth - 0.2, top - 0.3), at=(0, 0, 0.3 + (top - 0.3) / 2))
     for sx in (-1, 1):
         for sy in (-1, 1):
-            trim.box((0.36, 0.36, height - 0.2), at=(sx * (width / 2 - 0.16), sy * (depth / 2 - 0.16), 0.2 + (height - 0.2) / 2))
+            trim.box((0.36, 0.36, height - 0.3), at=(sx * (width / 2 - 0.16), sy * (depth / 2 - 0.16), 0.2 + (height - 0.3) / 2))
             iron.box((0.6, 0.6, 0.3), at=(sx * (width / 2 - 0.3), sy * (depth / 2 - 0.3), 0.15))  # feet
     for sy in (-1, 1):
         trim.box((width, 0.28, 0.28), at=(0, sy * (depth / 2 - 0.08), height - 0.14))
     for sx in (-1, 1):
         trim.box((0.28, depth, 0.28), at=(sx * (width / 2 - 0.08), 0, height - 0.14))
     for x in (-1.4, 1.4):
-        iron.box((0.42, depth + 0.04, height - 0.4), at=(x, 0, 0.3 + (height - 0.4) / 2))
-    trim.box((0.9, 0.16, 1.0), at=(0, depth / 2 - 0.02, height - 0.6))  # lock plate
-    iron.box((0.18, 0.06, 0.42), at=(0, depth / 2 + 0.08, height - 0.68))  # keyhole
-    gold.ball(1.9, at=(0, 0, height - 0.05), squash=(1.12, 0.72, 0.24), subdiv=2)
-    for _ in range(7):
+        # bands wrap the front and back, from under the wood to under the rims
+        iron.box((0.42, depth + 0.04, 2.06), at=(x, 0, 0.26 + 2.06 / 2))
+    trim.box((0.9, 0.18, 0.9), at=(0, depth / 2 - 0.01, 1.85))  # lock plate, under the front rim
+    iron.box((0.18, 0.06, 0.42), at=(0, depth / 2 + 0.1, 1.82))  # keyhole
+    # the heap: a mound of gold, with coins lying on it at odd angles
+    cz, rx, ry, rz = top + 0.15, 2.05, 1.3, 0.48
+    gold.ball(1.0, at=(0, 0, cz), squash=(rx, ry, rz), subdiv=3)
+    for _ in range(16):
         a = rng.uniform(0, math.tau)
-        r = rng.uniform(0.3, 1.5)
-        gold.cyl(0.32, 0.32, 0.08, at=(math.cos(a) * r, math.sin(a) * r * 0.6, height + 0.25 - r * 0.12), rot=(rng.uniform(-25, 25), rng.uniform(-25, 25), 0), segments=8)
+        k = math.sqrt(rng.uniform(0.0, 0.8))
+        x, y = math.cos(a) * rx * k, math.sin(a) * ry * k
+        z = cz + rz * math.sqrt(max(0.0, 1 - k * k)) - 0.03
+        gold.cyl(0.3, 0.3, 0.07, at=(x, y, z), rot=(rng.uniform(-30, 30), rng.uniform(-30, 30), 0), segments=10)
     return [wood, trim, iron, gold]
 
 
 def treasure_chest_lid():
-    """The rounded lid, with its hinge at the origin; it covers y = 0 to 3.4 (the chest's depth)."""
+    """The rounded lid, with its hinge at the origin; it covers y = 0 to 3.4 (the chest's depth).
+    Its underside shows when it opens, so only the gold rims and side arches reach down to z = 0:
+    the wood stops 0.1 above them and the iron bands 0.05 above."""
     wood = Piece("Wood", "WoodPlanks", (136, 88, 48), collide="None")
-    trim = Piece("Trim", "Foil", GOLD, collide="None")
+    trim = Piece("Trim", "Metal", GOLD, collide="None", variant="Gold")
     iron = Piece("Iron", "Metal", IRON, collide="None")
     width, depth, rise = 5.0, 3.4, 1.4
 
-    def arch(grow=0.0, steps=8):
+    def arch(grow=0.0, floor=0.0, steps=8):
+        """The lid's profile (y, z), `grow` bigger all round, cut off below `floor` (the same
+        curve, so it stays inside the bigger arches round it)."""
         r = depth / 2 + grow
-        return [(depth / 2 - r * math.cos(t), (rise + grow) * math.sin(t)) for t in [k / steps * math.pi for k in range(steps + 1)]]
+        h = rise + grow
+        t0 = math.asin(floor / h)
+        ts = [k / steps * math.pi for k in range(steps + 1)]
+        ts[0], ts[-1] = t0, math.pi - t0  # the ends slide up the curve to the floor
+        return [(depth / 2 - r * math.cos(t), h * math.sin(t)) for t in ts]
 
-    wood.poly_yz(arch(), width - 0.1)
+    wood.poly_yz(arch(floor=0.1), width - 0.1)
     for x in (-1.4, 1.4):
-        iron.poly_yz(arch(0.07), 0.42, x=x)
+        iron.poly_yz(arch(0.07, floor=0.05), 0.42, x=x)
     for x in (-(width / 2 - 0.12), width / 2 - 0.12):
         trim.poly_yz(arch(0.06), 0.3, x=x)
     trim.box((width, 0.28, 0.26), at=(0, depth - 0.08, 0.13))  # front rim
     trim.box((width, 0.28, 0.26), at=(0, 0.08, 0.13))  # back rim
-    trim.box((0.62, 0.16, 0.8), at=(0, depth + 0.05, 0.02))  # hasp, over the lock plate
+    trim.box((0.62, 0.16, 0.8), at=(0, depth + 0.07, 0.02))  # hasp, over the lock plate
     return [wood, trim, iron]
 
 
