@@ -34,6 +34,7 @@ import intro_meadow
 import intro_room
 import back_gear
 import npcs
+import errand_props
 
 # --------------------------------------------------------------------------------- hub
 
@@ -237,6 +238,7 @@ MODELS.update(hub_terrain.MODELS)
 for kit in (hub_town, hub_plaza, hub_harbour, hub_nature, intro_meadow, intro_room, back_gear):
     MODELS.update(kit.MODELS)
 MODELS.update(npcs.MODELS)
+MODELS.update(errand_props.MODELS)
 # (the five oldest weapons' remakes take over their names)
 MODELS.update({name.removesuffix("New"): fn for name, fn in weapons_new.MODELS.items()})
 
@@ -264,5 +266,6 @@ CATEGORIES = {
     "BedroomNight": ["RoomShell", "RoomWindow", "RoomDoor", "RoomBed", "RoomNightstands", "RoomDesk", "RoomChair", "RoomRug", "RoomDresser", "RoomChairReading", "RoomMirror", "RoomChest", "RoomShelves", "RoomPlants", "RoomLaundry", "RoomWallArt", "RoomFairyLights", "RoomCeilingLamp", "RoomClutter", "RoomPhone", "RoomGarden", "RoomHouseA", "RoomHouseB", "RoomStreetLamp", "RoomMoon", "RoomCloudNight"],
     "BackGear": ["BackScabbardSword", "BackScabbardKatana", "BackScabbardRapier", "BackHook", "BackShieldStrap"],
     "NPCs": ["NpcMerchant", "NpcSmith", "NpcJeweller", "NpcGuard", "NpcSailor", "NpcDocker", "NpcFishwife", "NpcFarmer", "NpcBaker", "NpcLady", "NpcScholar", "NpcBard", "NpcPropHammer", "NpcPropBroom", "NpcPropMug", "NpcPropHalberd", "NpcPropLute", "NpcPropBasket", "NpcPropBook", "NpcPropGem", "NpcPropRollingPin", "NpcPropCoil", "NpcPropTelescope", "NpcPropFan"],
+    "Errands": ["PropFishingRod", "PropBobber", "PropLoaf", "PropOre", "PropBuns", "PropRingBox", "PropCup", "PropFish", "PropParcel", "PropLetter"],
     "Hidden": ["PipelineTest"],
 }

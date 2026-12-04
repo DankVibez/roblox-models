@@ -63947,6 +63947,852 @@
    }
   ]
  },
+ "PropBobber": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     226,
+     52,
+     44
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "BobberTop",
+    "offset": [
+     0.0,
+     0.14,
+     -0.0
+    ],
+    "size": [
+     0.48,
+     0.28,
+     0.48
+    ],
+    "tris": 70,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     246,
+     244,
+     236
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "BobberBottom",
+    "offset": [
+     0.0,
+     -0.14,
+     -0.0
+    ],
+    "size": [
+     0.49,
+     0.32,
+     0.49
+    ],
+    "tris": 114,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     250,
+     220,
+     70
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Antenna",
+    "offset": [
+     0.0017,
+     0.47,
+     -0.0
+    ],
+    "size": [
+     0.0605,
+     0.42,
+     0.0609
+    ],
+    "tris": 34,
+    "variant": null
+   }
+  ]
+ },
+ "PropBuns": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     180,
+     132
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Bag",
+    "offset": [
+     0.0,
+     -0.75,
+     -0.0
+    ],
+    "size": [
+     0.74,
+     0.9,
+     0.58
+    ],
+    "tris": 44,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     175,
+     148,
+     108
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Fold",
+    "offset": [
+     0.0,
+     -0.1571,
+     -0.0
+    ],
+    "size": [
+     0.77,
+     0.3657,
+     0.6
+    ],
+    "tris": 56,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     214,
+     150,
+     74
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Buns",
+    "offset": [
+     -0.01,
+     -0.21,
+     0.01
+    ],
+    "size": [
+     0.6399,
+     0.385,
+     0.4632
+    ],
+    "tris": 60,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     246,
+     228,
+     196
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Glaze",
+    "offset": [
+     -0.0027,
+     -0.0752,
+     0.01
+    ],
+    "size": [
+     0.4389,
+     0.1384,
+     0.2861
+    ],
+    "tris": 54,
+    "variant": null
+   }
+  ]
+ },
+ "PropCup": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     150,
+     100,
+     58
+    ],
+    "light": null,
+    "material": "Wood",
+    "name": "Cup",
+    "offset": [
+     0.0,
+     0.0,
+     -0.42
+    ],
+    "size": [
+     0.5,
+     0.6,
+     0.4755
+    ],
+    "tris": 76,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Hoops",
+    "offset": [
+     0.0,
+     0.01,
+     -0.42
+    ],
+    "size": [
+     0.524,
+     0.42,
+     0.4984
+    ],
+    "tris": 72,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     120,
+     190,
+     230
+    ],
+    "light": null,
+    "material": "Glass",
+    "name": "Water",
+    "offset": [
+     0.0,
+     0.22,
+     -0.42
+    ],
+    "size": [
+     0.4,
+     0.04,
+     0.3804
+    ],
+    "transparency": 0.3,
+    "tris": 36,
+    "variant": null
+   }
+  ]
+ },
+ "PropFish": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     110,
+     150,
+     176
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Fish",
+    "offset": [
+     0.0,
+     -0.86,
+     -0.06
+    ],
+    "size": [
+     0.26,
+     1.44,
+     0.64
+    ],
+    "tris": 78,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     226,
+     232,
+     228
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Belly",
+    "offset": [
+     0.0,
+     -0.9,
+     0.18
+    ],
+    "size": [
+     0.18,
+     0.6,
+     0.0866
+    ],
+    "tris": 20,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     236,
+     176,
+     70
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Fins",
+    "offset": [
+     0.0,
+     -0.46,
+     -0.16
+    ],
+    "size": [
+     0.04,
+     1.16,
+     0.72
+    ],
+    "tris": 24,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     30,
+     30,
+     34
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Eye",
+    "offset": [
+     0.0031,
+     -1.312,
+     -0.18
+    ],
+    "size": [
+     0.2579,
+     0.064,
+     0.0609
+    ],
+    "tris": 36,
+    "variant": null
+   }
+  ]
+ },
+ "PropFishingRod": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     196,
+     150,
+     98
+    ],
+    "light": null,
+    "material": "Wood",
+    "name": "Grip",
+    "offset": [
+     -0.0737,
+     -0.2275,
+     0.075
+    ],
+    "size": [
+     0.3974,
+     0.705,
+     1.25
+    ],
+    "tris": 78,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     66,
+     58,
+     52
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Rod",
+    "offset": [
+     0.0,
+     0.485,
+     -3.4978
+    ],
+    "size": [
+     0.14,
+     0.9607,
+     5.8099
+    ],
+    "tris": 68,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     206,
+     166,
+     84
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Reel",
+    "offset": [
+     -0.0425,
+     -0.2101,
+     0.07
+    ],
+    "size": [
+     0.445,
+     0.6802,
+     1.38
+    ],
+    "tris": 126,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     196,
+     200,
+     210
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Guides",
+    "offset": [
+     -0.0009,
+     0.4706,
+     -4.0163
+    ],
+    "size": [
+     0.1836,
+     1.0288,
+     4.8606
+    ],
+    "tris": 338,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     236,
+     236,
+     226
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Line",
+    "offset": [
+     0.1,
+     -0.36,
+     -0.05
+    ],
+    "size": [
+     0.04,
+     0.2853,
+     0.3
+    ],
+    "tris": 38,
+    "variant": null
+   }
+  ]
+ },
+ "PropLetter": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     240,
+     230,
+     206
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Envelope",
+    "offset": [
+     0.0,
+     0.34,
+     -0.305
+    ],
+    "size": [
+     0.86,
+     0.56,
+     0.05
+    ],
+    "tris": 24,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     196,
+     40,
+     44
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Seal",
+    "offset": [
+     0.0,
+     0.384,
+     -0.34
+    ],
+    "size": [
+     0.16,
+     0.152,
+     0.0554
+    ],
+    "tris": 34,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     90,
+     74,
+     66
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Ink",
+    "offset": [
+     -0.18,
+     0.14,
+     -0.326
+    ],
+    "size": [
+     0.34,
+     0.145,
+     0.01
+    ],
+    "tris": 36,
+    "variant": null
+   }
+  ]
+ },
+ "PropLoaf": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     196,
+     120,
+     52
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Crust",
+    "offset": [
+     0.0,
+     0.1822,
+     -0.32
+    ],
+    "size": [
+     1.24,
+     0.4653,
+     0.52
+    ],
+    "tris": 116,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     150,
+     82,
+     36
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Scores",
+    "offset": [
+     0.045,
+     0.41,
+     -0.32
+    ],
+    "size": [
+     0.91,
+     0.04,
+     0.26
+    ],
+    "tris": 48,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     250,
+     244,
+     230
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Flour",
+    "offset": [
+     0.0253,
+     0.423,
+     -0.34
+    ],
+    "size": [
+     0.6213,
+     0.024,
+     0.2361
+    ],
+    "tris": 54,
+    "variant": null
+   }
+  ]
+ },
+ "PropOre": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     128,
+     120,
+     124
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Ore",
+    "offset": [
+     0.0189,
+     0.196,
+     -0.34
+    ],
+    "size": [
+     0.9072,
+     0.704,
+     0.6431
+    ],
+    "tris": 60,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     172,
+     96,
+     56
+    ],
+    "light": null,
+    "material": "Slate",
+    "name": "Rust",
+    "offset": [
+     0.0207,
+     0.184,
+     -0.3774
+    ],
+    "size": [
+     0.8161,
+     0.408,
+     0.6774
+    ],
+    "tris": 60,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     196,
+     198,
+     206
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Iron",
+    "offset": [
+     0.0034,
+     0.369,
+     -0.34
+    ],
+    "size": [
+     0.7851,
+     0.192,
+     0.5885
+    ],
+    "tris": 72,
+    "variant": null
+   }
+  ]
+ },
+ "PropParcel": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     214,
+     180,
+     132
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Paper",
+    "offset": [
+     0.0,
+     0.18,
+     -0.4
+    ],
+    "size": [
+     0.9,
+     0.5,
+     0.62
+    ],
+    "tris": 12,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     236,
+     214,
+     170
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "String",
+    "offset": [
+     0.0,
+     0.2298,
+     -0.4
+    ],
+    "size": [
+     0.92,
+     0.6196,
+     0.64
+    ],
+    "tris": 76,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     196,
+     40,
+     44
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Seal",
+    "offset": [
+     0.18,
+     0.4414,
+     -0.52
+    ],
+    "size": [
+     0.14,
+     0.0532,
+     0.1212
+    ],
+    "tris": 34,
+    "variant": null
+   }
+  ]
+ },
+ "PropRingBox": {
+  "pieces": [
+   {
+    "collide": "None",
+    "color": [
+     104,
+     40,
+     120
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Box",
+    "offset": [
+     0.0,
+     0.2959,
+     -0.3495
+    ],
+    "size": [
+     0.46,
+     0.6119,
+     0.5209
+    ],
+    "tris": 24,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     236,
+     226,
+     240
+    ],
+    "light": null,
+    "material": "Fabric",
+    "name": "Lining",
+    "offset": [
+     0.0,
+     0.3768,
+     -0.3635
+    ],
+    "size": [
+     0.38,
+     0.3636,
+     0.413
+    ],
+    "tris": 24,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     236,
+     190,
+     72
+    ],
+    "light": null,
+    "material": "Metal",
+    "name": "Ring",
+    "offset": [
+     -0.0007,
+     0.3,
+     -0.4029
+    ],
+    "size": [
+     0.2757,
+     0.2635,
+     0.0543
+    ],
+    "tris": 106,
+    "variant": null
+   },
+   {
+    "collide": "None",
+    "color": [
+     80,
+     210,
+     230
+    ],
+    "light": null,
+    "material": "SmoothPlastic",
+    "name": "Stone",
+    "offset": [
+     0.0,
+     0.443,
+     -0.4
+    ],
+    "size": [
+     0.12,
+     0.114,
+     0.1039
+    ],
+    "tris": 34,
+    "variant": null
+   }
+  ]
+ },
  "Puffcap_Body": {
   "pieces": [
    {

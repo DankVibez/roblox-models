@@ -5392,6 +5392,101 @@
    "StoneDark": "rbxassetid://127544189463880"
   }
  },
+ "PropBobber": {
+  "assetId": "studio-import",
+  "hash": "1322cbf6ebe414ce",
+  "meshes": {
+   "Antenna": "rbxassetid://108184061179259",
+   "BobberBottom": "rbxassetid://130163945375968",
+   "BobberTop": "rbxassetid://128998376042441"
+  }
+ },
+ "PropBuns": {
+  "assetId": "studio-import",
+  "hash": "d5176aea41b9a164",
+  "meshes": {
+   "Bag": "rbxassetid://140017392947822",
+   "Buns": "rbxassetid://117397750113109",
+   "Fold": "rbxassetid://78433391005879",
+   "Glaze": "rbxassetid://130779031358327"
+  }
+ },
+ "PropCup": {
+  "assetId": "studio-import",
+  "hash": "7ba5a47f05df6ae0",
+  "meshes": {
+   "Cup": "rbxassetid://128243341745757",
+   "Hoops": "rbxassetid://80125735570973",
+   "Water": "rbxassetid://74419543296678"
+  }
+ },
+ "PropFish": {
+  "assetId": "studio-import",
+  "hash": "6151a45b3e70944a",
+  "meshes": {
+   "Belly": "rbxassetid://97743168787631",
+   "Eye": "rbxassetid://135185786570690",
+   "Fins": "rbxassetid://82025577457037",
+   "Fish": "rbxassetid://106835726717207"
+  }
+ },
+ "PropFishingRod": {
+  "assetId": "studio-import",
+  "hash": "a187e0b71a6e5d72",
+  "meshes": {
+   "Grip": "rbxassetid://73543946931618",
+   "Guides": "rbxassetid://130733870168553",
+   "Line": "rbxassetid://86857148345894",
+   "Reel": "rbxassetid://139401079698379",
+   "Rod": "rbxassetid://103627343949509"
+  }
+ },
+ "PropLetter": {
+  "assetId": "studio-import",
+  "hash": "fbf5c34a4f4ea1e8",
+  "meshes": {
+   "Envelope": "rbxassetid://77896515953198",
+   "Ink": "rbxassetid://97476612057719",
+   "Seal": "rbxassetid://97497377089797"
+  }
+ },
+ "PropLoaf": {
+  "assetId": "studio-import",
+  "hash": "42e317b557844123",
+  "meshes": {
+   "Crust": "rbxassetid://125127343223164",
+   "Flour": "rbxassetid://127241113282569",
+   "Scores": "rbxassetid://139335745199771"
+  }
+ },
+ "PropOre": {
+  "assetId": "studio-import",
+  "hash": "4f59f65fa1662923",
+  "meshes": {
+   "Iron": "rbxassetid://94477299292452",
+   "Ore": "rbxassetid://136141251297647",
+   "Rust": "rbxassetid://77915397814162"
+  }
+ },
+ "PropParcel": {
+  "assetId": "studio-import",
+  "hash": "6d36cbfc80c5c856",
+  "meshes": {
+   "Paper": "rbxassetid://116723358557059",
+   "Seal": "rbxassetid://113914416301267",
+   "String": "rbxassetid://128441143339854"
+  }
+ },
+ "PropRingBox": {
+  "assetId": "studio-import",
+  "hash": "a65f8e4d78453271",
+  "meshes": {
+   "Box": "rbxassetid://71817717691299",
+   "Lining": "rbxassetid://111953703994108",
+   "Ring": "rbxassetid://94283986905523",
+   "Stone": "rbxassetid://99966499410589"
+  }
+ },
  "Puffcap_Body": {
   "assetId": "studio-import",
   "hash": "e7e14d79e36ebaf1",
